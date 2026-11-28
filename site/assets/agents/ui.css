@@ -1,0 +1,52 @@
+.darna-agents-intro{padding-bottom:clamp(48px,6vw,96px)}
+.darna-agents-banner{position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;min-height:clamp(520px,80svh,820px);background:#0b132b;color:#fff}
+.darna-agents-banner::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.6);z-index:-1;pointer-events:none}
+.darna-agents-banner-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2}
+.darna-agents-hero-copy{box-sizing:border-box;width:100%;max-width:1200px;padding:130px 24px 70px;text-align:center}
+.darna-agents-hero-copy h1{font-family:'Darna Top Nanum',Georgia,serif;font-size:clamp(48px,7.2vw,112px);font-weight:400;line-height:1.16;letter-spacing:-.035em;margin:0;color:#fff}
+.darna-agents-word{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em;margin:0 -.04em}.darna-agents-word>span{display:inline-block}
+.darna-agents-hero-copy>p{margin:24px 0 0;font-size:clamp(18px,1.8vw,24px);line-height:1.5;color:#fff}
+.darna-agents-find{display:flex;align-items:center;max-width:620px;margin:38px auto 0;padding:8px 10px 8px 24px;border:1px solid #ffffffa6;border-radius:100px;background:#fff;color:#0b132b;box-shadow:0 8px 30px #0002}
+.darna-agents-find input{border:0;outline:0;background:transparent;color:inherit;min-width:0;width:100%;font:inherit;font-size:18px;line-height:1.5;padding:8px 0}
+.darna-agents-find input::placeholder{color:#3a506b}.darna-agents-find button{display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border:0;border-radius:100px;background:#0b132b;color:#fff;cursor:pointer}
+.darna-agents-find:focus-within{outline:3px solid #33a1e0;outline-offset:4px}
+.darna-agents-introduction,.darna-agents-container{box-sizing:border-box;width:100%;max-width:1440px;padding-inline:clamp(24px,4vw,80px);margin-inline:auto}
+.darna-agents-introduction{margin-top:clamp(40px,5vw,80px)}.darna-agents-introduction p{font-size:clamp(24px,2.8vw,42px);font-weight:500;line-height:1.3;margin:0}.darna-agents-introduction p>span{color:#929292}
+.darna-agent-directory{padding-block:clamp(48px,6vw,90px);scroll-margin-top:115px}.darna-agent-directory:nth-of-type(3){background:#f3f6f4}
+.darna-agents-directory-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px}
+.darna-agents-eyebrow{font-size:12px;line-height:1.5;font-weight:500;text-transform:uppercase;letter-spacing:.15em;color:#3a506b;margin:0 0 12px}
+.darna-agents-directory-heading h2{font-family:'Darna Top Nanum',Georgia,serif;font-size:clamp(36px,4.4vw,62px);font-weight:400;line-height:1.12;letter-spacing:-.035em;margin:0;color:#0b132b}
+.darna-agents-count{font-size:16px;line-height:1.5;margin:0;max-width:40%;text-align:right;overflow-wrap:anywhere;color:#3a506b}
+.darna-agents-filters{display:flex;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.darna-agents-filters label{display:flex;flex-direction:column;gap:8px;flex:1 1 240px;max-width:420px;font-size:14px;line-height:1.5;color:#3a506b}
+.darna-agents-filters select{box-sizing:border-box;width:100%;min-height:48px;border:1px solid #c8cfd4;border-radius:8px;padding:10px 38px 10px 14px;background:#fff;color:#0b132b;font:inherit;font-size:16px;cursor:pointer}
+.darna-agents-reset{min-height:48px;padding:10px 18px;border:1px solid #c8cfd4;border-radius:24px;background:transparent;color:#0b132b;font:inherit;font-size:15px;cursor:pointer}
+.darna-agents-card-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 24px}
+.darna-agent-tile{display:flex;flex-direction:column;min-width:0;text-align:left;border:0;background:transparent;padding:0;color:#0b132b;font:inherit;cursor:pointer;align-self:start}
+.darna-agent-photo{display:block;position:relative;isolation:isolate;overflow:hidden;aspect-ratio:4/5;width:100%;background:#e3e8e9}
+.darna-agent-photo>img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.darna-agent-initials{display:grid;place-items:center;height:100%;font-family:Georgia,serif;font-size:80px;color:#3a506b}
+.darna-agent-photo-shade{position:absolute;inset:0;background:linear-gradient(transparent 30%,#0009);opacity:0;transition:opacity .45s}
+.darna-agent-profile-link{position:absolute;left:20px;right:20px;bottom:20px;display:flex;justify-content:space-between;align-items:center;gap:10px;transform:translateY(12px);opacity:0;color:#fff;font-size:16px;line-height:1.5;transition:opacity .4s,transform .4s}
+.darna-agent-tile:is(:hover,:focus-visible) .darna-agent-photo-shade,.darna-agent-tile:is(:hover,:focus-visible) .darna-agent-profile-link{opacity:1}.darna-agent-tile:is(:hover,:focus-visible) .darna-agent-profile-link{transform:none}.darna-agent-tile:is(:hover,:focus-visible) img{transform:scale(1.045)}
+.darna-agent-card-copy{display:flex;flex-direction:column;gap:6px;margin-top:18px}.darna-agent-card-copy strong{font-size:clamp(22px,1.8vw,28px);line-height:1.25;font-weight:500;overflow-wrap:anywhere}.darna-agent-card-copy>span{font-size:16px;line-height:1.5;color:#4e5a69}.darna-agent-card-copy small{font-size:13px;line-height:1.5;color:#677482}
+.darna-agents-pagination{display:flex;justify-content:center;gap:10px;margin-top:40px;flex-wrap:wrap}.darna-agents-pagination button{display:grid;place-items:center;min-width:44px;height:44px;border:1px solid #c8cfd4;border-radius:50%;background:#fff;color:#0b132b;font:inherit;font-size:16px;cursor:pointer}.darna-agents-pagination button[aria-current="page"]{background:#0b132b;color:#fff;border-color:#0b132b}.darna-agents-pagination button:disabled{opacity:.35;cursor:default}
+.darna-agent-tile:focus-visible,.darna-agents-pagination button:focus-visible,.darna-agents-reset:focus-visible,.darna-agent-enquiry:focus-visible{outline:3px solid #33a1e0;outline-offset:5px}
+.darna-agents-empty{padding:44px 24px;text-align:center;border:1px solid #d8dfe3;border-radius:12px;color:#3a506b}.darna-agents-empty h3{font-size:24px;margin:0 0 12px;font-weight:500}.darna-agents-empty p{font-size:17px;line-height:1.5;margin:0}
+.darna-agent-profile{width:min(860px,calc(100vw - 40px));box-sizing:border-box;max-height:calc(100svh - 40px);padding:40px;border:1px solid #c8cfd4;border-radius:18px;background:#f3f6f4;color:#0b132b;overflow:auto;font:inherit;box-shadow:0 24px 90px #0004}
+.darna-agent-profile::backdrop{background:#0b132b99;backdrop-filter:blur(5px)}.darna-agent-profile-close{position:absolute;right:12px;top:10px;display:grid;place-items:center;width:36px;height:36px;border:0;background:transparent;color:#0b132b;font-size:30px;cursor:pointer}
+.darna-agent-profile-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}.darna-agent-profile-body>img{width:100%;max-height:460px;aspect-ratio:4/5;object-fit:cover;object-position:top}.darna-agent-profile-body h2{font-family:'Darna Top Nanum',Georgia,serif;font-weight:400;font-size:clamp(32px,3vw,44px);line-height:1.15;margin:0 0 20px}.darna-agent-profile-body p{font-size:17px;line-height:1.5}.darna-agent-enquiry{display:inline-flex;align-items:center;gap:20px;margin-top:20px;padding:13px 20px;border-radius:30px;background:#0b132b;color:#fff;font-size:16px;text-decoration:none}
+.darna-agents-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+html[data-darna-page="/agents"] .darna-agents-page-agents-page{padding:0}
+html[data-darna-page="/agents"] main>div>section:nth-child(2)>.darna-container-container{box-sizing:border-box;max-width:1440px;padding-inline:clamp(24px,4vw,80px)}
+html[data-darna-page="/agents"] .darna-labeled-section-labeled-section{gap:clamp(32px,5vw,80px);padding-block:clamp(48px,6vw,96px)}
+html[data-darna-page="/agents"] .darna-labeled-section-content{min-width:0;flex:1.4 1 0;max-width:none}
+html[data-darna-page="/agents"] .darna-labeled-section-label-container{min-width:0;flex:1 1 0}
+html[data-darna-page="/agents"] .darna-why-title{font-family:'Darna Top Nanum',Georgia,serif;font-weight:400;font-size:clamp(36px,4.4vw,62px);line-height:1.15}
+@media(max-width:1100px){.darna-agents-card-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 20px}}
+@media(max-width:760px){.darna-agents-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.darna-agents-directory-heading{align-items:start;flex-direction:column;gap:16px}.darna-agents-count{max-width:none;text-align:left}.darna-agent-profile-body{grid-template-columns:1fr}.darna-agent-profile-body>img{max-height:330px;width:auto;max-width:100%;margin:auto}.darna-agent-profile{padding:48px 24px 28px}}
+@media(max-width:479px){.darna-agents-card-grid{grid-template-columns:1fr}.darna-agents-filters label{max-width:none}.darna-agents-hero-copy{padding-inline:24px}.darna-agents-hero-copy h1{font-size:clamp(44px,11vw,54px)}.darna-agents-find{padding-left:18px}.darna-agents-find input{font-size:16px}.darna-agent-profile-link,.darna-agent-photo-shade{opacity:1}.darna-agent-profile-link{transform:none}}
+@media(max-height:540px) and (min-width:650px){.darna-agents-banner{min-height:100svh}.darna-agents-hero-copy{padding-block:100px 30px}.darna-agents-hero-copy h1{font-size:54px}.darna-agents-hero-copy>p{margin-top:14px}.darna-agents-find{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){.darna-agent-photo>img,.darna-agent-photo-shade,.darna-agent-profile-link{transition:none!important}.darna-agent-tile:is(:hover,:focus-visible) img{transform:none}}
+
+.darna-agents-word:not(:last-child){margin-right:.2em}

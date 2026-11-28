@@ -1,0 +1,372 @@
+[
+  {
+    "path": "/neighborhoods/brooklyn/williamsburg",
+    "name": "Riverside Skyline",
+    "region": "Urban Living",
+    "area": "Urban Living",
+    "tagline": "Open city views, tall residential buildings and a greener urban edge.",
+    "image": "/assets/photography/city-river.jpg",
+    "paragraphs": [
+      "A skyline of contemporary residential towers rises above established streets and a broad green landscape. The river-edge setting in the photograph gives the urban scene a more open, spacious character.",
+      "This collection focuses on the relationship between higher-density living and open outlooks. When comparing an apartment, consider the view, the orientation of the rooms and the connection between private space and the wider setting."
+    ],
+    "facts": [
+      {
+        "label": "Architectural character",
+        "items": [
+          "Contemporary residential towers",
+          "A broad green landscape",
+          "Long views across the urban area"
+        ],
+        "text": ""
+      },
+      {
+        "label": "What to look for",
+        "items": [
+          "The relationship between interior and exterior space",
+          "Natural light, outlook and orientation",
+          "The entrance, frontage and surrounding landscape"
+        ],
+        "text": ""
+      },
+      {
+        "label": "A considered perspective",
+        "items": [],
+        "text": "Use the architectural setting as a starting point, then compare the individual property with your own priorities for layout, comfort and everyday use."
+      }
+    ]
+  },
+  {
+    "path": "/neighborhoods/queens/astoria",
+    "name": "Heritage Gardens",
+    "region": "Garden Neighborhoods",
+    "area": "Garden Neighborhoods",
+    "tagline": "Traditional architecture framed by mature trees and generous gardens.",
+    "image": "/assets/photography/garden-home.jpg",
+    "paragraphs": [
+      "A broad covered veranda, gabled roof and mature planting define this traditional residential setting. The house sits comfortably within its lawn, with trees creating privacy and seasonal character.",
+      "The appeal lies in the transition between house and garden. Look closely at the covered outdoor areas, the approach to the entrance and the relationship between established planting and the main living spaces."
+    ],
+    "facts": [
+      {
+        "label": "Architectural character",
+        "items": [
+          "Traditional gabled architecture",
+          "A deep covered veranda",
+          "Mature trees and open lawn"
+        ],
+        "text": ""
+      },
+      {
+        "label": "What to look for",
+        "items": [
+          "The relationship between interior and exterior space",
+          "Natural light, outlook and orientation",
+          "The entrance, frontage and surrounding landscape"
+        ],
+        "text": ""
+      },
+      {
+        "label": "A considered perspective",
+        "items": [],
+        "text": "Use the architectural setting as a starting point, then compare the individual property with your own priorities for layout, comfort and everyday use."
+      }
+    ]
+  },
+  {
+    "path": "/neighborhoods/manhattan/chelsea",
+    "name": "Central Skyline",
+    "region": "Urban Living",
+    "area": "Urban Living",
+    "tagline": "A changing cityscape with contemporary towers and established streets.",
+    "image": "/assets/photography/city-buildings.jpg",
+    "paragraphs": [
+      "Contemporary towers and active construction sit within a wide urban panorama. Established low-rise streets, taller buildings and visible green spaces give the setting a layered architectural character.",
+      "This collection looks at urban change through the built environment. Compare the character of a building with the surrounding scale, the outlook from its rooms and the practical details of its entrance and shared spaces."
+    ],
+    "facts": [
+      {
+        "label": "Architectural character",
+        "items": [
+          "Contemporary tower forms",
+          "A mix of old and new building scales",
+          "A broad urban outlook"
+        ],
+        "text": ""
+      },
+      {
+        "label": "What to look for",
+        "items": [
+          "The relationship between interior and exterior space",
+          "Natural light, outlook and orientation",
+          "The entrance, frontage and surrounding landscape"
+        ],
+        "text": ""
+      },
+      {
+        "label": "A considered perspective",
+        "items": [],
+        "text": "Use the architectural setting as a starting point, then compare the individual property with your own priorities for layout, comfort and everyday use."
+      }
+    ]
+  },
+  {
+    "path": "/neighborhoods/manhattan/upper-west-side",
+    "name": "Cedar Park",
+    "region": "Residential Streets",
+    "area": "Residential Streets",
+    "tagline": "Red-brick homes, considered frontages and a welcoming arrival.",
+    "image": "/assets/photography/brick-home.jpg",
+    "paragraphs": [
+      "Red brick, white trim and a pitched roof create a familiar residential character. A covered entrance and double garage organise the frontage, while the driveway gives the home a clearly defined approach.",
+      "The focus here is on practical, well-presented housing. Notice the balance between garden and driveway, the position of the entrance and the way the exterior materials will shape the experience of arriving home."
+    ],
+    "facts": [
+      {
+        "label": "Architectural character",
+        "items": [
+          "Red-brick exterior",
+          "Covered front entrance",
+          "Integrated double garage"
+        ],
+        "text": ""
+      },
+      {
+        "label": "What to look for",
+        "items": [
+          "The relationship between interior and exterior space",
+          "Natural light, outlook and orientation",
+          "The entrance, frontage and surrounding landscape"
+        ],
+        "text": ""
+      },
+      {
+        "label": "A considered perspective",
+        "items": [],
+        "text": "Use the architectural setting as a starting point, then compare the individual property with your own priorities for layout, comfort and everyday use."
+      }
+    ]
+  },
+  {
+    "path": "/neighborhoods/hoboken-north-jersey/hoboken",
+    "name": "Metropolitan Quarter",
+    "region": "Urban Living",
+    "area": "Urban Living",
+    "tagline": "A closer perspective on contemporary city living and development.",
+    "image": "/assets/photography/city-aerial.jpg",
+    "paragraphs": [
+      "An elevated view reveals the relationship between residential towers, streets and new development. The photograph captures both the density of the city and the smaller spaces between its buildings.",
+      "Urban property is shaped by more than its floor plan. Consider the surrounding building forms, the quality of the outlook and the distinction between a private interior and the activity of the streets below."
+    ],
+    "facts": [
+      {
+        "label": "Architectural character",
+        "items": [
+          "High-rise residential architecture",
+          "An established street network",
+          "An evolving development setting"
+        ],
+        "text": ""
+      },
+      {
+        "label": "What to look for",
+        "items": [
+          "The relationship between interior and exterior space",
+          "Natural light, outlook and orientation",
+          "The entrance, frontage and surrounding landscape"
+        ],
+        "text": ""
+      },
+      {
+        "label": "A considered perspective",
+        "items": [],
+        "text": "Use the architectural setting as a starting point, then compare the individual property with your own priorities for layout, comfort and everyday use."
+      }
+    ]
+  },
+  {
+    "path": "/neighborhoods/hoboken-north-jersey/downtown-jersey-city",
+    "name": "Heritage Avenue",
+    "region": "Residential Streets",
+    "area": "Residential Streets",
+    "tagline": "Distinctive rooflines, covered verandas and established planting.",
+    "image": "/assets/photography/coastal-home.jpg",
+    "paragraphs": [
+      "Steep gables, projecting rooflines and a wraparound veranda give this home a strong architectural identity. The exterior combines traditional detailing with a sheltered relationship to its garden.",
+      "Character properties reward a closer look at their proportions and original features. Explore how porches, windows and mature planting contribute to the setting, alongside the practical needs of day-to-day use."
+    ],
+    "facts": [
+      {
+        "label": "Architectural character",
+        "items": [
+          "Steep gabled rooflines",
+          "Wraparound covered veranda",
+          "Mature garden edges"
+        ],
+        "text": ""
+      },
+      {
+        "label": "What to look for",
+        "items": [
+          "The relationship between interior and exterior space",
+          "Natural light, outlook and orientation",
+          "The entrance, frontage and surrounding landscape"
+        ],
+        "text": ""
+      },
+      {
+        "label": "A considered perspective",
+        "items": [],
+        "text": "Use the architectural setting as a starting point, then compare the individual property with your own priorities for layout, comfort and everyday use."
+      }
+    ]
+  },
+  {
+    "path": "/neighborhoods/hoboken-north-jersey/weehawken",
+    "name": "Maple Grove",
+    "region": "Residential Streets",
+    "area": "Residential Streets",
+    "tagline": "A composed residential street with porches, lawns and clear frontages.",
+    "image": "/assets/photography/suburban-home.jpg",
+    "paragraphs": [
+      "A red-fronted house with white detailing stands within a tidy residential streetscape. Front lawns, planting beds and a direct pedestrian path give the setting an ordered, approachable feel.",
+      "The appeal is in the everyday details: a defined front entrance, a manageable garden and a comfortable relationship with neighboring homes. Compare the frontage with the way you would like to use your outdoor space."
+    ],
+    "facts": [
+      {
+        "label": "Architectural character",
+        "items": [
+          "Covered porch entrance",
+          "Defined garden frontage",
+          "Coordinated residential architecture"
+        ],
+        "text": ""
+      },
+      {
+        "label": "What to look for",
+        "items": [
+          "The relationship between interior and exterior space",
+          "Natural light, outlook and orientation",
+          "The entrance, frontage and surrounding landscape"
+        ],
+        "text": ""
+      },
+      {
+        "label": "A considered perspective",
+        "items": [],
+        "text": "Use the architectural setting as a starting point, then compare the individual property with your own priorities for layout, comfort and everyday use."
+      }
+    ]
+  },
+  {
+    "path": "/neighborhoods/greater-hartford/west-hartford",
+    "name": "Courtyard District",
+    "region": "Garden Neighborhoods",
+    "area": "Garden Neighborhoods",
+    "tagline": "Low-profile architecture with clean lines and a sheltered entrance.",
+    "image": "/assets/photography/timber-home.jpg",
+    "paragraphs": [
+      "A contemporary single-storey residence uses pale walls, dark glazing and a low roofline to create a calm, horizontal composition. A broad forecourt leads towards a recessed front entrance.",
+      "This collection explores homes with a direct relationship to the ground. Look at the circulation around the building, the position of its doors and windows and the way the outdoor approach connects with the interior."
+    ],
+    "facts": [
+      {
+        "label": "Architectural character",
+        "items": [
+          "Single-storey contemporary form",
+          "Dark-framed windows",
+          "Sheltered, recessed entrance"
+        ],
+        "text": ""
+      },
+      {
+        "label": "What to look for",
+        "items": [
+          "The relationship between interior and exterior space",
+          "Natural light, outlook and orientation",
+          "The entrance, frontage and surrounding landscape"
+        ],
+        "text": ""
+      },
+      {
+        "label": "A considered perspective",
+        "items": [],
+        "text": "Use the architectural setting as a starting point, then compare the individual property with your own priorities for layout, comfort and everyday use."
+      }
+    ]
+  },
+  {
+    "path": "/neighborhoods/greater-hartford/hartford-west-end",
+    "name": "Willow Park",
+    "region": "Residential Streets",
+    "area": "Residential Streets",
+    "tagline": "Contemporary family-scale homes with lawns and a polished frontage.",
+    "image": "/assets/photography/family-home.jpg",
+    "paragraphs": [
+      "Pitched roofs, pale masonry and darker upper cladding create a coherent residential streetscape. Open lawns and integrated garages give the homes a practical, well-maintained appearance.",
+      "The setting brings together familiar house forms and contemporary finishes. Consider how the entrance, parking and garden areas relate to the interior layout and the everyday needs of a household."
+    ],
+    "facts": [
+      {
+        "label": "Architectural character",
+        "items": [
+          "Pitched roof architecture",
+          "Open front lawns",
+          "Integrated garage frontage"
+        ],
+        "text": ""
+      },
+      {
+        "label": "What to look for",
+        "items": [
+          "The relationship between interior and exterior space",
+          "Natural light, outlook and orientation",
+          "The entrance, frontage and surrounding landscape"
+        ],
+        "text": ""
+      },
+      {
+        "label": "A considered perspective",
+        "items": [],
+        "text": "Use the architectural setting as a starting point, then compare the individual property with your own priorities for layout, comfort and everyday use."
+      }
+    ]
+  },
+  {
+    "path": "/neighborhoods/greater-hartford/glastonbury",
+    "name": "Canopy Lane",
+    "region": "Garden Neighborhoods",
+    "area": "Garden Neighborhoods",
+    "tagline": "A leafy residential setting with a traditional home beneath mature trees.",
+    "image": "/assets/photography/front-porch.jpg",
+    "paragraphs": [
+      "Large shade trees frame a traditional house with pale exterior detailing and a sheltered front porch. The layered planting gives the home a quiet, established presence within its surroundings.",
+      "The character comes from the balance of architecture and landscape. Pay attention to the entrance approach, the cover provided by trees and the way a garden can define the feel of a home before you step inside."
+    ],
+    "facts": [
+      {
+        "label": "Architectural character",
+        "items": [
+          "Mature tree canopy",
+          "Sheltered front porch",
+          "A layered garden setting"
+        ],
+        "text": ""
+      },
+      {
+        "label": "What to look for",
+        "items": [
+          "The relationship between interior and exterior space",
+          "Natural light, outlook and orientation",
+          "The entrance, frontage and surrounding landscape"
+        ],
+        "text": ""
+      },
+      {
+        "label": "A considered perspective",
+        "items": [],
+        "text": "Use the architectural setting as a starting point, then compare the individual property with your own priorities for layout, comfort and everyday use."
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "name": "darna-real-estate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": "24.x"},
+  "scripts": {"start": "node dev.mjs", "build": "node scripts/build.mjs", "check": "node scripts/check.mjs"}
+}

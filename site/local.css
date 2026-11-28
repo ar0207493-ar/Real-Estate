@@ -1,0 +1,224 @@
+.darna-local-notice{width:min(90vw,520px);padding:38px;border:1px solid #3a506b;border-radius:18px;color:#0b132b;background:#f3f6f4;box-shadow:0 24px 90px #0b132b44;font-family:Arial,sans-serif;pointer-events:auto}
+.darna-local-notice::backdrop{background:#0b132b88;backdrop-filter:blur(4px)}
+.darna-local-notice h2{font-family:Georgia,serif;font-size:28px;line-height:1.2;margin:8px 0 20px}
+.darna-local-notice p{font-size:16px;line-height:1.65;margin:0}
+.darna-local-notice button{position:absolute;right:14px;top:10px;border:0;background:transparent;font-size:26px;color:inherit;cursor:pointer}
+[data-darna-logo]{display:block;color:inherit;overflow:visible}
+.darna-offline-map{display:grid;place-items:center;text-align:center;min-height:300px;height:100%;padding:36px;background:#eef1f2;color:#3a506b;font-size:16px;line-height:1.6;border:1px solid #d5dce0}
+html[data-darna-page="/search"] main::before{content:"Illustrative real photography · Saved examples · Availability is not connected";display:block;margin:95px auto 20px;padding:12px 20px;max-width:1280px;background:#eef1f2;color:#3a506b;font-size:15px;line-height:1.5;text-align:center}
+/* A single camera photograph replaces the former rendered cutout collage.
+   Keep the original DOM/ref nodes for the outline-to-photo-mask timeline. */
+.darna-hero-house{inset:-6% 0!important;top:-6%!important;height:112%!important}
+.darna-hero-house img{width:100%;height:100%;object-fit:cover!important;object-position:50% 58%!important}
+.darna-hero-back{transform:none!important;background:#000}
+.darna-hero-back img{opacity:0!important}
+.darna-hero-content-2{position:relative;z-index:6}
+.darna-hero-content-2{align-items:start;padding:clamp(135px,22vh,240px) 0 0}
+.darna-hero-title-2 h1{font-size:clamp(44px,7vw,110px);line-height:1.06}
+.darna-hero-text{font-size:clamp(17px,1.55vw,23px);line-height:1.5;margin-top:24px}
+.darna-hero-actions{margin-top:28px}
+.darna-hero-actions button{font-size:16px;padding:16px 28px;line-height:1.5}
+.darna-hero-actions button svg{width:20px;height:20px}
+@media(max-width:767px){.darna-hero-content-2{padding:150px 0 0}.darna-hero-content-2>.darna-container-container{padding-left:28px;padding-right:28px}.darna-hero-title-2 h1{font-size:clamp(42px,8vw,60px);line-height:1.08}.darna-hero-text{font-size:18px;line-height:1.5;margin-top:20px}.darna-hero-actions{margin-top:24px}}
+.darna-hero-logo-2{z-index:7}
+.darna-hero-clouds,.darna-hero-smoke{display:none!important}
+.darna-hero-bg::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.66),rgba(0,0,0,.6) 48%,rgba(0,0,0,.58))}
+.darna-hero-composite{z-index:4}
+.darna-hero-overlay{display:none!important}
+.darna-photography-note{padding:10px 20px;background:#f3f6f4;color:#3a506b;font-size:14px;line-height:1.5;text-align:center}
+.darna-photography-note a{text-decoration:underline;text-underline-offset:3px}
+.darna-hero-root{visibility:visible!important}
+
+.darna-hero-content-2,.darna-hero-title-2 h1,.darna-hero-text,.darna-hero-text .darna-em{color:#fff}
+.darna-hero-text .darna-em{opacity:.95}
+.darna-hero-actions button{background:rgba(11,19,43,.58);color:#fff;border:1px solid rgba(255,255,255,.65)}
+.darna-hero-actions button:hover{background:#fff;color:#0b132b}
+.darna-header-wrapper{background:#0b132b!important}
+.darna-header-wrapper.darna-header-transparent:not(.darna-header--fixed):not(.darna-header--opened){background:transparent!important}
+.darna-header-wrapper .darna-header-content,.darna-header-wrapper .darna-header-burger-control{color:#fff!important}
+.darna-header-nav-item span{transition-duration:.22s}
+.darna-header-actions a{color:#fff;border:1px solid rgba(255,255,255,.5)}
+.darna-burger-menu-backdrop,.darna-burger-menu-wrapper{background:#0b132b!important;color:#fff}
+.darna-burger-menu-content,.darna-burger-menu-nav-item,.darna-burger-menu-nav-sub-item{color:#fff}
+.darna-burger-menu-actions a{color:#fff}
+.darna-drop-menu-drop-menu{color:#0b132b;background:#fff}
+.darna-header-content{grid-template-columns:auto 1fr auto;gap:clamp(18px,2.2vw,34px)}
+.darna-header-nav{gap:clamp(14px,1.65vw,28px)}
+.darna-header-nav-item{font-size:clamp(14px,1vw,17px);line-height:1.4}
+.darna-header-actions a{font-size:14px}
+@media(max-width:1100px){.darna-header-nav{display:none!important}.darna-header-burger-control{display:flex!important}.darna-header-content{grid-template-columns:1fr auto}.darna-header-actions{display:none!important}.darna-header-content{min-height:76px;padding-top:14px;padding-bottom:14px}.darna-burger-btn-btn{width:32px;height:26px}.darna-burger-menu-nav-item{font-size:clamp(26px,4vw,40px)}.darna-burger-menu-nav-sub-item{font-size:18px}.darna-burger-menu-content{padding-top:100px}}
+@media(min-width:1101px){.darna-header-burger-control{display:none!important}}
+@media(max-height:520px){.darna-hero-content-2{padding-top:100px!important}.darna-hero-title-2 h1{font-size:clamp(32px,6vw,52px)}.darna-hero-text{font-size:16px;margin-top:12px}.darna-hero-actions{margin-top:16px}.darna-hero-actions button{padding:10px 22px}}
+@media(prefers-reduced-motion:reduce){.darna-hero-root,.darna-hero-house img{animation:none!important}.darna-header-wrapper,.darna-header-nav-item span{transition:none!important}}
+
+/* Keep readable rem sizes on tablets and align the full-bleed hero with the header. */
+html{font-size:clamp(8px,2.6666666667vw,10px)}
+@media(min-width:1101px){html{font-size:clamp(8px,.5208333333vw,10px)}}
+.darna-header-content{min-height:84px}
+.darna-hero-root{margin-top:-84px}
+.darna-header-logo{width:max-content}
+.darna-header-wrapper .darna-container-container{max-width:1440px;margin-inline:auto;box-sizing:border-box}
+@media(max-width:1100px){.darna-header-content{min-height:76px}.darna-hero-root{margin-top:-76px}.darna-burger-menu-nav{padding:24px clamp(24px,5vw,48px);gap:20px}.darna-burger-menu-content{padding-top:0}.darna-burger-menu-actions{font-size:16px}}
+
+.darna-list-view-list .darna-hover-gallery-hover-gallery{margin:0!important;min-width:0}
+@media(max-width:1100px){.darna-list-view-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,315px),1fr));gap:28px 20px}}
+
+.darna-assymetric-cols-col{min-width:0}
+@media(min-width:1101px){.darna-assymetric-cols-row .darna-assymetric-cols-col:nth-child(2){flex-basis:64%;flex-shrink:1;min-width:0}}
+
+@media(min-width:1101px){.darna-latest-posts-grid,.darna-post-entry-grid{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.darna-latest-posts-grid>*,.darna-post-entry-grid>*{min-width:0}}
+
+@media(min-width:1101px){.darna-filters-bar-content{grid-template-columns:minmax(190px,.85fr) minmax(0,2fr) auto;gap:clamp(12px,1.5vw,28px)}.darna-filters-bar-content>*{min-width:0}}
+
+/* Keep the footer brand on one line; flattened glyphs survive the wipe cleanup. */
+.darna-footer-wrapper .darna-container-container{max-width:1440px;margin-inline:auto;box-sizing:border-box}
+.darna-footer-content{padding-top:72px;padding-bottom:32px;gap:48px}
+.darna-footer-content>*{min-width:0}
+.darna-footer-logo{margin-top:0}
+.darna-footer-logo svg{display:block;width:100%!important;height:auto!important;max-width:100%;overflow:visible;aspect-ratio:5/1}
+.darna-footer-contacts{gap:32px;margin-top:40px}
+.darna-footer-contacts>*{min-width:0;flex:1}
+@media(min-width:1101px){.darna-footer-content{grid-template-columns:minmax(0,1.4fr) minmax(0,.9fr)}.darna-footer-links{gap:32px}.darna-footer-contacts{gap:clamp(24px,4vw,64px)}}
+@media(max-width:600px){.darna-footer-content{padding-top:48px;gap:32px}.darna-footer-contacts{margin-top:32px}.darna-footer-links{margin-top:0}.darna-footer-logo svg{width:100%!important}}
+
+.darna-footer-contact-value{font-size:16px;line-height:1.5}
+.darna-footer-contact-label{font-size:14px;line-height:1.5}
+.darna-footer-copyright-container{flex-wrap:wrap;gap:16px 24px;font-size:14px;line-height:1.5;margin-top:0}
+.darna-footer-copyright-container>*{max-width:100%;min-width:0}
+
+/* The newsletter must fit its grid track, including its submit arrow. */
+.darna-footer-newsletter-container{width:100%!important;max-width:100%;min-width:0}
+.darna-footer-newsletter-form{width:100%;max-width:100%;position:relative}
+.darna-footer-newsletter-form input{width:100%!important;max-width:100%;box-sizing:border-box;padding-right:48px}
+.darna-footer-links{min-width:0;gap:24px}
+.darna-footer-contacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.darna-footer-contact-value{overflow-wrap:anywhere}
+.darna-footer-copyright-container{border-top:1px solid #ffffff26;padding-top:24px}
+@media(max-width:767px){.darna-footer-contacts{grid-template-columns:1fr;gap:24px}}
+.darna-features-item{isolation:isolate;overflow:hidden}
+.darna-features-item-bg::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.18);transition:background .45s ease}
+.darna-features-item-bg img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.darna-features-item:hover .darna-features-item-bg::after,.darna-features-item:focus-within .darna-features-item-bg::after{background:rgba(0,0,0,.64)}
+.darna-features-item:hover .darna-features-item-bg img,.darna-features-item:focus-within .darna-features-item-bg img{transform:scale(1.055)}
+.darna-features-item-title,.darna-features-item-text,.darna-features-item-more{position:relative;z-index:2}
+.darna-features-item-text{color:#fff!important;transition:opacity .4s,transform .4s}
+.darna-testimonials-preview{overflow:hidden}
+@media(prefers-reduced-motion:reduce){.darna-features-item-bg::after,.darna-features-item-bg img,.darna-features-item-text{transition:none!important}}
+
+/* Hover changes only composited layers, never the card columns or text layout. */
+@media(min-width:1101px){.darna-features-items,.darna-features-items:has(.darna-features-item:hover){grid-template-columns:repeat(3,minmax(0,1fr))!important;transition:none}.darna-features-item{min-width:0}}
+.darna-features-item{grid-template-rows:auto 1fr auto;align-items:start}
+.darna-features-item-more{align-self:end}
+.darna-features-item:focus-within .darna-features-item-text{opacity:1}
+.darna-features-item-title{min-width:0;max-width:100%}
+.darna-features-item-text{min-width:0}
+.darna-features-item-bg::after{background:rgba(0,0,0,.64);opacity:.28125;transition:opacity .5s ease}
+.darna-features-item:hover .darna-features-item-bg::after,.darna-features-item:focus-within .darna-features-item-bg::after{background:rgba(0,0,0,.64);opacity:1}
+.darna-features-item-bg img{will-change:transform;backface-visibility:hidden}
+.darna-services-item>div{grid-template-rows:auto 1fr;gap:24px}
+@media(min-width:1101px){.darna-services-item>div{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);grid-template-rows:1fr;gap:clamp(32px,6vw,100px)}}
+/* Full-width footer content with a consistent responsive outer gutter. */
+.darna-footer-wrapper .darna-container-container{width:100%;max-width:none;padding-inline:clamp(24px,4vw,80px)}
+.darna-review-photo-stack{position:relative;isolation:isolate;width:100%;height:100%;overflow:hidden}
+.darna-review-photo-stack>img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;max-width:none}
+.darna-review-photo-layer{z-index:1;will-change:transform;backface-visibility:hidden}
+.darna-footer-social-link{display:inline-flex!important;align-items:center;gap:12px;color:#fff}
+.darna-social-icon{display:block;flex:0 0 20px;width:20px;height:20px;color:#fff}
+.darna-social-roll{display:block;overflow:hidden;line-height:1.5}
+.darna-social-roll>span{position:relative;display:block;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.darna-social-roll>span::after{content:attr(data-label);position:absolute;display:block;top:105%;left:0;white-space:nowrap}
+.darna-footer-social-link:is(:hover,:focus-visible) .darna-social-roll>span{transform:translateY(-105%)}
+/* Only the film breaks out; the introductory text retains its centered grid. */
+.darna-why-us-root>.darna-container-container{max-width:none;width:100%;padding-inline:0}
+.darna-why-us-grid{box-sizing:border-box;width:100%;max-width:1440px;margin-inline:auto;padding-inline:clamp(24px,4vw,80px)}
+.darna-why-us-preview{width:100%;margin-inline:0}
+.darna-why-us-preview video{display:block;width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){.darna-social-roll>span{transition:none!important}.darna-footer-social-link:is(:hover,:focus-visible) .darna-social-roll>span{transform:none}}
+/* About: full-bleed video hero and bounded, readable editorial sections. */
+.darna-about-page-banner{padding:0 0 clamp(48px,6vw,96px)}
+.darna-about-page-banner>.darna-container-container{width:100%;max-width:none;padding:0}
+.darna-about-hero{display:grid;grid-template-areas:"hero";position:relative;isolation:isolate;overflow:hidden;background:#0b132b;color:#fff}
+.darna-about-hero>.darna-about-page-banner-img{grid-area:hero;position:relative;width:100%;height:clamp(480px,80svh,820px);max-height:none;aspect-ratio:auto;margin:0;background:#0b132b url('/assets/photography/office-daylight.jpg') center/cover}
+.darna-about-hero>.darna-about-page-banner-img::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.58);pointer-events:none}
+.darna-about-hero>.darna-about-page-banner-img video{display:block;width:100%;height:100%;object-fit:cover}
+.darna-about-hero>div:first-child{grid-area:hero;align-self:center;z-index:1;min-width:0;padding-inline:24px;transform:translateY(-34px)}
+.darna-about-page-banner-title h1{color:#fff;text-align:center;font-family:'Darna Top Nanum',Georgia,serif;font-weight:400;font-size:clamp(60px,8vw,136px);line-height:1.1;letter-spacing:-.035em}
+.darna-about-hero>.darna-about-page-banner-subtitle{grid-area:hero;align-self:center;justify-self:center;z-index:1;width:min(100%,680px);box-sizing:border-box;padding-inline:24px;margin:0;color:#fff;text-align:center;font-size:clamp(17px,1.8vw,24px);line-height:1.5;transform:translateY(clamp(54px,7vw,100px))}
+.darna-about-page-banner-description{box-sizing:border-box;width:100%;max-width:1440px;margin:clamp(40px,5vw,80px) auto 0;padding-inline:clamp(24px,4vw,80px);font-size:clamp(24px,2.8vw,42px);line-height:1.3}
+.darna-about-page-wrapper>section:not(.darna-about-page-banner)>.darna-container-container{box-sizing:border-box;max-width:1440px;padding-inline:clamp(24px,4vw,80px)}
+.darna-about-page-join-img{width:100%;height:auto;aspect-ratio:16/7;max-height:620px;margin:0;overflow:hidden;background:#0b132b url('/assets/photography/office-reception.jpg') center/cover}
+.darna-about-page-join-img video{display:block;width:100%;height:100%;object-fit:cover}
+.darna-about-page-row>*{min-width:0}
+@media(min-width:1101px){.darna-about-page-row .darna-about-page-col:nth-child(2){flex-basis:64%;flex-shrink:1}}
+@media(max-width:1100px){.darna-about-page-who-we-are-img{margin-inline:0;max-height:none;aspect-ratio:4/3}.darna-about-page-join-img{aspect-ratio:4/3;max-height:none}.darna-about-page-join{padding-top:32px}}
+@media(max-height:540px) and (min-width:650px){.darna-about-hero>.darna-about-page-banner-img{height:100svh;min-height:360px}.darna-about-page-banner-title h1{font-size:64px}.darna-about-hero>.darna-about-page-banner-subtitle{transform:translateY(54px)}}
+/* Services uses the same media-first page rhythm as About. */
+html[data-darna-page="/services"] main .darna-container-container{box-sizing:border-box;width:100%;max-width:1440px;padding-inline:clamp(24px,4vw,80px)}
+html[data-darna-page="/services"] .darna-hero-wrapper-2{padding:0 0 clamp(48px,6vw,96px)}
+html[data-darna-page="/services"] .darna-hero-wrapper-2>.darna-container-container{max-width:none;padding:0}
+.darna-services-hero{display:grid;grid-template-areas:"hero";position:relative;isolation:isolate;overflow:hidden;color:#fff;background:#0b132b url('/_next/static/media/4e9ab250c1a86b850ef1dc08987ee1c2e196ef66.5eb268c3.jpg') center/cover}
+.darna-services-hero::after{content:"";position:absolute;inset:0;z-index:1;background:rgba(0,0,0,.6);pointer-events:none}
+.darna-services-hero>div:first-child{grid-area:hero;z-index:2;align-self:center;box-sizing:border-box;width:100%;max-width:1100px;justify-self:center;padding:90px 24px 32px;text-align:center}
+.darna-services-hero>.darna-hero-image{grid-area:hero;position:relative;z-index:0;width:100%;height:clamp(500px,80svh,820px);max-height:none;margin:0;aspect-ratio:auto}
+.darna-services-hero>.darna-hero-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.darna-services-hero .darna-hero-title-3 h1{font-family:'Darna Top Nanum',Georgia,serif;font-weight:400;font-size:clamp(44px,6.8vw,108px);line-height:1.08;letter-spacing:-.035em;text-align:center;color:#fff}
+.darna-services-hero .darna-hero-title-3 h1>div{display:block}
+.darna-services-hero .darna-hero-subtitle{margin-top:28px;font-size:clamp(17px,1.8vw,24px);line-height:1.5;color:#fff;text-align:center}
+html[data-darna-page="/services"] .darna-hero-description-2{box-sizing:border-box;max-width:1440px;margin:clamp(40px,5vw,80px) auto 0;padding-inline:clamp(24px,4vw,80px);font-size:clamp(24px,2.8vw,42px);line-height:1.3}
+html[data-darna-page="/services"] main h2{font-family:'Darna Top Nanum',Georgia,serif;font-weight:400}
+html[data-darna-page="/services"] :is(.darna-our-services-wrapper,.darna-why-us-wrapper,.darna-discover-wrapper,.darna-stories-wrapper,.darna-explore-wrapper){padding-block:clamp(48px,6vw,96px)}
+html[data-darna-page="/services"] .darna-our-services-title h2{font-size:clamp(40px,4.6vw,68px);line-height:1.1}
+html[data-darna-page="/services"] .darna-our-services-items{margin-top:40px}
+html[data-darna-page="/services"] .darna-our-services-item{display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);align-items:start;padding-block:40px;min-height:0}
+html[data-darna-page="/services"] .darna-our-services-item::before{margin-top:4px}
+html[data-darna-page="/services"] .darna-our-services-item-title{margin:0;max-width:none;min-width:0;font-size:clamp(26px,2.6vw,38px);line-height:1.2}
+html[data-darna-page="/services"] .darna-our-services-item-description{margin:0;min-width:0;font-size:clamp(17px,1.5vw,20px);line-height:1.6}
+html[data-darna-page="/services"] :is(.darna-why-us-row,.darna-discover-row,.darna-explore-row){gap:clamp(32px,5vw,80px)}
+html[data-darna-page="/services"] :is(.darna-why-us-col,.darna-discover-col,.darna-explore-col){min-width:0}
+html[data-darna-page="/services"] .darna-why-us-row .darna-why-us-col:nth-child(2){flex:0 1 64%;gap:40px}
+html[data-darna-page="/services"] .darna-why-us-particle-image{margin-top:100px;aspect-ratio:4/5;max-height:400px}
+html[data-darna-page="/services"] .darna-why-us-image{width:100%;margin:0;aspect-ratio:4/3;max-height:none}
+html[data-darna-page="/services"] .darna-why-us-title h2{font-size:clamp(36px,4.2vw,64px);line-height:1.15}
+html[data-darna-page="/services"] .darna-discover-row .darna-discover-col:nth-child(2){flex:0 1 54%}
+html[data-darna-page="/services"] .darna-discover-title h2{font-size:clamp(40px,4.6vw,68px);line-height:1.1}
+html[data-darna-page="/services"] .darna-discover-description{font-size:clamp(18px,1.7vw,24px);line-height:1.5}
+html[data-darna-page="/services"] .darna-discover-slider-wrapper{margin-top:48px}
+html[data-darna-page="/services"] .darna-discover-card-image{height:auto;aspect-ratio:4/3}
+html[data-darna-page="/services"] .darna-stories-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;padding-bottom:40px}
+html[data-darna-page="/services"] .darna-stories-head>*{min-width:0;max-width:100%}
+html[data-darna-page="/services"] .darna-stories-title h2{font-size:clamp(40px,4.6vw,68px);line-height:1.1}
+html[data-darna-page="/services"] .darna-stories-stories{display:grid;margin-top:40px}
+html[data-darna-page="/services"] .darna-stories-story{grid-area:1/1;position:relative;top:auto;left:auto;height:auto;visibility:hidden;transition:opacity .3s;transition-delay:0}
+html[data-darna-page="/services"] .darna-stories-story.darna-stories-active{visibility:visible}
+html[data-darna-page="/services"] .darna-stories-story-text{font-size:clamp(24px,2.5vw,38px);line-height:1.35}
+html[data-darna-page="/services"] .darna-explore-row .darna-explore-col:first-child{flex:0 1 48%}
+html[data-darna-page="/services"] .darna-explore-image{width:100%;margin:0;aspect-ratio:4/5}
+html[data-darna-page="/services"] .darna-explore-image img{width:100%;height:100%;inset:0;object-fit:cover;object-position:center}
+html[data-darna-page="/services"] .darna-explore-title{font-size:clamp(36px,3.8vw,58px);line-height:1.15}
+html[data-darna-page="/services"] .darna-explore-description{max-width:none;margin-top:32px;font-size:clamp(18px,1.7vw,24px);line-height:1.5}
+html[data-darna-page="/services"] :is(.darna-explore-controls,.darna-discover-controls){flex-wrap:wrap;gap:12px}
+@media(max-width:1100px){
+ html[data-darna-page="/services"] .darna-our-services-item{grid-template-columns:30px minmax(0,1fr);gap:12px 20px;padding-block:28px}
+ html[data-darna-page="/services"] .darna-our-services-item::before{grid-row:1/3}
+ html[data-darna-page="/services"] .darna-our-services-item-description{grid-column:2}
+ html[data-darna-page="/services"] .darna-stories-head{grid-template-columns:1fr;gap:24px}
+ html[data-darna-page="/services"] .darna-explore-image{aspect-ratio:4/3}
+}
+@media(max-height:540px) and (min-width:650px){.darna-services-hero>.darna-hero-image{height:100svh;min-height:380px}.darna-services-hero .darna-hero-title-3 h1{font-size:52px}.darna-services-hero .darna-hero-subtitle{margin-top:20px}}
+html[data-darna-page="/services"] .darna-discover-slider{--slide-width:clamp(260px,34vw,480px);margin:48px 0 0!important}
+html[data-darna-page="/services"] .darna-discover-card{width:clamp(260px,34vw,480px)}
+html[data-darna-page="/services"] .darna-discover-scrollbar{--swiper-scrollbar-sides-offset:0px!important}
+html[data-darna-page="/services"] .darna-discover-card-image{position:relative;overflow:hidden}
+html[data-darna-page="/services"] .darna-discover-card-image::after{content:"";position:absolute;inset:0;pointer-events:none;background:#000;opacity:0;transition:opacity .4s}
+html[data-darna-page="/services"] .darna-discover-card-image img{transition:transform .6s ease}
+html[data-darna-page="/services"] .darna-discover-card:hover .darna-discover-card-image::after{opacity:.18}
+html[data-darna-page="/services"] .darna-discover-card:hover img{transform:scale(1.04)}
+@media(prefers-reduced-motion:reduce){html[data-darna-page="/services"] :is(.darna-stories-story,.darna-discover-card-image img){transition:none!important}html[data-darna-page="/services"] .darna-discover-card-image::after{transition:none!important}html[data-darna-page="/services"] .darna-discover-card:hover img{transform:none}}
+@media(prefers-reduced-motion:reduce){.darna-features-item-bg::after{transition:none!important}.darna-review-photo-layer{will-change:auto}}
+/* Unconfigured Portal/social destinations are absent from navigation. */
+.darna-footer-socials:empty{display:none}
+.darna-footer-links:has(>.darna-footer-socials:empty){display:block}
+.darna-footer-links:has(>.darna-footer-socials:empty) .darna-footer-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;max-width:none;width:100%}
+
+.darna-landing-header-logo svg,.darna-header-logo svg{width:clamp(125px,12vw,180px)!important;height:auto!important;min-height:3.2rem}
+@media(max-width:767px){.darna-landing-header-logo svg,.darna-header-logo svg{width:130px!important;height:auto!important;min-height:2.8rem}}

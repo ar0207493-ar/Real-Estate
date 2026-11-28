@@ -1,0 +1,206 @@
+{
+  "featured": [
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:jamiesittner",
+      "name": "Adam Faris",
+      "photo": "/assets/demo/advisor-01.svg",
+      "title": "Residential Advisor",
+      "company": "Darna Property Studio",
+      "location": "Waterfront Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:tiatucciarone",
+      "name": "Sara Nadeem",
+      "photo": "/assets/demo/advisor-02.svg",
+      "title": "Leasing Consultant",
+      "company": "Darna Property Studio",
+      "location": "City Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:jules",
+      "name": "Omar Haleem",
+      "photo": "/assets/demo/advisor-03.svg",
+      "title": "Property Consultant",
+      "company": "Darna Property Studio",
+      "location": "Garden Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:ttyler",
+      "name": "Lina Kareem",
+      "photo": "/assets/demo/advisor-04.svg",
+      "title": "Residential Advisor",
+      "company": "Darna Property Studio",
+      "location": "Waterfront Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:jodikoenig",
+      "name": "Zain Rafiq",
+      "photo": "/assets/demo/advisor-05.svg",
+      "title": "Leasing Consultant",
+      "company": "Darna Property Studio",
+      "location": "City Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:adam",
+      "name": "Noor Amari",
+      "photo": "/assets/demo/advisor-06.svg",
+      "title": "Property Consultant",
+      "company": "Darna Property Studio",
+      "location": "Garden Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:paulbott",
+      "name": "Rayan Hassan",
+      "photo": "/assets/demo/advisor-07.svg",
+      "title": "Residential Advisor",
+      "company": "Darna Property Studio",
+      "location": "Waterfront Collection"
+    }
+  ],
+  "more": [
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:avi",
+      "name": "Maya Saleem",
+      "photo": "/assets/demo/advisor-08.svg",
+      "title": "Residential Advisor",
+      "company": "Darna Property Studio",
+      "location": "Waterfront Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:joshuadockter",
+      "name": "Idris Malik",
+      "photo": "/assets/demo/advisor-09.svg",
+      "title": "Leasing Consultant",
+      "company": "Darna Property Studio",
+      "location": "City Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:johnmurphy",
+      "name": "Hana Rahim",
+      "photo": "/assets/demo/advisor-10.svg",
+      "title": "Property Consultant",
+      "company": "Darna Property Studio",
+      "location": "Garden Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:annie",
+      "name": "Sami Adnan",
+      "photo": "/assets/demo/advisor-11.svg",
+      "title": "Residential Advisor",
+      "company": "Darna Property Studio",
+      "location": "Waterfront Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:alfred",
+      "name": "Alya Saeed",
+      "photo": "/assets/demo/advisor-12.svg",
+      "title": "Leasing Consultant",
+      "company": "Darna Property Studio",
+      "location": "City Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:martinadechevska",
+      "name": "Daniyal Zaki",
+      "photo": "/assets/demo/advisor-13.svg",
+      "title": "Property Consultant",
+      "company": "Darna Property Studio",
+      "location": "Garden Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:eyal",
+      "name": "Layla Azhar",
+      "photo": "/assets/demo/advisor-14.svg",
+      "title": "Residential Advisor",
+      "company": "Darna Property Studio",
+      "location": "Waterfront Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:cici",
+      "name": "Rami Nasir",
+      "photo": "/assets/demo/advisor-15.svg",
+      "title": "Leasing Consultant",
+      "company": "Darna Property Studio",
+      "location": "City Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:uzi",
+      "name": "Amal Dani",
+      "photo": "/assets/demo/advisor-16.svg",
+      "title": "Property Consultant",
+      "company": "Darna Property Studio",
+      "location": "Garden Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:oferavital",
+      "name": "Faris Hadi",
+      "photo": "/assets/demo/advisor-17.svg",
+      "title": "Residential Advisor",
+      "company": "Darna Property Studio",
+      "location": "Waterfront Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:pbaez",
+      "name": "Nadia Rauf",
+      "photo": "/assets/demo/advisor-18.svg",
+      "title": "Leasing Consultant",
+      "company": "Darna Property Studio",
+      "location": "City Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:olgabilukhta",
+      "name": "Salim Anwar",
+      "photo": "/assets/demo/advisor-19.svg",
+      "title": "Property Consultant",
+      "company": "Darna Property Studio",
+      "location": "Garden Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:olgamysovskaya",
+      "name": "Zoya Amin",
+      "photo": "/assets/demo/advisor-20.svg",
+      "title": "Residential Advisor",
+      "company": "Darna Property Studio",
+      "location": "Waterfront Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:donnackelly",
+      "name": "Amir Saleh",
+      "photo": "/assets/demo/advisor-21.svg",
+      "title": "Leasing Consultant",
+      "company": "Darna Property Studio",
+      "location": "City Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:mahmoudwafy",
+      "name": "Mira Haris",
+      "photo": "/assets/demo/advisor-22.svg",
+      "title": "Property Consultant",
+      "company": "Darna Property Studio",
+      "location": "Garden Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:ytomizawa",
+      "name": "Nabil Osman",
+      "photo": "/assets/demo/advisor-23.svg",
+      "title": "Residential Advisor",
+      "company": "Darna Property Studio",
+      "location": "Waterfront Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:james",
+      "name": "Rida Khalil",
+      "photo": "/assets/demo/advisor-24.svg",
+      "title": "Leasing Consultant",
+      "company": "Darna Property Studio",
+      "location": "City Collection"
+    },
+    {
+      "id": "fe227d84-0622-11ef-ac8b-8692219fe2d2:jforero",
+      "name": "Hadi Jamal",
+      "photo": "/assets/demo/advisor-25.svg",
+      "title": "Property Consultant",
+      "company": "Darna Property Studio",
+      "location": "Garden Collection"
+    }
+  ]
+}

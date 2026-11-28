@@ -1,0 +1,14 @@
+import fs from 'node:fs/promises';
+import {parse} from 'acorn';import * as walk from 'acorn-walk';import MagicString from 'magic-string';
+import {transform} from 'esbuild';
+import React from 'react';
+import {renderToString} from 'react-dom/server';
+const source=await fs.readFile('brand-top/top.jsx','utf8');let {code}=await transform(source,{loader:'jsx',format:'iife',globalName:'DarnaTopSource',jsxFactory:'React.createElement',jsxFragment:'React.Fragment',target:'es2020'});const mapping=JSON.parse(await fs.readFile('brand-top/class-names.json','utf8'));delete mapping.webp;delete mapping.woff2;
+const esc=x=>x.replace(/[.*+?^${}()|[\\]\\\\]/g,'\\$&');
+const rename=value=>{for(const [from,to]of Object.entries(mapping).sort((a,b)=>b[0].length-a[0].length))value=value.replace(new RegExp('(?<![\\w-])'+esc(from)+'(?![\\w-])','g'),to);return value};
+const output=new MagicString(code);walk.simple(parse(code,{ecmaVersion:'latest'}),{Literal(node){if(typeof node.value==='string'){const value=rename(node.value);if(value!==node.value)output.overwrite(node.start,node.end,JSON.stringify(value))}},TemplateElement(node){const value=rename(node.value.raw);if(value!==node.value.raw)output.overwrite(node.start,node.end,value)}});code=output.toString();
+await fs.writeFile('brand-top/compiled.js',code);
+const factory=Function(code+';return DarnaTopSource.createDarnaTop;')();const {Header,Banner}=factory(id=>id===12115?React:{});
+for(const[color,name]of[['transparent','header-home'],['light','header-interior']])await fs.writeFile(`brand-top/${name}.html`,renderToString(React.createElement(Header,{color})));
+await fs.writeFile('brand-top/banner.html',renderToString(React.createElement(Banner)));
+console.log('Compiled reference header/banner and matching SSR markup');

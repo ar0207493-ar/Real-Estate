@@ -1,0 +1,31 @@
+.darna-press-hero{position:relative;isolation:isolate;display:grid;place-items:center;overflow:hidden;background:#0b132b;color:#fff;min-height:clamp(500px,78svh,800px)}
+.darna-press-hero-photo{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center}
+.darna-press-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(0,0,0,.6)}
+.darna-press-hero-copy{box-sizing:border-box;text-align:center;width:100%;max-width:1200px;padding:140px 24px 70px}
+.darna-press-hero h1{font-family:'Darna Top Nanum',Georgia,serif;font-weight:400;font-size:clamp(50px,7.4vw,112px);line-height:1.15;letter-spacing:-.035em;margin:0;color:#fff}
+.darna-press-word{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em;margin:0 -.04em}.darna-press-word>span{display:inline-block}
+.darna-press-hero-copy>p{font-size:clamp(18px,1.8vw,24px);line-height:1.5;margin:26px 0 0;color:#fff}
+.darna-press-browse{display:inline-flex;align-items:center;gap:32px;border:1px solid #fff9;border-radius:32px;color:#fff;padding:14px 24px;margin-top:32px;font-size:16px;line-height:1.5;text-decoration:none;transition:background .3s,color .3s}.darna-press-browse:hover{background:#fff;color:#0b132b}
+.darna-press-container{box-sizing:border-box;width:100%;max-width:1440px;margin-inline:auto;padding-inline:clamp(24px,4vw,80px)}
+.darna-press-stories{padding-block:clamp(48px,6vw,96px);scroll-margin-top:115px}
+.darna-press-section-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:40px}.darna-press-section-heading h2{font-family:'Darna Top Nanum',Georgia,serif;font-size:clamp(38px,4.4vw,62px);line-height:1.1;letter-spacing:-.035em;font-weight:400;color:#0b132b;margin:0}.darna-press-section-heading>p{font-size:16px;line-height:1.5;color:#3a506b;margin:0}
+.darna-press-eyebrow{font-size:12px;font-weight:500;line-height:1.5;letter-spacing:.15em;text-transform:uppercase;color:#3a506b;margin:0 0 12px}
+.darna-press-feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;padding:32px 0;border-top:1px solid #d4dce1;border-bottom:1px solid #d4dce1}
+.darna-press-feature-image{display:block;position:relative;isolation:isolate;overflow:hidden;border:0;padding:0;width:100%;aspect-ratio:4/3;background:#e3e8e9;cursor:pointer;text-align:left}
+.darna-press-feature-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.darna-press-feature-image::after{content:"";position:absolute;inset:0;background:#000;opacity:0;transition:opacity .4s}
+.darna-press-feature-image>span{position:absolute;z-index:1;bottom:20px;left:20px;color:#fff;font-size:16px;line-height:1.5;opacity:0;transform:translateY(10px);transition:transform .4s,opacity .4s}
+.darna-press-feature-image:is(:hover,:focus-visible) img{transform:scale(1.045)}.darna-press-feature-image:is(:hover,:focus-visible)::after{opacity:.3}.darna-press-feature-image:is(:hover,:focus-visible)>span{opacity:1;transform:none}
+.darna-press-feature-copy{min-width:0}.darna-press-feature time,.darna-press-article time{font-size:15px;line-height:1.5;color:#3a506b}.darna-press-feature h3{font-size:clamp(25px,2.4vw,36px);line-height:1.25;font-weight:500;letter-spacing:-.02em;margin:20px 0}
+.darna-press-feature h3 button{border:0;padding:0;background:transparent;color:#0b132b;font:inherit;text-align:left;cursor:pointer}.darna-press-feature-copy>p{font-size:17px;line-height:1.6;color:#4e5a69;margin:0}
+.darna-press-read{display:inline-flex;align-items:center;gap:32px;border:1px solid #b9c5cd;border-radius:32px;background:#fff;color:#0b132b;font:inherit;font-size:16px;padding:13px 23px;margin-top:28px;cursor:pointer;transition:background .3s,color .3s}.darna-press-read:hover{background:#0b132b;color:#fff}
+.darna-press-article{box-sizing:border-box;width:min(980px,calc(100vw - 40px));max-height:calc(100svh - 40px);padding:56px clamp(24px,4vw,64px) 40px;border:1px solid #c8cfd4;border-radius:16px;background:#fff;color:#0b132b;overflow:auto;font:inherit;box-shadow:0 24px 90px #0004}.darna-press-article::backdrop{background:#0b132b99;backdrop-filter:blur(5px)}
+.darna-press-article-close{position:sticky;float:right;right:0;top:0;display:grid;place-items:center;width:36px;height:36px;border:1px solid #c8cfd4;border-radius:50%;background:#fff;color:#0b132b;font-size:28px;cursor:pointer;margin:-36px -12px 12px 12px}
+.darna-press-article h2{font-family:'Darna Top Nanum',Georgia,serif;font-size:clamp(28px,3.2vw,44px);font-weight:400;line-height:1.2;letter-spacing:-.025em;margin:20px 0 28px}.darna-press-article-body{font-size:18px;line-height:1.7;overflow-wrap:anywhere}.darna-press-article-body p{margin:0 0 22px}.darna-press-article-body h2,.darna-press-article-body h3{font-family:inherit;font-size:24px;font-weight:500;line-height:1.4}
+.darna-press-browse:focus-visible,.darna-press-feature-image:focus-visible,.darna-press-feature h3 button:focus-visible,.darna-press-read:focus-visible{outline:3px solid #33a1e0;outline-offset:5px}
+@media(max-width:800px){.darna-press-feature{grid-template-columns:1fr;gap:28px}.darna-press-section-heading{align-items:start;flex-direction:column;gap:16px}.darna-press-feature h3{font-size:clamp(25px,4vw,34px)}}
+@media(max-width:479px){.darna-press-hero h1{font-size:clamp(44px,11vw,54px)}.darna-press-hero-copy{padding-top:120px}.darna-press-article{width:calc(100vw - 24px);max-height:calc(100svh - 24px);padding-inline:24px}.darna-press-feature-image>span{opacity:1;transform:none}.darna-press-feature-image::after{opacity:.18}}
+@media(max-height:540px) and (min-width:650px){.darna-press-hero{min-height:100svh}.darna-press-hero-copy{padding-block:100px 30px}.darna-press-hero h1{font-size:54px}.darna-press-hero-copy>p{margin-top:16px}.darna-press-browse{margin-top:20px}}
+@media(prefers-reduced-motion:reduce){.darna-press-feature-image img,.darna-press-feature-image::after,.darna-press-feature-image>span,.darna-press-browse,.darna-press-read{transition:none!important}.darna-press-feature-image:hover img{transform:none}}
+
+.darna-press-word:not(:last-child){margin-right:.18em}

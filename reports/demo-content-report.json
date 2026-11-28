@@ -1,0 +1,229 @@
+{
+  "rows": [
+    {
+      "width": 390,
+      "height": 900,
+      "nav": {
+        "width": 342,
+        "scroll": 342,
+        "links": [
+          {
+            "x": 24,
+            "y": 562.609375,
+            "width": 76.5,
+            "height": 25,
+            "text": "Homes"
+          },
+          {
+            "x": 112.5,
+            "y": 562.609375,
+            "width": 76.5,
+            "height": 25,
+            "text": "Advisors"
+          },
+          {
+            "x": 201,
+            "y": 562.609375,
+            "width": 76.5,
+            "height": 25,
+            "text": "Careers"
+          },
+          {
+            "x": 289.5,
+            "y": 562.609375,
+            "width": 76.5,
+            "height": 25,
+            "text": "About"
+          }
+        ]
+      },
+      "logo": {
+        "loaded": true,
+        "filter": "brightness(0) invert(1)",
+        "width": 342,
+        "parent": 342
+      }
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "nav": {
+        "width": 707,
+        "scroll": 707,
+        "links": [
+          {
+            "x": 30.71875,
+            "y": 484.125,
+            "width": 158.640625,
+            "height": 29.390625,
+            "text": "Find a Home"
+          },
+          {
+            "x": 213.359375,
+            "y": 484.125,
+            "width": 158.640625,
+            "height": 29.390625,
+            "text": "Our Advisors"
+          },
+          {
+            "x": 396,
+            "y": 484.125,
+            "width": 158.640625,
+            "height": 29.390625,
+            "text": "Careers"
+          },
+          {
+            "x": 578.640625,
+            "y": 484.125,
+            "width": 158.640625,
+            "height": 29.390625,
+            "text": "About Darna"
+          }
+        ]
+      },
+      "logo": {
+        "loaded": true,
+        "filter": "brightness(0) invert(1)",
+        "width": 706.5625,
+        "parent": 706.5625
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "nav": {
+        "width": 1325,
+        "scroll": 1325,
+        "links": [
+          {
+            "x": 57.59375,
+            "y": 382.765625,
+            "width": 304.203125,
+            "height": 47.1875,
+            "text": "Find a Home"
+          },
+          {
+            "x": 397.796875,
+            "y": 382.765625,
+            "width": 304.203125,
+            "height": 47.1875,
+            "text": "Our Advisors"
+          },
+          {
+            "x": 738,
+            "y": 382.765625,
+            "width": 304.203125,
+            "height": 47.1875,
+            "text": "Careers"
+          },
+          {
+            "x": 1078.203125,
+            "y": 382.765625,
+            "width": 304.203125,
+            "height": 47.1875,
+            "text": "About Darna"
+          }
+        ]
+      },
+      "logo": {
+        "loaded": true,
+        "filter": "brightness(0) invert(1)",
+        "width": 1324.8125,
+        "parent": 1324.8125
+      }
+    },
+    {
+      "width": 1903,
+      "height": 900,
+      "nav": {
+        "width": 1751,
+        "scroll": 1751,
+        "links": [
+          {
+            "x": 76.109375,
+            "y": 289.453125,
+            "width": 410.6875,
+            "height": 55.390625,
+            "text": "Find a Home"
+          },
+          {
+            "x": 522.796875,
+            "y": 289.453125,
+            "width": 410.703125,
+            "height": 55.390625,
+            "text": "Our Advisors"
+          },
+          {
+            "x": 969.5,
+            "y": 289.453125,
+            "width": 410.6875,
+            "height": 55.390625,
+            "text": "Careers"
+          },
+          {
+            "x": 1416.1875,
+            "y": 289.453125,
+            "width": 410.703125,
+            "height": 55.390625,
+            "text": "About Darna"
+          }
+        ]
+      },
+      "logo": {
+        "loaded": true,
+        "filter": "brightness(0) invert(1)",
+        "width": 1750.78125,
+        "parent": 1750.78125
+      }
+    },
+    {
+      "width": 900,
+      "height": 480,
+      "nav": {
+        "width": 828,
+        "scroll": 828,
+        "links": [
+          {
+            "x": 36,
+            "y": 331.984375,
+            "width": 189,
+            "height": 32.90625,
+            "text": "Find a Home"
+          },
+          {
+            "x": 249,
+            "y": 331.984375,
+            "width": 189,
+            "height": 32.90625,
+            "text": "Our Advisors"
+          },
+          {
+            "x": 462,
+            "y": 331.984375,
+            "width": 189,
+            "height": 32.90625,
+            "text": "Careers"
+          },
+          {
+            "x": 675,
+            "y": 331.984375,
+            "width": 189,
+            "height": 32.90625,
+            "text": "About Darna"
+          }
+        ]
+      },
+      "logo": {
+        "loaded": true,
+        "filter": "brightness(0) invert(1)",
+        "width": 828,
+        "parent": 828
+      }
+    }
+  ],
+  "articles": 19,
+  "guides": 10,
+  "errors": [],
+  "failures": [],
+  "remote": []
+}
