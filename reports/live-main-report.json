@@ -1,0 +1,128 @@
+{
+  "origin": "https://darna-real-estate-amber.vercel.app",
+  "rows": [
+    {
+      "width": 390,
+      "path": "/",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/about",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/services",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/agents",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/join",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/blog",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/press-and-media",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/neighborhoods",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/contact",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/blog/home-buying-checklist-before-you-start",
+      "status": 200
+    },
+    {
+      "width": 390,
+      "path": "/neighborhoods/brooklyn/williamsburg",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/about",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/services",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/agents",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/join",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/blog",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/press-and-media",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/neighborhoods",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/contact",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/blog/home-buying-checklist-before-you-start",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "path": "/neighborhoods/brooklyn/williamsburg",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "remote": []
+}
