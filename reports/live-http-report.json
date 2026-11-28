@@ -1,0 +1,180 @@
+{
+  "origin": "https://darna-real-estate-amber.vercel.app",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods",
+      "status": 200
+    },
+    {
+      "path": "/search",
+      "status": 200
+    },
+    {
+      "path": "/agents",
+      "status": 200
+    },
+    {
+      "path": "/join",
+      "status": 200
+    },
+    {
+      "path": "/services",
+      "status": 200
+    },
+    {
+      "path": "/blog",
+      "status": 200
+    },
+    {
+      "path": "/blog/what-it-really-costs-to-live-in-harry-styles-neighborhood",
+      "status": 200
+    },
+    {
+      "path": "/blog/philly-real-estate-winter-chill-spring-opportunity",
+      "status": 200
+    },
+    {
+      "path": "/blog/blog-post",
+      "status": 200
+    },
+    {
+      "path": "/about",
+      "status": 200
+    },
+    {
+      "path": "/terms-of-service",
+      "status": 200
+    },
+    {
+      "path": "/privacy-policy",
+      "status": 200
+    },
+    {
+      "path": "/disabilities-disclosure",
+      "status": 200
+    },
+    {
+      "path": "/operating-procedure",
+      "status": 200
+    },
+    {
+      "path": "/press-and-media",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods/brooklyn/williamsburg",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods/queens/astoria",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods/manhattan/chelsea",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods/manhattan/upper-west-side",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods/hoboken-north-jersey/hoboken",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods/hoboken-north-jersey/downtown-jersey-city",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods/hoboken-north-jersey/weehawken",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods/greater-hartford/west-hartford",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods/greater-hartford/hartford-west-end",
+      "status": 200
+    },
+    {
+      "path": "/neighborhoods/greater-hartford/glastonbury",
+      "status": 200
+    },
+    {
+      "path": "/contact",
+      "status": 200
+    },
+    {
+      "path": "/blog/home-buying-checklist-before-you-start",
+      "status": 200
+    },
+    {
+      "path": "/blog/questions-to-ask-at-a-rental-viewing",
+      "status": 200
+    },
+    {
+      "path": "/blog/prepare-your-home-for-property-photography",
+      "status": 200
+    },
+    {
+      "path": "/blog/compare-neighbourhoods-for-your-daily-life",
+      "status": 200
+    },
+    {
+      "path": "/blog/make-the-most-of-a-property-viewing",
+      "status": 200
+    },
+    {
+      "path": "/blog/moving-day-plan-for-a-smoother-start",
+      "status": 200
+    },
+    {
+      "path": "/blog/best-nyc-neighborhoods-for-trick-or-treating",
+      "status": 200
+    },
+    {
+      "path": "/blog/the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted",
+      "status": 200
+    },
+    {
+      "path": "/blog/nyc-summer-events-2026",
+      "status": 200
+    },
+    {
+      "path": "/blog/best-low-density-nyc-neighborhoods-families-luxury",
+      "status": 200
+    },
+    {
+      "path": "/blog/5-cozy-ways-to-spend-a-snow-day-at-home",
+      "status": 200
+    },
+    {
+      "path": "/blog/8-ways-agents-held-back-their-business-2025",
+      "status": 200
+    },
+    {
+      "path": "/blog/market-update-jan-2026",
+      "status": 200
+    },
+    {
+      "path": "/blog/wrapping-up-a-sale-before-the-ball-drops",
+      "status": 200
+    },
+    {
+      "path": "/blog/year-in-review-2025",
+      "status": 200
+    },
+    {
+      "path": "/blog/finding-your-hearth-the-perfect-home-for-holiday-gatherings",
+      "status": 200
+    }
+  ],
+  "rsc": true,
+  "rentalCount": 4,
+  "videoRange": true
+}

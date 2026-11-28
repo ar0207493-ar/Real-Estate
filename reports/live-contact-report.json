@@ -1,0 +1,57 @@
+{
+  "rows": [
+    {
+      "width": 390,
+      "height": 900,
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 660
+      }
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 684
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 687.09375
+      }
+    },
+    {
+      "width": 1903,
+      "height": 900,
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "width": 1903,
+        "height": 694.46875
+      }
+    },
+    {
+      "width": 900,
+      "height": 480,
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "width": 900,
+        "height": 600.15625
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "remote": []
+}
