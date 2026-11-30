@@ -10,3 +10,13 @@ public/
 
 .vercel
 .env*
+
+site/performance.json
+
+reports/screenshots/
+reports/lh-images/
+reports/baseline-*.json
+reports/optimized-*.json
+reports/banner-quality.avif
+
+reports/final-lighthouse-*.json

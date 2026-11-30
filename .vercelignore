@@ -1,6 +1,5 @@
 .git/
 node_modules/
-authoring/
 reports/
 *.log
 .env*

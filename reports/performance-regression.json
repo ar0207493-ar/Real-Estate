@@ -1,0 +1,26 @@
+{
+  "rows": [
+    {
+      "width": 390,
+      "height": 900
+    },
+    {
+      "width": 768,
+      "height": 900
+    },
+    {
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "width": 1903,
+      "height": 900
+    },
+    {
+      "width": 900,
+      "height": 480
+    }
+  ],
+  "errors": [],
+  "failed": []
+}

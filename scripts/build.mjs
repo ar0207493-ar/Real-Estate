@@ -6,3 +6,4 @@ for(const entry of new Map(Object.values(manifest.files).map(e=>[e.file,e])).val
  const destination=path.join('public',entry.file);await fs.mkdir(path.dirname(destination),{recursive:true});await fs.copyFile(path.join('site',entry.file),destination);count++;
 }
 console.log(`Prepared ${count} static assets and ${Object.keys(manifest.pages).length} pages for Vercel.`);
+await import('./optimize.mjs');

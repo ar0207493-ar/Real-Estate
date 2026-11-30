@@ -3,9 +3,814 @@
   "framework": null,
   "buildCommand": "npm run build",
   "outputDirectory": "public",
-  "functions": {"api/site.mjs": {"includeFiles": "site/**", "maxDuration": 30}},
+  "functions": {
+    "api/site.mjs": {
+      "includeFiles": "{site/**,public/perf/**}",
+      "maxDuration": 30
+    }
+  },
   "routes": [
-    {"handle": "filesystem"},
-    {"src": "/(.*)", "dest": "/api/site?__path=$1"}
+    {
+      "src": "/assets/(.*)",
+      "headers": {
+        "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"
+      },
+      "continue": true
+    },
+    {
+      "src": "/perf/(.*)",
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
+      },
+      "continue": true
+    },
+    {
+      "src": "/_next/static/(.*)",
+      "headers": {
+        "Cache-Control": "public, max-age=86400"
+      },
+      "continue": true
+    },
+    {
+      "src": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path="
+    },
+    {
+      "src": "/neighborhoods/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods"
+    },
+    {
+      "src": "/search/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=search"
+    },
+    {
+      "src": "/agents/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=agents"
+    },
+    {
+      "src": "/join/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=join"
+    },
+    {
+      "src": "/services/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=services"
+    },
+    {
+      "src": "/blog/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog"
+    },
+    {
+      "src": "/blog/what-it-really-costs-to-live-in-harry-styles-neighborhood/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/what-it-really-costs-to-live-in-harry-styles-neighborhood"
+    },
+    {
+      "src": "/blog/philly-real-estate-winter-chill-spring-opportunity/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/philly-real-estate-winter-chill-spring-opportunity"
+    },
+    {
+      "src": "/blog/blog-post/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/blog-post"
+    },
+    {
+      "src": "/about/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=about"
+    },
+    {
+      "src": "/terms-of-service/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=terms-of-service"
+    },
+    {
+      "src": "/privacy-policy/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=privacy-policy"
+    },
+    {
+      "src": "/disabilities-disclosure/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=disabilities-disclosure"
+    },
+    {
+      "src": "/operating-procedure/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=operating-procedure"
+    },
+    {
+      "src": "/press-and-media/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=press-and-media"
+    },
+    {
+      "src": "/neighborhoods/brooklyn/williamsburg/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods/brooklyn/williamsburg"
+    },
+    {
+      "src": "/neighborhoods/queens/astoria/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods/queens/astoria"
+    },
+    {
+      "src": "/neighborhoods/manhattan/chelsea/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods/manhattan/chelsea"
+    },
+    {
+      "src": "/neighborhoods/manhattan/upper-west-side/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods/manhattan/upper-west-side"
+    },
+    {
+      "src": "/neighborhoods/hoboken-north-jersey/hoboken/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods/hoboken-north-jersey/hoboken"
+    },
+    {
+      "src": "/neighborhoods/hoboken-north-jersey/downtown-jersey-city/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods/hoboken-north-jersey/downtown-jersey-city"
+    },
+    {
+      "src": "/neighborhoods/hoboken-north-jersey/weehawken/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods/hoboken-north-jersey/weehawken"
+    },
+    {
+      "src": "/neighborhoods/greater-hartford/west-hartford/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods/greater-hartford/west-hartford"
+    },
+    {
+      "src": "/neighborhoods/greater-hartford/hartford-west-end/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods/greater-hartford/hartford-west-end"
+    },
+    {
+      "src": "/neighborhoods/greater-hartford/glastonbury/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=neighborhoods/greater-hartford/glastonbury"
+    },
+    {
+      "src": "/contact/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=contact"
+    },
+    {
+      "src": "/blog/home-buying-checklist-before-you-start/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/home-buying-checklist-before-you-start"
+    },
+    {
+      "src": "/blog/questions-to-ask-at-a-rental-viewing/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/questions-to-ask-at-a-rental-viewing"
+    },
+    {
+      "src": "/blog/prepare-your-home-for-property-photography/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/prepare-your-home-for-property-photography"
+    },
+    {
+      "src": "/blog/compare-neighbourhoods-for-your-daily-life/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/compare-neighbourhoods-for-your-daily-life"
+    },
+    {
+      "src": "/blog/make-the-most-of-a-property-viewing/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/make-the-most-of-a-property-viewing"
+    },
+    {
+      "src": "/blog/moving-day-plan-for-a-smoother-start/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/moving-day-plan-for-a-smoother-start"
+    },
+    {
+      "src": "/blog/best-nyc-neighborhoods-for-trick-or-treating/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/best-nyc-neighborhoods-for-trick-or-treating"
+    },
+    {
+      "src": "/blog/the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted"
+    },
+    {
+      "src": "/blog/nyc-summer-events-2026/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/nyc-summer-events-2026"
+    },
+    {
+      "src": "/blog/best-low-density-nyc-neighborhoods-families-luxury/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/best-low-density-nyc-neighborhoods-families-luxury"
+    },
+    {
+      "src": "/blog/5-cozy-ways-to-spend-a-snow-day-at-home/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/5-cozy-ways-to-spend-a-snow-day-at-home"
+    },
+    {
+      "src": "/blog/8-ways-agents-held-back-their-business-2025/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/8-ways-agents-held-back-their-business-2025"
+    },
+    {
+      "src": "/blog/market-update-jan-2026/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/market-update-jan-2026"
+    },
+    {
+      "src": "/blog/wrapping-up-a-sale-before-the-ball-drops/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/wrapping-up-a-sale-before-the-ball-drops"
+    },
+    {
+      "src": "/blog/year-in-review-2025/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/year-in-review-2025"
+    },
+    {
+      "src": "/blog/finding-your-hearth-the-perfect-home-for-holiday-gatherings/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "rsc",
+          "value": "1"
+        }
+      ],
+      "dest": "/api/site?__path=blog/finding-your-hearth-the-perfect-home-for-holiday-gatherings"
+    },
+    {
+      "src": "/",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/home.html"
+    },
+    {
+      "src": "/neighborhoods/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods.html"
+    },
+    {
+      "src": "/search/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/search.html"
+    },
+    {
+      "src": "/agents/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/agents.html"
+    },
+    {
+      "src": "/join/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/join.html"
+    },
+    {
+      "src": "/services/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/services.html"
+    },
+    {
+      "src": "/blog/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog.html"
+    },
+    {
+      "src": "/blog/what-it-really-costs-to-live-in-harry-styles-neighborhood/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--what-it-really-costs-to-live-in-harry-styles-neighborhood.html"
+    },
+    {
+      "src": "/blog/philly-real-estate-winter-chill-spring-opportunity/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--philly-real-estate-winter-chill-spring-opportunity.html"
+    },
+    {
+      "src": "/blog/blog-post/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--blog-post.html"
+    },
+    {
+      "src": "/about/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/about.html"
+    },
+    {
+      "src": "/terms-of-service/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/terms-of-service.html"
+    },
+    {
+      "src": "/privacy-policy/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/privacy-policy.html"
+    },
+    {
+      "src": "/disabilities-disclosure/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/disabilities-disclosure.html"
+    },
+    {
+      "src": "/operating-procedure/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/operating-procedure.html"
+    },
+    {
+      "src": "/press-and-media/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/press-and-media.html"
+    },
+    {
+      "src": "/neighborhoods/brooklyn/williamsburg/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods--brooklyn--williamsburg.html"
+    },
+    {
+      "src": "/neighborhoods/queens/astoria/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods--queens--astoria.html"
+    },
+    {
+      "src": "/neighborhoods/manhattan/chelsea/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods--manhattan--chelsea.html"
+    },
+    {
+      "src": "/neighborhoods/manhattan/upper-west-side/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods--manhattan--upper-west-side.html"
+    },
+    {
+      "src": "/neighborhoods/hoboken-north-jersey/hoboken/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods--hoboken-north-jersey--hoboken.html"
+    },
+    {
+      "src": "/neighborhoods/hoboken-north-jersey/downtown-jersey-city/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods--hoboken-north-jersey--downtown-jersey-city.html"
+    },
+    {
+      "src": "/neighborhoods/hoboken-north-jersey/weehawken/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods--hoboken-north-jersey--weehawken.html"
+    },
+    {
+      "src": "/neighborhoods/greater-hartford/west-hartford/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods--greater-hartford--west-hartford.html"
+    },
+    {
+      "src": "/neighborhoods/greater-hartford/hartford-west-end/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods--greater-hartford--hartford-west-end.html"
+    },
+    {
+      "src": "/neighborhoods/greater-hartford/glastonbury/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/neighborhoods--greater-hartford--glastonbury.html"
+    },
+    {
+      "src": "/contact/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/contact.html"
+    },
+    {
+      "src": "/blog/home-buying-checklist-before-you-start/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--home-buying-checklist-before-you-start.html"
+    },
+    {
+      "src": "/blog/questions-to-ask-at-a-rental-viewing/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--questions-to-ask-at-a-rental-viewing.html"
+    },
+    {
+      "src": "/blog/prepare-your-home-for-property-photography/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--prepare-your-home-for-property-photography.html"
+    },
+    {
+      "src": "/blog/compare-neighbourhoods-for-your-daily-life/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--compare-neighbourhoods-for-your-daily-life.html"
+    },
+    {
+      "src": "/blog/make-the-most-of-a-property-viewing/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--make-the-most-of-a-property-viewing.html"
+    },
+    {
+      "src": "/blog/moving-day-plan-for-a-smoother-start/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--moving-day-plan-for-a-smoother-start.html"
+    },
+    {
+      "src": "/blog/best-nyc-neighborhoods-for-trick-or-treating/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--best-nyc-neighborhoods-for-trick-or-treating.html"
+    },
+    {
+      "src": "/blog/the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted.html"
+    },
+    {
+      "src": "/blog/nyc-summer-events-2026/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--nyc-summer-events-2026.html"
+    },
+    {
+      "src": "/blog/best-low-density-nyc-neighborhoods-families-luxury/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--best-low-density-nyc-neighborhoods-families-luxury.html"
+    },
+    {
+      "src": "/blog/5-cozy-ways-to-spend-a-snow-day-at-home/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--5-cozy-ways-to-spend-a-snow-day-at-home.html"
+    },
+    {
+      "src": "/blog/8-ways-agents-held-back-their-business-2025/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--8-ways-agents-held-back-their-business-2025.html"
+    },
+    {
+      "src": "/blog/market-update-jan-2026/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--market-update-jan-2026.html"
+    },
+    {
+      "src": "/blog/wrapping-up-a-sale-before-the-ball-drops/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--wrapping-up-a-sale-before-the-ball-drops.html"
+    },
+    {
+      "src": "/blog/year-in-review-2025/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--year-in-review-2025.html"
+    },
+    {
+      "src": "/blog/finding-your-hearth-the-perfect-home-for-holiday-gatherings/?",
+      "headers": {
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+      },
+      "dest": "/rendered/blog--finding-your-hearth-the-perfect-home-for-holiday-gatherings.html"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/site?__path=$1"
+    }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "imageFiles": 29,
+  "home": [
+    {
+      "route": "/",
+      "scriptsBefore": 33,
+      "scriptsAfter": 1,
+      "cssBefore": 525389,
+      "cssAfter": 62064,
+      "jsBytes": 13070
+    }
+  ]
+}
