@@ -1,0 +1,97 @@
+{
+  "origin": "https://darna-real-estate-amber.vercel.app",
+  "checkedAt": "2026-11-30T12:39:48.096Z",
+  "method": "1440×900; fresh browser context and empty HTTP cache per route; normal motion; observe through DOMContentLoaded + 2.5 seconds; no external-domain blocking. Timings include this test connection and are not a Lighthouse score.",
+  "results": [
+    {
+      "path": "/",
+      "domContentLoadedMs": 1528,
+      "beforeRequestMs": 157,
+      "htmlResponseMs": 685,
+      "resourceBytes": 293729,
+      "observedRequests": 8,
+      "scripts": 1,
+      "stylesheets": 0,
+      "oldFrameworkRequests": 0
+    },
+    {
+      "path": "/about",
+      "domContentLoadedMs": 1084,
+      "beforeRequestMs": 169,
+      "htmlResponseMs": 306,
+      "resourceBytes": 1163815,
+      "observedRequests": 19,
+      "scripts": 2,
+      "stylesheets": 1,
+      "oldFrameworkRequests": 0
+    },
+    {
+      "path": "/services",
+      "domContentLoadedMs": 936,
+      "beforeRequestMs": 166,
+      "htmlResponseMs": 314,
+      "resourceBytes": 1766508,
+      "observedRequests": 17,
+      "scripts": 2,
+      "stylesheets": 1,
+      "oldFrameworkRequests": 0
+    },
+    {
+      "path": "/agents",
+      "domContentLoadedMs": 1504,
+      "beforeRequestMs": 536,
+      "htmlResponseMs": 378,
+      "resourceBytes": 781261,
+      "observedRequests": 20,
+      "scripts": 2,
+      "stylesheets": 1,
+      "oldFrameworkRequests": 0
+    },
+    {
+      "path": "/search",
+      "domContentLoadedMs": 958,
+      "beforeRequestMs": 155,
+      "htmlResponseMs": 313,
+      "resourceBytes": 2188730,
+      "observedRequests": 17,
+      "scripts": 2,
+      "stylesheets": 1,
+      "oldFrameworkRequests": 0
+    },
+    {
+      "path": "/blog",
+      "domContentLoadedMs": 1209,
+      "beforeRequestMs": 212,
+      "htmlResponseMs": 311,
+      "resourceBytes": 2483340,
+      "observedRequests": 16,
+      "scripts": 2,
+      "stylesheets": 1,
+      "oldFrameworkRequests": 0
+    },
+    {
+      "path": "/neighborhoods",
+      "domContentLoadedMs": 1130,
+      "beforeRequestMs": 247,
+      "htmlResponseMs": 320,
+      "resourceBytes": 1864627,
+      "observedRequests": 14,
+      "scripts": 2,
+      "stylesheets": 1,
+      "oldFrameworkRequests": 0
+    },
+    {
+      "path": "/contact",
+      "domContentLoadedMs": 2380,
+      "beforeRequestMs": 1310,
+      "htmlResponseMs": 297,
+      "resourceBytes": 841538,
+      "observedRequests": 10,
+      "scripts": 2,
+      "stylesheets": 1,
+      "oldFrameworkRequests": 0
+    }
+  ],
+  "errors": [],
+  "external": []
+}

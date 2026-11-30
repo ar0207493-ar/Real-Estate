@@ -1,0 +1,16 @@
+{
+  "origin": "http://127.0.0.1:4180",
+  "checks": [
+    "Property filtering, sorting, photo gallery and empty results",
+    "Advisor search, clear filters and profile modal",
+    "Blog pagination and full article navigation",
+    "Press article modal",
+    "Neighborhood search, reset and guide navigation",
+    "Team carousel; deferred, shared, cacheable video with byte ranges",
+    "Services story tabs",
+    "Eight page types at mobile/desktop widths, header menu and Escape",
+    "Newsletter preview notice"
+  ],
+  "errors": [],
+  "external": []
+}

@@ -1,0 +1,80 @@
+{
+  "deployment": "dpl_CuZCGwdSfUaUcfpJcN6EubgDnfzm",
+  "url": "https://darna-real-estate-amber.vercel.app",
+  "checkedAt": "2026-11-30T12:47:10.245Z",
+  "scope": "All-page delivery revision. Mobile Lighthouse is a separate simulated Home performance-only audit; no 100-point claim.",
+  "lighthouse": {
+    "fetchTime": "2026-11-30T12:38:00.125Z",
+    "version": "13.6.0",
+    "formFactor": "mobile",
+    "throttlingMethod": "simulate",
+    "performance": 72,
+    "metrics": {
+      "first-contentful-paint": {
+        "value": 2273.919,
+        "display": "2.3 s"
+      },
+      "largest-contentful-paint": {
+        "value": 2463.419,
+        "display": "2.5 s"
+      },
+      "total-blocking-time": {
+        "value": 866,
+        "display": "870 ms"
+      },
+      "cumulative-layout-shift": {
+        "value": 0.0007659288586979237,
+        "display": "0.001"
+      },
+      "speed-index": {
+        "value": 4646.083534597931,
+        "display": "4.6 s"
+      }
+    }
+  },
+  "remainingLabIssue": "Mobile simulated main-thread work and blocking time remain significant with the approved animated banner. This revision does not achieve a 100 mobile Lighthouse score.",
+  "validation": {
+    "routes": 43,
+    "mainRoutesWithoutExternalRequests": 8,
+    "interiorScripts": 2,
+    "interiorStylesheets": 1,
+    "homeScripts": 1,
+    "liveMarkupMatchesLocal": true,
+    "staticVideoRangeStatus": 206,
+    "staticVideoCache": "public, max-age=31536000, immutable"
+  },
+  "timings": [
+    {
+      "path": "/",
+      "domContentLoadedMs": 1528
+    },
+    {
+      "path": "/about",
+      "domContentLoadedMs": 1084
+    },
+    {
+      "path": "/services",
+      "domContentLoadedMs": 936
+    },
+    {
+      "path": "/agents",
+      "domContentLoadedMs": 1504
+    },
+    {
+      "path": "/search",
+      "domContentLoadedMs": 958
+    },
+    {
+      "path": "/blog",
+      "domContentLoadedMs": 1209
+    },
+    {
+      "path": "/neighborhoods",
+      "domContentLoadedMs": 1130
+    },
+    {
+      "path": "/contact",
+      "domContentLoadedMs": 2380
+    }
+  ]
+}

@@ -5,9 +5,19 @@
 - GitHub: https://github.com/ar0207493-ar/Real-Estate
 - Vercel project: `addiztech/darna-real-estate`
 - Initial runtime commit: `cf04775f00911904554089ce75177811687a2072`
-- Deployment: `dpl_HrrZdcWFSKLmQkXCAWvJ9PuNjT5j`
+- Initial deployment: `dpl_HrrZdcWFSKLmQkXCAWvJ9PuNjT5j`
 
 Production was deployed using the authenticated Vercel CLI. The public production domain loads without a Vercel sign-in. Direct HTTP checks passed for all 43 routes, RSC, saved property search and video byte ranges. Contact passed browser checks at five responsive sizes, including required fields, local receipt storage, menu/footer links and direct refresh. It does not send email; the form states this explicitly.
+
+## Current delivery — 30 November 2026
+
+Deployment: `dpl_CuZCGwdSfUaUcfpJcN6EubgDnfzm` (`darna-real-estate-5ibgixb6j-addiztech.vercel.app`), aliased to the public website above. All 43 pages now omit the old Next runtime. Interior pages request two JavaScript modules and one stylesheet, down from 28–37 scripts and 13–22 stylesheets. Home remains one script. The shared React module keeps the authored interactive components, with no recoverable hydration errors in testing. Static, hashed WebM delivery returns HTTP206 and immutable caching; compatibility video aliases are also cacheable. About's initial poster is preloaded, so its banner displays before video playback.
+
+Local checks passed for five Home viewport sizes, eight interior page types at mobile/desktop widths, menus/Escape, search/filter results, profile/property/press dialogs, blog pagination/singles, neighborhood guides, Services tabs, team carousel, supplied motion, delayed images and reduced motion. Live checks passed all 43 URLs, RSC, four rentals, Contact validation/storage/refresh, stable quote height and video byte ranges. Seven main page HTML responses were byte-compared with the tested local build. Eight main routes made zero external-origin requests without external-domain blocking.
+
+In this live run, DOMContentLoaded ranged from 936ms to 2380ms. This is an initial DOM milestone on the test connection, not all media decoded or field data. Detailed timings are in `reports/loading-verification.json`. A separate fresh simulated Mobile Home Lighthouse performance audit scored **72**, with LCP 2.5s, TBT 870ms and CLS 0.001. The approved animated banner still has significant simulated main-thread cost; this update does not achieve 100. Summary: `reports/loading-summary.json`. Earlier 97/100 scores below describe a superseded, pre-GSAP delivery.
+
+Generated `public/` files are excluded from CLI upload and rebuilt on Vercel. Credentials and personal browser profiles are excluded.
 
 ## Git integration status
 
@@ -27,7 +37,7 @@ Five responsive sizes, all 43 direct routes, RSC, rental filtering, menu/Escape,
 
 ## Supplied motion replacement — 30 November 2026
 
-Current production deployment: `dpl_3rHYznddcF6HWSKauChMPY66W33B`. Replaced old photo fade/zoom entrances with the supplied 1.2-second power3.inOut polygon reveal. Home DARNA/LIVING uses GSAP SplitText chars: opacity 0, y 30, duration 0.5, stagger 0.03, back.out(1.7). Original glyph positions are measured before splitting and restored on completion/resize. Libraries are self-hosted in the generated bundles. Home now includes the requested GSAP plugins, so the prior 13KB bundle size and Lighthouse measurements above are historical. No new Lighthouse score is claimed for this motion revision.
+Supplied-motion deployment (superseded): `dpl_3rHYznddcF6HWSKauChMPY66W33B`. Replaced old photo fade/zoom entrances with the supplied 1.2-second power3.inOut polygon reveal. Home DARNA/LIVING uses GSAP SplitText chars: opacity 0, y 30, duration 0.5, stagger 0.03, back.out(1.7). Original glyph positions are measured before splitting and restored on completion/resize. Libraries are self-hosted in the generated bundles. Home now includes the requested GSAP plugins, so the prior 13KB bundle size and Lighthouse measurements above are historical. No new Lighthouse score was claimed for this motion revision.
 
 Photos load ahead of entry and are clipped only when loaded. Removed section content-visibility gating. Known old image entrance styles are neutralized, while logo, header, layered villa, hover overlays and interactive directional photo layers retain their behavior. React-page photos start after their nodes hydrate, independently of unrelated video/image downloads. Reduced motion and unloaded photos remain visible. Main page shells match the tested local build. Validation is recorded in `reports/motion-check.json` and `reports/performance-regression.json`.
 

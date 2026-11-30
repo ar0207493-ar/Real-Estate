@@ -11,6 +11,13 @@
   },
   "routes": [
     {
+      "src": "/videos/(why-us|find-about|find-about-2)\\.mp4",
+      "dest": "/assets/demo/darna-property-film.webm",
+      "headers": {
+        "Cache-Control": "public, max-age=86400, s-maxage=31536000, stale-while-revalidate=604800"
+      }
+    },
+    {
       "src": "/assets/(.*)",
       "headers": {
         "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800"

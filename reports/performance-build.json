@@ -7,7 +7,343 @@
       "scriptsAfter": 1,
       "cssBefore": 525389,
       "cssAfter": 61698,
-      "jsBytes": 138808
+      "jsBytes": 139333
+    },
+    {
+      "route": "/neighborhoods",
+      "scriptsAfter": 1,
+      "cssBefore": 271960,
+      "cssAfter": 89348,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/search",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/demo-ZVER4J4W.js",
+      "modules": 2
+    },
+    {
+      "route": "/agents",
+      "scriptsAfter": 1,
+      "cssBefore": 597677,
+      "cssAfter": 94531,
+      "entry": "/perf/site/agents-CZQKRAM3.js",
+      "modules": 2
+    },
+    {
+      "route": "/join",
+      "scriptsAfter": 1,
+      "cssBefore": 531373,
+      "cssAfter": 89813,
+      "entry": "/perf/site/demo-ZVER4J4W.js",
+      "modules": 2
+    },
+    {
+      "route": "/services",
+      "scriptsAfter": 1,
+      "cssBefore": 493947,
+      "cssAfter": 118184,
+      "entry": "/perf/site/static-LIDQBW33.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/what-it-really-costs-to-live-in-harry-styles-neighborhood",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/philly-real-estate-winter-chill-spring-opportunity",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/blog-post",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/about",
+      "scriptsAfter": 1,
+      "cssBefore": 505879,
+      "cssAfter": 113106,
+      "entry": "/perf/site/static-LIDQBW33.js",
+      "modules": 2
+    },
+    {
+      "route": "/terms-of-service",
+      "scriptsAfter": 1,
+      "cssBefore": 275242,
+      "cssAfter": 91265,
+      "entry": "/perf/site/static-LIDQBW33.js",
+      "modules": 2
+    },
+    {
+      "route": "/privacy-policy",
+      "scriptsAfter": 1,
+      "cssBefore": 280385,
+      "cssAfter": 91238,
+      "entry": "/perf/site/static-LIDQBW33.js",
+      "modules": 2
+    },
+    {
+      "route": "/disabilities-disclosure",
+      "scriptsAfter": 1,
+      "cssBefore": 277507,
+      "cssAfter": 91730,
+      "entry": "/perf/site/static-LIDQBW33.js",
+      "modules": 2
+    },
+    {
+      "route": "/operating-procedure",
+      "scriptsAfter": 1,
+      "cssBefore": 274993,
+      "cssAfter": 90959,
+      "entry": "/perf/site/static-LIDQBW33.js",
+      "modules": 2
+    },
+    {
+      "route": "/press-and-media",
+      "scriptsAfter": 1,
+      "cssBefore": 277163,
+      "cssAfter": 89348,
+      "entry": "/perf/site/press-QCTMIZUU.js",
+      "modules": 2
+    },
+    {
+      "route": "/neighborhoods/brooklyn/williamsburg",
+      "scriptsAfter": 1,
+      "cssBefore": 300527,
+      "cssAfter": 92144,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/neighborhoods/queens/astoria",
+      "scriptsAfter": 1,
+      "cssBefore": 300527,
+      "cssAfter": 92259,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/neighborhoods/manhattan/chelsea",
+      "scriptsAfter": 1,
+      "cssBefore": 300527,
+      "cssAfter": 92144,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/neighborhoods/manhattan/upper-west-side",
+      "scriptsAfter": 1,
+      "cssBefore": 300527,
+      "cssAfter": 92144,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/neighborhoods/hoboken-north-jersey/hoboken",
+      "scriptsAfter": 1,
+      "cssBefore": 300527,
+      "cssAfter": 89348,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/neighborhoods/hoboken-north-jersey/downtown-jersey-city",
+      "scriptsAfter": 1,
+      "cssBefore": 300527,
+      "cssAfter": 91688,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/neighborhoods/hoboken-north-jersey/weehawken",
+      "scriptsAfter": 1,
+      "cssBefore": 300527,
+      "cssAfter": 89348,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/neighborhoods/greater-hartford/west-hartford",
+      "scriptsAfter": 1,
+      "cssBefore": 300527,
+      "cssAfter": 89348,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/neighborhoods/greater-hartford/hartford-west-end",
+      "scriptsAfter": 1,
+      "cssBefore": 300527,
+      "cssAfter": 89348,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/neighborhoods/greater-hartford/glastonbury",
+      "scriptsAfter": 1,
+      "cssBefore": 300527,
+      "cssAfter": 89348,
+      "entry": "/perf/site/places-XB6QPWZW.js",
+      "modules": 2
+    },
+    {
+      "route": "/contact",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/demo-ZVER4J4W.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/home-buying-checklist-before-you-start",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/questions-to-ask-at-a-rental-viewing",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/prepare-your-home-for-property-photography",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/compare-neighbourhoods-for-your-daily-life",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/make-the-most-of-a-property-viewing",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/moving-day-plan-for-a-smoother-start",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/best-nyc-neighborhoods-for-trick-or-treating",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/nyc-summer-events-2026",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/best-low-density-nyc-neighborhoods-families-luxury",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/5-cozy-ways-to-spend-a-snow-day-at-home",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/8-ways-agents-held-back-their-business-2025",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/market-update-jan-2026",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/wrapping-up-a-sale-before-the-ball-drops",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/year-in-review-2025",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
+    },
+    {
+      "route": "/blog/finding-your-hearth-the-perfect-home-for-holiday-gatherings",
+      "scriptsAfter": 1,
+      "cssBefore": 382325,
+      "cssAfter": 89550,
+      "entry": "/perf/site/blog-YKFL4CPT.js",
+      "modules": 2
     }
   ]
 }

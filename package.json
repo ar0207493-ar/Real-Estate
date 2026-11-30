@@ -12,11 +12,16 @@
     "check": "node scripts/check.mjs"
   },
   "devDependencies": {
+    "acorn": "^8.19.0",
+    "acorn-walk": "^8.3.5",
     "esbuild": "^0.28.2",
     "gsap": "^3.15.1",
     "lighthouse": "^13.6.0",
+    "magic-string": "^1.4.5",
     "parse5": "^8.1.1",
     "postcss": "^8.5.34",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "sharp": "^0.35.5"
   }
 }
