@@ -1,0 +1,25 @@
+{
+  "origin": "https://darna-real-estate-amber.vercel.app",
+  "rows": [
+    {
+      "path": "/",
+      "attempt": 1,
+      "passed": true
+    },
+    {
+      "path": "/about",
+      "attempt": 1,
+      "passed": true
+    },
+    {
+      "path": "/services",
+      "attempt": 1,
+      "passed": true
+    },
+    {
+      "path": "/agents",
+      "attempt": 1,
+      "passed": true
+    }
+  ]
+}

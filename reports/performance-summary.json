@@ -411,5 +411,6 @@
   "googlePageSpeedApi": {
     "status": 429,
     "note": "Public API verification was unavailable due to quota; the final scores above are local Lighthouse against the live public URL."
-  }
+  },
+  "supersededBy": "30 November 2026 supplied GSAP animation replacement; historical scores, not a new performance claim."
 }

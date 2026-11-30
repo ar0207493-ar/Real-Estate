@@ -20,3 +20,5 @@ reports/optimized-*.json
 reports/banner-quality.avif
 
 reports/final-lighthouse-*.json
+
+reports/*diagnosis.json

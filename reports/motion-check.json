@@ -1,0 +1,63 @@
+{
+  "origin": "http://127.0.0.1:4180",
+  "checks": [
+    {
+      "width": 390,
+      "characters": 11,
+      "restoredText": true,
+      "imageReveal": true,
+      "replay": false
+    },
+    {
+      "width": 1440,
+      "characters": 11,
+      "restoredText": true,
+      "imageReveal": true,
+      "replay": false
+    },
+    {
+      "resizeDuringHeading": true
+    },
+    {
+      "path": "/about",
+      "imageMotion": true
+    },
+    {
+      "path": "/services",
+      "imageMotion": true
+    },
+    {
+      "path": "/agents",
+      "imageMotion": true
+    },
+    {
+      "path": "/blog",
+      "imageMotion": true
+    },
+    {
+      "path": "/press-and-media",
+      "imageMotion": true
+    },
+    {
+      "path": "/neighborhoods",
+      "imageMotion": true
+    },
+    {
+      "path": "/contact",
+      "imageMotion": true
+    },
+    {
+      "blogDirectionalSliderPreserved": true
+    },
+    {
+      "slowPhotoNeverStuckHidden": true
+    },
+    {
+      "reactPhotosDoNotWaitForAllMedia": true
+    },
+    {
+      "reducedMotion": true
+    }
+  ],
+  "errors": []
+}

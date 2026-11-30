@@ -1,0 +1,20 @@
+/* Replace legacy fade/zoom entrances. Interactive photo-slider layers retain
+   their existing directional movement. Logos and the layered villa stay static. */
+main .darna-motion-image,main img[data-darna-motion-image] {
+  opacity:1!important;
+  visibility:inherit!important;
+  transform:none!important;
+  animation:none!important;
+  clip-path:var(--darna-image-clip,polygon(0 0,100% 0,100% 100%,0 100%))!important;
+  background-color:#e8ece9;
+}
+main :is(.darna-rewired-list-item,.darna-assymetric-image-split-left-col,.darna-assymetric-image-split-right-col,.darna-feature-card,.darna-latest-posts-item,.darna-features-item,.darna-blog-story,.darna-press-feature,.darna-agent-tile,.darna-careers-card,[data-darna-place-card],.darna-places-overview-grid,.darna-contact-content) {
+  opacity:1!important;
+  visibility:visible!important;
+  transform:none!important;
+  animation:none!important;
+}
+main .darna-agents-banner-photo{transform:none!important;animation:none!important}
+@media(prefers-reduced-motion:reduce){
+  main .darna-motion-image,main img[data-darna-motion-image]{clip-path:none!important;transition:none!important}
+}
