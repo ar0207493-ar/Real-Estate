@@ -15,16 +15,16 @@ try {
   for (const width of [390,1440]) {
     await page.setViewportSize({width,height:900});
     await page.goto(origin,{waitUntil:'domcontentloaded'});
-    await page.locator('.darna-banner-char').first().waitFor({state:'attached'});
-    assert.equal(await page.locator('.darna-banner-char').count(),11);
+    await page.locator('.drn-banner-char').first().waitFor({state:'attached'});
+    assert.equal(await page.locator('.drn-banner-char').count(),11);
     await page.waitForTimeout(180);
     await page.screenshot({path:`reports/screenshots/banner-characters-${width}.png`});
     await page.waitForTimeout(850);
-    assert.equal(await page.locator('.darna-banner-char').count(),0);
+    assert.equal(await page.locator('.drn-banner-char').count(),0);
     assert.equal(await page.locator('h1').getAttribute('aria-label'),'Darna Living');
-    const photo = page.locator('.darna-arrows-section-arrow img').first();
+    const photo = page.locator('.drn-arrows-section-arrow img').first();
     await photo.scrollIntoViewIfNeeded();
-    await page.waitForFunction(()=>document.querySelector('.darna-arrows-section-arrow img').dataset.darnaImagePlayed==='true');
+    await page.waitForFunction(()=>document.querySelector('.drn-arrows-section-arrow img').dataset.darnaImagePlayed==='true');
     await page.waitForTimeout(120);
     const during = await photo.evaluate(e=>({clip:getComputedStyle(e).clipPath,opacity:getComputedStyle(e).opacity,transform:getComputedStyle(e).transform,natural:e.naturalWidth}));
     assert.equal(during.opacity,'1');
@@ -42,17 +42,17 @@ try {
     checks.push({width,characters:11,restoredText:true,imageReveal:true,replay:false});
   }
   await page.goto(origin,{waitUntil:'domcontentloaded'});
-  await page.locator('.darna-banner-char').first().waitFor({state:'attached'});
+  await page.locator('.drn-banner-char').first().waitFor({state:'attached'});
   await page.setViewportSize({width:768,height:900});
   await page.waitForTimeout(400);
-  assert.equal(await page.locator('.darna-banner-char').count(),0);
+  assert.equal(await page.locator('.drn-banner-char').count(),0);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   checks.push({resizeDuringHeading:true});
   for (const path of ['/about','/services','/agents','/blog','/press-and-media','/neighborhoods','/contact']) {
     await page.goto(origin+path,{waitUntil:'domcontentloaded'});
-    await page.locator('main .darna-motion-image').first().waitFor({state:'attached'});
-    assert.ok(await page.locator('main .darna-motion-image').count()>0,path);
-    const candidates = page.locator('main .darna-motion-image');
+    await page.locator('main .drn-motion-image').first().waitFor({state:'attached'});
+    assert.ok(await page.locator('main .drn-motion-image').count()>0,path);
+    const candidates = page.locator('main .drn-motion-image');
     const indices = await candidates.evaluateAll(es=>es.flatMap((e,i)=>{
       const r=e.getBoundingClientRect();
       return r.width>=100&&r.height>=100&&getComputedStyle(e).visibility==='visible'?[i]:[];
@@ -65,7 +65,7 @@ try {
     assert.equal(await photo.evaluate(e=>e.checkVisibility({opacityProperty:true,visibilityProperty:true})),true,path);
     assert.match(await photo.evaluate(e=>getComputedStyle(e).clipPath),/100% 100%/);
     if (path === '/services') {
-      const legacy = page.locator('.darna-discover-card-image img').first();
+      const legacy = page.locator('.drn-discover-card-image img').first();
       await legacy.scrollIntoViewIfNeeded();
       await page.waitForFunction(e=>e.complete&&e.naturalWidth>0,await legacy.elementHandle());
       await page.waitForTimeout(1400);
@@ -77,10 +77,10 @@ try {
     checks.push({path,imageMotion:true});
   }
   await page.goto(origin+'/blog',{waitUntil:'domcontentloaded'});
-  await page.locator('.darna-blog-photo-base[data-darna-motion-image]').first().waitFor({state:'attached'});
+  await page.locator('.drn-blog-photo-base[data-darna-motion-image]').first().waitFor({state:'attached'});
   await page.getByRole('button',{name:'Next featured story',exact:true}).click();
   await page.waitForFunction(()=>document.querySelector('[data-darna-photo-index]')?.dataset.darnaPhotoIndex==='1');
-  assert.equal(await page.locator('.darna-blog-photo-layer').evaluate(e=>e.classList.contains('darna-motion-image')),false);
+  assert.equal(await page.locator('.drn-blog-photo-layer').evaluate(e=>e.classList.contains('drn-motion-image')),false);
   checks.push({blogDirectionalSliderPreserved:true});
 
   const delayed = await browser.newContext({viewport:{width:390,height:900}});
@@ -89,12 +89,12 @@ try {
   await delayed.route('**/perf/images/**',async route=>{await gate;await route.continue()});
   const loading = await delayed.newPage();
   await loading.goto(origin,{waitUntil:'domcontentloaded'});
-  const pending = loading.locator('.darna-arrows-section-arrow img').first();
+  const pending = loading.locator('.drn-arrows-section-arrow img').first();
   await pending.scrollIntoViewIfNeeded();
   assert.equal(await pending.evaluate(e=>e.naturalWidth),0);
   assert.match(await pending.evaluate(e=>getComputedStyle(e).clipPath),/100% 100%/);
   release();
-  await loading.waitForFunction(()=>document.querySelector('.darna-arrows-section-arrow img').dataset.darnaImagePlayed==='true');
+  await loading.waitForFunction(()=>document.querySelector('.drn-arrows-section-arrow img').dataset.darnaImagePlayed==='true');
   await loading.waitForTimeout(1400);
   assert.match(await pending.evaluate(e=>getComputedStyle(e).clipPath),/100% 100%/);
   await delayed.close();
@@ -108,7 +108,7 @@ try {
   });
   const subpage = await held.newPage();
   await subpage.goto(origin+'/agents',{waitUntil:'domcontentloaded'});
-  await subpage.locator('main .darna-motion-image').first().waitFor({state:'attached'});
+  await subpage.locator('main .drn-motion-image').first().waitFor({state:'attached'});
   assert.notEqual(await subpage.evaluate(()=>document.readyState),'complete');
   finishImages();
   await subpage.waitForLoadState('load');
@@ -117,9 +117,9 @@ try {
   const reduced = await browser.newContext({reducedMotion:'reduce',viewport:{width:390,height:900}});
   const quiet = await reduced.newPage();
   await quiet.goto(origin,{waitUntil:'load'});
-  const image = quiet.locator('.darna-arrows-section-arrow img').first();
+  const image = quiet.locator('.drn-arrows-section-arrow img').first();
   await image.scrollIntoViewIfNeeded();
-  assert.equal(await quiet.locator('.darna-banner-char').count(),0);
+  assert.equal(await quiet.locator('.drn-banner-char').count(),0);
   assert.equal(await image.evaluate(e=>getComputedStyle(e).clipPath),'none');
   checks.push({reducedMotion:true});
   assert.deepEqual(errors,[]);

@@ -7,3 +7,4 @@ for(const entry of new Map(Object.values(manifest.files).map(e=>[e.file,e])).val
 }
 console.log(`Prepared ${count} static assets and ${Object.keys(manifest.pages).length} pages for Vercel.`);
 await import('./optimize.mjs');
+await import('./namespace.mjs');

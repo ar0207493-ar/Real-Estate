@@ -24,6 +24,10 @@ npm start
 
 Open http://127.0.0.1:4180/. `npm run check` verifies the complete runtime; `npm run build` prepares static assets for Vercel.
 
+The published DOM and its matching CSS/JavaScript use the `drn-` class namespace. `scripts/namespace.mjs` converts the saved authoring identifiers consistently, including dynamic selectors, and rehashes modules/styles after rewriting their imports. Asset paths, branding, data attributes and custom properties retain their names. `reports/class-migration.json` lists the 460 rendered classes. Home article photographs are assigned their downloaded local files before responsive image variants are generated; no empty image source is allowed by `scripts/local-assets-check.mjs`.
+
+For a ready-built offline copy, run `node scripts/offline-package.mjs` after building. The allowlisted package is created under ignored `deliverables/`, with all runtime assets and source files, without credentials, browser profiles, Git metadata or node_modules. With Node.js 24 already installed, `Start-Darna.cmd` or `node dev.mjs` starts the included build without npm installation or internet access. The build dependencies are required only to rebuild edited source. Internal page navigation still uses local URLs. The downloaded ZIP must be extracted and served locally rather than opening HTML files directly.
+
 ## Vercel
 
 Use the Other framework preset, `npm run build`, and the `public` output directory. The included Vercel configuration serves static assets through the CDN and routes page, image-alias and saved-data requests through a small Node function. Direct URLs, page refreshes, Next RSC payloads and video byte ranges are supported.

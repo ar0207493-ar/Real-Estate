@@ -1,0 +1,25 @@
+{
+  "origin": "https://darna-real-estate-amber.vercel.app",
+  "deployment": "dpl_5mRWjM54PeqW3mw7Ph6egxjAGqAP",
+  "markupMatchesLocal": 6,
+  "namespace": "drn-",
+  "images": [
+    {
+      "alt": "Why natural light changes a room",
+      "src": "https://darna-real-estate-amber.vercel.app/perf/images/320d2faa16e1-1280.webp",
+      "decoded": true
+    },
+    {
+      "alt": "The value of a flexible floor plan",
+      "src": "https://darna-real-estate-amber.vercel.app/perf/images/32f5b8e0276e-1280.webp",
+      "decoded": true
+    },
+    {
+      "alt": "Make a smaller home work beautifully",
+      "src": "https://darna-real-estate-amber.vercel.app/perf/images/684a41707e77-1280.webp",
+      "decoded": true
+    }
+  ],
+  "external": [],
+  "errors": []
+}

@@ -44,17 +44,17 @@ try {
   await page.evaluate(() => document.fonts.ready);
   assert.equal(await page.locator('script[src]').count(), 1);
   assert.ok(await page.locator('h1').isVisible());
-  const carousel = page.locator('.darna-testimonials-carousel');
+  const carousel = page.locator('.drn-testimonials-carousel');
   await carousel.scrollIntoViewIfNeeded();
   const before = (await carousel.boundingBox()).height;
   await page.getByRole('button', {name: 'Show story 4', exact: true}).click();
-  await page.waitForFunction(() => document.querySelector('.darna-fast-review-nav button:nth-child(4)').getAttribute('aria-current') === 'true');
+  await page.waitForFunction(() => document.querySelector('.drn-fast-review-nav button:nth-child(4)').getAttribute('aria-current') === 'true');
   const after = (await carousel.boundingBox()).height;
   assert.ok(Math.abs(before - after) < 1, `Story height changed: ${before} to ${after}`);
   result.reducedMotionAndStableStoryHeight = true;
 
   await page.goto(origin + '/contact', {waitUntil: 'networkidle'});
-  const form = page.locator('.darna-contact-form');
+  const form = page.locator('.drn-contact-form');
   assert.equal(await form.evaluate(e => e.checkValidity()), false);
   await form.getByLabel('Full name').fill('Darna Preview Check');
   await form.getByLabel('Email address').fill('preview@example.com');

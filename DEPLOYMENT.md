@@ -9,7 +9,15 @@
 
 Production was deployed using the authenticated Vercel CLI. The public production domain loads without a Vercel sign-in. Direct HTTP checks passed for all 43 routes, RSC, saved property search and video byte ranges. Contact passed browser checks at five responsive sizes, including required fields, local receipt storage, menu/footer links and direct refresh. It does not send email; the form states this explicitly.
 
-## Current delivery — 30 November 2026
+## Current local-assets delivery — 1 December 2026
+
+Deployment: `dpl_5mRWjM54PeqW3mw7Ph6egxjAGqAP` (`darna-real-estate-65xnw00dr-addiztech.vercel.app`), aliased to the public website above. All 460 rendered class names now use `drn-`, with matching runtime selectors, React output, styles and fresh hashed URLs. Asset paths and branding are preserved. The three Home article photos now receive their downloaded local sources before responsive variants are generated.
+
+The static asset check resolves 168 display-resource URLs to local files/aliases across 43 pages, with zero missing image sources or external dependencies. Five Home viewport layouts, interior filters/dialogs/forms, menus, sliders, supplied motion and reduced motion passed after the namespace conversion. Live verification passed all 43 URLs, Contact storage/refresh, RSC and four rentals; six page responses match the local build. The three previously missing article photos decode on the public site, with zero external-origin requests or browser errors. See `reports/local-assets-check.json`, `reports/class-migration.json`, `reports/live-assets-check.json` and `reports/final-route-check.json`.
+
+The ready-built offline package is `deliverables/DARNA-Offline-2026-12-01.zip` (37,520,383 bytes, ignored by Git and Vercel upload). Its 43 routes and ten browser page types were checked using its own local server with all external-origin requests blocked; all passed. ZIP validation found no credentials, Git metadata, Vercel identity or node_modules. Extract and run `Start-Darna.cmd` with Node.js 24 already installed; no npm installation or internet connection is needed for the included build. The source build dependencies are needed only for editing/rebuilding. See `reports/offline-check.json`. No new speed score is claimed for this change; earlier timings describe their recorded delivery/connection.
+
+## All-page delivery — 30 November 2026 (superseded)
 
 Deployment: `dpl_CuZCGwdSfUaUcfpJcN6EubgDnfzm` (`darna-real-estate-5ibgixb6j-addiztech.vercel.app`), aliased to the public website above. All 43 pages now omit the old Next runtime. Interior pages request two JavaScript modules and one stylesheet, down from 28–37 scripts and 13–22 stylesheets. Home remains one script. The shared React module keeps the authored interactive components, with no recoverable hydration errors in testing. Static, hashed WebM delivery returns HTTP206 and immutable caching; compatibility video aliases are also cacheable. About's initial poster is preloaded, so its banner displays before video playback.
 
