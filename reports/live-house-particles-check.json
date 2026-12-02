@@ -1,0 +1,25 @@
+{
+  "origin": "https://darna-real-estate-amber.vercel.app",
+  "checks": [
+    {
+      "width": 1024,
+      "photoPixelsSampled": true,
+      "scatterRendered": true,
+      "returnsToOrigin": true,
+      "idleLoopStops": true,
+      "resizeReset": true
+    },
+    {
+      "width": 1440,
+      "photoPixelsSampled": true,
+      "scatterRendered": true,
+      "returnsToOrigin": true,
+      "idleLoopStops": true,
+      "resizeReset": true
+    },
+    {
+      "reducedMotionAndTouchSkipParticles": true
+    }
+  ],
+  "errors": []
+}

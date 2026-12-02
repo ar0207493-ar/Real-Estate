@@ -1,9 +1,11 @@
 import {initSectionMotion} from './section-motion.js';
+import {initHouseParticles} from './house-particles.js';
 import {initMedia} from './media.js';
 import {initImageMotion} from './image-motion.js';
 import {animateBannerHeading, resetBannerHeading} from './banner-motion.js';
 const media=__DARNA_FAST_MEDIA__,photoURL=key=>media[key]||"/assets/photography/"+key+".jpg";
 // Small progressive enhancement layer for the statically rendered homepage.
+initHouseParticles();
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],reduced=matchMedia('(prefers-reduced-motion: reduce)'),header=$('.darna-top-header'),menu=$('.darna-top-navigation-panel'),toggle=$('.darna-top-menu-toggle');
 let lastFocus;
 function openMenu(open){if(!menu)return;menu.inert=!open;menu.setAttribute('aria-hidden',String(!open));menu.setAttribute('aria-modal',String(open));toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close menu':'Open menu');const label=$('.darna-top-menu-label [data-label]',toggle);if(label){label.textContent=open?'Close':'Menu';label.dataset.label=label.textContent}menu.classList.toggle('darna-fast-menu-open',open);header.classList.toggle('darna-fast-menu-open',open);document.body.style.overflow=open?'hidden':'';$$('body>main,body>footer').forEach(e=>e.inert=open);if(open){lastFocus=document.activeElement;$('.darna-top-navigation-item',menu)?.focus()}else lastFocus?.focus()}

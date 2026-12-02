@@ -9,7 +9,13 @@
 
 Production was deployed using the authenticated Vercel CLI. The public production domain loads without a Vercel sign-in. Direct HTTP checks passed for all 43 routes, RSC, saved property search and video byte ranges. Contact passed browser checks at five responsive sizes, including required fields, local receipt storage, menu/footer links and direct refresh. It does not send email; the form states this explicitly.
 
-## Current Home About delivery — 2 December 2026
+## Current banner interaction — 2 December 2026
+
+Deployment: `dpl_AykZT9eBm67e9GUANm8yboqAXQaf` (`darna-real-estate-jw8g9hcqe-addiztech.vercel.app`), aliased to the public website. Banner heading retains the exact supplied SplitText chars: opacity 0, y 30, duration 0.5, stagger 0.03, back.out(1.7). The foreground house now has an on-demand canvas effect using pixels sampled from its local photo: nearby particles scatter on fine-pointer movement and interpolate back to origin with a frame-normalized 0.1 factor. The static house remains intact, and the animation loop stops when settled. Sampling/particle count are bounded; resize, offscreen and hidden-tab states reset it. Touch and reduced motion use the static image.
+
+Local and public-browser tests at 1024/1440px pass visible sampled-pixel scatter, return/idle shutdown, resize reset, touch/reduced-motion skips and zero browser errors. The public Home markup matches the tested local build. Existing mobile/desktop banner character restoration, mid-animation resize, photo reveal and principal-page motion tests also pass. See `reports/house-particles-check.json`, `reports/live-house-particles-check.json` and `reports/motion-check.json`. Offline ZIP is refreshed at `deliverables/DARNA-Offline-2026-12-02.zip`. No new performance score is claimed.
+
+## Home About delivery — 2 December 2026 (superseded)
 
 Deployment: `dpl_CWFuAjbYcR1v2KNTyJH3JGa8eryf` (`darna-real-estate-9vre9um07-addiztech.vercel.app`), aliased to the public website. Home's About section now has a readable two-column introduction, an About link and a prominent local property film with a caption and Play/Pause control. The film frame is 2:1 on desktop and 4:3 on mobile. It uses the existing downloaded film and a local poster, starts muted on viewport entry and pauses offscreen. Manual pause persists when scrolling away/back; reduced motion waits for manual playback. The Home global button handler excludes this player control.
 
