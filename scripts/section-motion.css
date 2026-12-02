@@ -1,0 +1,5 @@
+.darna-motion-word{display:inline-block;will-change:transform,opacity}
+.darna-rewired-list-item{position:relative}
+.darna-rewired-list-item:before{color:var(--darna-step-color,#aab0b5);transition:color .2s}
+.darna-motion-rule{position:absolute;top:0;left:0;right:0;height:1px;background:#33a1e0;opacity:.55;transform-origin:left;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.darna-motion-rule{transform:none!important}.darna-motion-word{transform:none!important;opacity:1!important}}

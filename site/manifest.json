@@ -1,176 +1,133 @@
 {
   "pages": {
     "/": {
-      "html": "/index.html",
-      "rsc": "/pages/8a5edab282632443.rsc"
+      "html": "/index.html"
     },
     "/neighborhoods": {
-      "html": "/pages/f8b43beeab1fd463.html",
-      "rsc": "/pages/f8b43beeab1fd463.rsc"
+      "html": "/pages/f8b43beeab1fd463.html"
     },
     "/search": {
-      "html": "/pages/6fb5b7787ecacd91.html",
-      "rsc": "/pages/6fb5b7787ecacd91.rsc"
+      "html": "/pages/6fb5b7787ecacd91.html"
     },
     "/agents": {
-      "html": "/pages/48e47b4b0ab06a5e.html",
-      "rsc": "/pages/48e47b4b0ab06a5e.rsc"
+      "html": "/pages/48e47b4b0ab06a5e.html"
     },
     "/join": {
-      "html": "/pages/e3afbf58f0d828c2.html",
-      "rsc": "/pages/e3afbf58f0d828c2.rsc"
+      "html": "/pages/e3afbf58f0d828c2.html"
     },
     "/services": {
-      "html": "/pages/3b1aeccb742dd4e6.html",
-      "rsc": "/pages/3b1aeccb742dd4e6.rsc"
+      "html": "/pages/3b1aeccb742dd4e6.html"
     },
     "/blog": {
-      "html": "/pages/8caafe4386f95803.html",
-      "rsc": "/pages/8caafe4386f95803.rsc"
+      "html": "/pages/8caafe4386f95803.html"
     },
     "/blog/what-it-really-costs-to-live-in-harry-styles-neighborhood": {
-      "html": "/pages/b6eaf979c373a650.html",
-      "rsc": "/pages/b6eaf979c373a650.rsc"
+      "html": "/pages/b6eaf979c373a650.html"
     },
     "/blog/philly-real-estate-winter-chill-spring-opportunity": {
-      "html": "/pages/65e720d381fb3f38.html",
-      "rsc": "/pages/65e720d381fb3f38.rsc"
+      "html": "/pages/65e720d381fb3f38.html"
     },
     "/blog/blog-post": {
-      "html": "/pages/9b8460897a1fa083.html",
-      "rsc": "/pages/9b8460897a1fa083.rsc"
+      "html": "/pages/9b8460897a1fa083.html"
     },
     "/about": {
-      "html": "/pages/979bddc4a8caafdd.html",
-      "rsc": "/pages/979bddc4a8caafdd.rsc"
+      "html": "/pages/979bddc4a8caafdd.html"
     },
     "/terms-of-service": {
-      "html": "/pages/6b889ba788ccfba1.html",
-      "rsc": "/pages/6b889ba788ccfba1.rsc"
+      "html": "/pages/6b889ba788ccfba1.html"
     },
     "/privacy-policy": {
-      "html": "/pages/81e51d8c796fc7fe.html",
-      "rsc": "/pages/81e51d8c796fc7fe.rsc"
+      "html": "/pages/81e51d8c796fc7fe.html"
     },
     "/disabilities-disclosure": {
-      "html": "/pages/af8a781cd6b4f0bc.html",
-      "rsc": "/pages/af8a781cd6b4f0bc.rsc"
+      "html": "/pages/af8a781cd6b4f0bc.html"
     },
     "/operating-procedure": {
-      "html": "/pages/42543babd7a2f262.html",
-      "rsc": "/pages/42543babd7a2f262.rsc"
+      "html": "/pages/42543babd7a2f262.html"
     },
     "/press-and-media": {
-      "html": "/pages/be087f7381ce1394.html",
-      "rsc": "/pages/be087f7381ce1394.rsc"
+      "html": "/pages/be087f7381ce1394.html"
     },
     "/neighborhoods/brooklyn/williamsburg": {
-      "html": "/pages/5db1cbc87b8812b3.html",
-      "rsc": "/pages/5db1cbc87b8812b3.rsc"
+      "html": "/pages/5db1cbc87b8812b3.html"
     },
     "/neighborhoods/queens/astoria": {
-      "html": "/pages/7aff3424e38c5dbf.html",
-      "rsc": "/pages/7aff3424e38c5dbf.rsc"
+      "html": "/pages/7aff3424e38c5dbf.html"
     },
     "/neighborhoods/manhattan/chelsea": {
-      "html": "/pages/6442b46998349b9e.html",
-      "rsc": "/pages/6442b46998349b9e.rsc"
+      "html": "/pages/6442b46998349b9e.html"
     },
     "/neighborhoods/manhattan/upper-west-side": {
-      "html": "/pages/0d538ec802f6b725.html",
-      "rsc": "/pages/0d538ec802f6b725.rsc"
+      "html": "/pages/0d538ec802f6b725.html"
     },
     "/neighborhoods/hoboken-north-jersey/hoboken": {
-      "html": "/pages/a6a9aaf1f0c4ef35.html",
-      "rsc": "/pages/a6a9aaf1f0c4ef35.rsc"
+      "html": "/pages/a6a9aaf1f0c4ef35.html"
     },
     "/neighborhoods/hoboken-north-jersey/downtown-jersey-city": {
-      "html": "/pages/c4d16949dbfce15a.html",
-      "rsc": "/pages/c4d16949dbfce15a.rsc"
+      "html": "/pages/c4d16949dbfce15a.html"
     },
     "/neighborhoods/hoboken-north-jersey/weehawken": {
-      "html": "/pages/f452329cf8f1c9ed.html",
-      "rsc": "/pages/f452329cf8f1c9ed.rsc"
+      "html": "/pages/f452329cf8f1c9ed.html"
     },
     "/neighborhoods/greater-hartford/west-hartford": {
-      "html": "/pages/5923a4bb404b98e1.html",
-      "rsc": "/pages/5923a4bb404b98e1.rsc"
+      "html": "/pages/5923a4bb404b98e1.html"
     },
     "/neighborhoods/greater-hartford/hartford-west-end": {
-      "html": "/pages/6318a5b3de550134.html",
-      "rsc": "/pages/6318a5b3de550134.rsc"
+      "html": "/pages/6318a5b3de550134.html"
     },
     "/neighborhoods/greater-hartford/glastonbury": {
-      "html": "/pages/64dc7caeef97e9f0.html",
-      "rsc": "/pages/64dc7caeef97e9f0.rsc"
+      "html": "/pages/64dc7caeef97e9f0.html"
     },
     "/contact": {
-      "html": "/pages/contact.html",
-      "rsc": "/pages/contact.rsc"
+      "html": "/pages/contact.html"
     },
     "/blog/home-buying-checklist-before-you-start": {
-      "html": "/pages/blog-home-buying-checklist-before-you-start.html",
-      "rsc": "/pages/blog-home-buying-checklist-before-you-start.rsc"
+      "html": "/pages/blog-home-buying-checklist-before-you-start.html"
     },
     "/blog/questions-to-ask-at-a-rental-viewing": {
-      "html": "/pages/blog-questions-to-ask-at-a-rental-viewing.html",
-      "rsc": "/pages/blog-questions-to-ask-at-a-rental-viewing.rsc"
+      "html": "/pages/blog-questions-to-ask-at-a-rental-viewing.html"
     },
     "/blog/prepare-your-home-for-property-photography": {
-      "html": "/pages/blog-prepare-your-home-for-property-photography.html",
-      "rsc": "/pages/blog-prepare-your-home-for-property-photography.rsc"
+      "html": "/pages/blog-prepare-your-home-for-property-photography.html"
     },
     "/blog/compare-neighbourhoods-for-your-daily-life": {
-      "html": "/pages/blog-compare-neighbourhoods-for-your-daily-life.html",
-      "rsc": "/pages/blog-compare-neighbourhoods-for-your-daily-life.rsc"
+      "html": "/pages/blog-compare-neighbourhoods-for-your-daily-life.html"
     },
     "/blog/make-the-most-of-a-property-viewing": {
-      "html": "/pages/blog-make-the-most-of-a-property-viewing.html",
-      "rsc": "/pages/blog-make-the-most-of-a-property-viewing.rsc"
+      "html": "/pages/blog-make-the-most-of-a-property-viewing.html"
     },
     "/blog/moving-day-plan-for-a-smoother-start": {
-      "html": "/pages/blog-moving-day-plan-for-a-smoother-start.html",
-      "rsc": "/pages/blog-moving-day-plan-for-a-smoother-start.rsc"
+      "html": "/pages/blog-moving-day-plan-for-a-smoother-start.html"
     },
     "/blog/best-nyc-neighborhoods-for-trick-or-treating": {
-      "html": "/pages/blog-best-nyc-neighborhoods-for-trick-or-treating.html",
-      "rsc": "/pages/blog-best-nyc-neighborhoods-for-trick-or-treating.rsc"
+      "html": "/pages/blog-best-nyc-neighborhoods-for-trick-or-treating.html"
     },
     "/blog/the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted": {
-      "html": "/pages/blog-the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted.html",
-      "rsc": "/pages/blog-the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted.rsc"
+      "html": "/pages/blog-the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted.html"
     },
     "/blog/nyc-summer-events-2026": {
-      "html": "/pages/blog-nyc-summer-events-2026.html",
-      "rsc": "/pages/blog-nyc-summer-events-2026.rsc"
+      "html": "/pages/blog-nyc-summer-events-2026.html"
     },
     "/blog/best-low-density-nyc-neighborhoods-families-luxury": {
-      "html": "/pages/blog-best-low-density-nyc-neighborhoods-families-luxury.html",
-      "rsc": "/pages/blog-best-low-density-nyc-neighborhoods-families-luxury.rsc"
+      "html": "/pages/blog-best-low-density-nyc-neighborhoods-families-luxury.html"
     },
     "/blog/5-cozy-ways-to-spend-a-snow-day-at-home": {
-      "html": "/pages/blog-5-cozy-ways-to-spend-a-snow-day-at-home.html",
-      "rsc": "/pages/blog-5-cozy-ways-to-spend-a-snow-day-at-home.rsc"
+      "html": "/pages/blog-5-cozy-ways-to-spend-a-snow-day-at-home.html"
     },
     "/blog/8-ways-agents-held-back-their-business-2025": {
-      "html": "/pages/blog-8-ways-agents-held-back-their-business-2025.html",
-      "rsc": "/pages/blog-8-ways-agents-held-back-their-business-2025.rsc"
+      "html": "/pages/blog-8-ways-agents-held-back-their-business-2025.html"
     },
     "/blog/market-update-jan-2026": {
-      "html": "/pages/blog-market-update-jan-2026.html",
-      "rsc": "/pages/blog-market-update-jan-2026.rsc"
+      "html": "/pages/blog-market-update-jan-2026.html"
     },
     "/blog/wrapping-up-a-sale-before-the-ball-drops": {
-      "html": "/pages/blog-wrapping-up-a-sale-before-the-ball-drops.html",
-      "rsc": "/pages/blog-wrapping-up-a-sale-before-the-ball-drops.rsc"
+      "html": "/pages/blog-wrapping-up-a-sale-before-the-ball-drops.html"
     },
     "/blog/year-in-review-2025": {
-      "html": "/pages/blog-year-in-review-2025.html",
-      "rsc": "/pages/blog-year-in-review-2025.rsc"
+      "html": "/pages/blog-year-in-review-2025.html"
     },
     "/blog/finding-your-hearth-the-perfect-home-for-holiday-gatherings": {
-      "html": "/pages/blog-finding-your-hearth-the-perfect-home-for-holiday-gatherings.html",
-      "rsc": "/pages/blog-finding-your-hearth-the-perfect-home-for-holiday-gatherings.rsc"
+      "html": "/pages/blog-finding-your-hearth-the-perfect-home-for-holiday-gatherings.html"
     }
   },
   "files": {
@@ -510,22 +467,6 @@
       "file": "assets/photography/city-buildings.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js": {
-      "file": "_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/2619-04bc32f026a0d946.js": {
-      "file": "_next/static/chunks/2619-04bc32f026a0d946.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/3766-abe3607bcdd4d322.js": {
-      "file": "_next/static/chunks/3766-abe3607bcdd4d322.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/1356-9e25549703452ca9.js": {
-      "file": "_next/static/chunks/1356-9e25549703452ca9.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/e9c341f254b4cf77.png": {
       "file": "assets/photography/kitchen-island.jpg",
       "type": "image/jpeg"
@@ -570,17 +511,9 @@
       "file": "assets/demo/advisor-26.svg",
       "type": "image/svg+xml"
     },
-    "/_next/static/chunks/4434-5de62e67c0ab22d9.js": {
-      "file": "_next/static/chunks/4434-5de62e67c0ab22d9.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/css/55189f4d11353ffb.css": {
       "file": "_next/static/css/55189f4d11353ffb.css",
       "type": "text/css; charset=utf-8"
-    },
-    "/_next/static/chunks/5697-0a3cbad00af0547a.js": {
-      "file": "_next/static/chunks/5697-0a3cbad00af0547a.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/css/13a7aa8b5e9c64f9.css": {
       "file": "_next/static/css/13a7aa8b5e9c64f9.css",
@@ -594,17 +527,9 @@
       "file": "assets/photography/city-buildings.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/8276-6483413b5a32d4ba.js": {
-      "file": "_next/static/chunks/8276-6483413b5a32d4ba.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/media/diellza-salicana.1925a2e8.png": {
       "file": "assets/demo/advisor-37.svg",
       "type": "image/svg+xml"
-    },
-    "/_next/static/chunks/8040-2874e646edbe86d3.js": {
-      "file": "_next/static/chunks/8040-2874e646edbe86d3.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/media/d506009e6140d2d976f4b92549dd694efb5acaa0.3c9739ac.png": {
       "file": "assets/photography/office-studio.jpg",
@@ -621,10 +546,6 @@
     "/_next/static/css/33f3cda2aa79f5e3.css": {
       "file": "_next/static/css/33f3cda2aa79f5e3.css",
       "type": "text/css; charset=utf-8"
-    },
-    "/_next/static/chunks/2546-8bf0b6c7efa5d405.js": {
-      "file": "_next/static/chunks/2546-8bf0b6c7efa5d405.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/css/7d69e0841723b304.css": {
       "file": "_next/static/css/7d69e0841723b304.css",
@@ -646,25 +567,13 @@
       "file": "assets/photography/city-river.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/5422-654c611aa238296c.js": {
-      "file": "_next/static/chunks/5422-654c611aa238296c.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/css/e67ddb0752cb72a3.css": {
       "file": "_next/static/css/e67ddb0752cb72a3.css",
       "type": "text/css; charset=utf-8"
     },
-    "/_next/static/chunks/app/(light)/about/page-b8d111b21be89d45.js": {
-      "file": "_next/static/chunks/app/(light)/about/page-b8d111b21be89d45.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/156af968d1f68f9a.webp": {
       "file": "assets/photography/city-buildings.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/app/(dark)/not-found-f6e58f2cda2e752c.js": {
-      "file": "_next/static/chunks/app/(dark)/not-found-f6e58f2cda2e752c.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/assets/optimized/fb35f41d3158b461.webp": {
       "file": "assets/photography/hero-home.jpg",
@@ -686,10 +595,6 @@
       "file": "_next/static/css/9937fd1aba9aa98d.css",
       "type": "text/css; charset=utf-8"
     },
-    "/_next/static/chunks/main-app-47886290e7f91c6b.js": {
-      "file": "_next/static/chunks/main-app-47886290e7f91c6b.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/media/albinot-blakcorri.209af03e.png": {
       "file": "assets/demo/advisor-35.svg",
       "type": "image/svg+xml"
@@ -698,10 +603,6 @@
       "file": "assets/photography/city-river.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/4774-131d1e516d7c662c.js": {
-      "file": "_next/static/chunks/4774-131d1e516d7c662c.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/media/smoke.9f683cb4.png": {
       "file": "assets/photography/home-interior.jpg",
       "type": "image/jpeg"
@@ -709,10 +610,6 @@
     "/_next/static/media/jules-borbely.888cd078.jpg": {
       "file": "assets/demo/advisor-03.svg",
       "type": "image/svg+xml"
-    },
-    "/_next/static/chunks/6348-a2c6fa25ddba3f7a.js": {
-      "file": "_next/static/chunks/6348-a2c6fa25ddba3f7a.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/media/buy.fed72bc8.jpg": {
       "file": "assets/photography/garden-home.jpg",
@@ -738,10 +635,6 @@
       "file": "assets/demo/advisor-26.svg",
       "type": "image/svg+xml"
     },
-    "/_next/static/chunks/7671-3e02124c82d8f9d2.js": {
-      "file": "_next/static/chunks/7671-3e02124c82d8f9d2.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/156af968d1f68f9a.png": {
       "file": "assets/photography/city-river.jpg",
       "type": "image/jpeg"
@@ -754,17 +647,9 @@
       "file": "assets/photography/office-studio.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/6629-2c1aac245d499628.js": {
-      "file": "_next/static/chunks/6629-2c1aac245d499628.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/937d0c6b70abe1a0.jpg": {
       "file": "assets/photography/bedroom-daylight.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/app/(light)/blog/[slug]/page-8dc9f1b24ecb6577.js": {
-      "file": "_next/static/chunks/app/(light)/blog/[slug]/page-8dc9f1b24ecb6577.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/assets/optimized/b6252f501da229de.webp": {
       "file": "assets/photography/office-studio.jpg",
@@ -773,10 +658,6 @@
     "/assets/optimized/4ce67063185a73e7.jpg": {
       "file": "assets/photography/hero-home.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/app/layout-f6938c6ba8833595.js": {
-      "file": "_next/static/chunks/app/layout-f6938c6ba8833595.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/css/fac5c2ce875ebfae.css": {
       "file": "_next/static/css/fac5c2ce875ebfae.css",
@@ -806,10 +687,6 @@
       "file": "assets/photography/city-buildings.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/7631-d12f6b2c20c15e11.js": {
-      "file": "_next/static/chunks/7631-d12f6b2c20c15e11.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/media/albina-ibrahimi.ee737cb3.png": {
       "file": "assets/demo/advisor-34.svg",
       "type": "image/svg+xml"
@@ -826,25 +703,9 @@
       "file": "assets/photography/suburban-home.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/1940-9e86e3c8d61705ca.js": {
-      "file": "_next/static/chunks/1940-9e86e3c8d61705ca.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/6835-500b5fca52bfe322.js": {
-      "file": "_next/static/chunks/6835-500b5fca52bfe322.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/4524-6c62287bcb59d70b.js": {
-      "file": "_next/static/chunks/4524-6c62287bcb59d70b.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/media/1.e7a1ff18.jpg": {
       "file": "assets/photography/garden-home.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/polyfills-42372ed130431b0a.js": {
-      "file": "_next/static/chunks/polyfills-42372ed130431b0a.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/media/jamie-sittner.edf709fe.png": {
       "file": "assets/demo/advisor-01.svg",
@@ -882,21 +743,9 @@
       "file": "assets/photography/bedroom-daylight.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/6125-06056994137ffdb7.js": {
-      "file": "_next/static/chunks/6125-06056994137ffdb7.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/2df214c38c5e2ada.jpg": {
       "file": "assets/demo/advisor-03.svg",
       "type": "image/svg+xml"
-    },
-    "/_next/static/chunks/webpack-d62806d0916ad9c9.js": {
-      "file": "_next/static/chunks/webpack-d62806d0916ad9c9.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/c15bf2b0-1894ff94ed039d0f.js": {
-      "file": "_next/static/chunks/c15bf2b0-1894ff94ed039d0f.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/media/no-image.db3da8e0.png": {
       "file": "assets/photography/bedroom.jpg",
@@ -934,10 +783,6 @@
       "file": "_next/static/css/818f5a3d45211294.css",
       "type": "text/css; charset=utf-8"
     },
-    "/_next/static/chunks/9235-db945c2af3e8b7c1.js": {
-      "file": "_next/static/chunks/9235-db945c2af3e8b7c1.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/8a2b74f0b76c0736.jpg": {
       "file": "assets/photography/brick-home.jpg",
       "type": "image/jpeg"
@@ -950,14 +795,6 @@
       "file": "assets/photography/city-buildings.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/app/(light)/neighborhoods/page-91a7a64c5035f0f2.js": {
-      "file": "_next/static/chunks/app/(light)/neighborhoods/page-91a7a64c5035f0f2.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/2706-202f6d6692e05cbd.js": {
-      "file": "_next/static/chunks/2706-202f6d6692e05cbd.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/media/2131327859.d313d6b7.jpg": {
       "file": "assets/photography/city-river.jpg",
       "type": "image/jpeg"
@@ -965,10 +802,6 @@
     "/_next/static/media/office-2.441a33cc.jpg": {
       "file": "assets/photography/office-studio.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/app/(light)/operating-procedure/page-6eb8eada0b386084.js": {
-      "file": "_next/static/chunks/app/(light)/operating-procedure/page-6eb8eada0b386084.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/media/offsite.96629e78.png": {
       "file": "assets/photography/office-daylight.jpg",
@@ -1014,37 +847,13 @@
       "file": "assets/photography/city-river.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/5799-345734cf80c70ced.js": {
-      "file": "_next/static/chunks/5799-345734cf80c70ced.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/4674-12756222b4fec7aa.js": {
-      "file": "_next/static/chunks/4674-12756222b4fec7aa.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/4045-21be5030d12f5c80.js": {
-      "file": "_next/static/chunks/4045-21be5030d12f5c80.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/dc5dc012d92fe12a.jpg": {
       "file": "assets/photography/office-daylight.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/7831-f8a3b687ef8c2a00.js": {
-      "file": "_next/static/chunks/7831-f8a3b687ef8c2a00.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/media/5c0c2bcbaa4149ca-s.p.woff2": {
-      "file": "_next/static/media/5c0c2bcbaa4149ca-s.p.woff2",
-      "type": "font/woff2"
-    },
     "/_next/static/media/agnesa-eshrefi.365358b6.png": {
       "file": "assets/demo/advisor-33.svg",
       "type": "image/svg+xml"
-    },
-    "/_next/static/chunks/app/(light)/agents/page-44028863335bb69c.js": {
-      "file": "_next/static/chunks/app/(light)/agents/page-44028863335bb69c.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/assets/optimized/2fb746e6d126a45e.jpg": {
       "file": "assets/demo/advisor-27.svg",
@@ -1053,10 +862,6 @@
     "/assets/optimized/578e1427625ce6c5.jpg": {
       "file": "assets/photography/office-studio.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/app/(light)/neighborhoods/[market]/[area]/page-dc13c3934ac63dd4.js": {
-      "file": "_next/static/chunks/app/(light)/neighborhoods/[market]/[area]/page-dc13c3934ac63dd4.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/css/8b3c825201510eee.css": {
       "file": "_next/static/css/8b3c825201510eee.css",
@@ -1086,10 +891,6 @@
       "file": "assets/photography/office-reception.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/8314-56ec78345d2117bc.js": {
-      "file": "_next/static/chunks/8314-56ec78345d2117bc.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/media/8800b14f1fb6ef7026605c1b44222820b61276ce.a81f35af.jpg": {
       "file": "assets/photography/living-dining.jpg",
       "type": "image/jpeg"
@@ -1102,29 +903,13 @@
       "file": "assets/demo/advisor-37.svg",
       "type": "image/svg+xml"
     },
-    "/_next/static/chunks/app/(light)/press-and-media/page-3fb7a5d563dfa937.js": {
-      "file": "_next/static/chunks/app/(light)/press-and-media/page-3fb7a5d563dfa937.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/media/amenities-and-services-3.32553a1c.png": {
       "file": "assets/photography/city-aerial.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/app/(dark)/join/page-9fb0206ab3651a4f.js": {
-      "file": "_next/static/chunks/app/(dark)/join/page-9fb0206ab3651a4f.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/app/(home)/page-c17d39f583b8686c.js": {
-      "file": "_next/static/chunks/app/(home)/page-c17d39f583b8686c.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/7f665e3a0b4bf16e.webp": {
       "file": "assets/photography/living-sofa.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/2952-4aca8fc6f8237609.js": {
-      "file": "_next/static/chunks/2952-4aca8fc6f8237609.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/media/genita-rexhepi.b317937d.png": {
       "file": "assets/demo/advisor-40.svg",
@@ -1146,10 +931,6 @@
       "file": "assets/photography/timber-home.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/app/error-18a9325a05f691e2.js": {
-      "file": "_next/static/chunks/app/error-18a9325a05f691e2.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/6033923261b969a4.png": {
       "file": "assets/demo/advisor-40.svg",
       "type": "image/svg+xml"
@@ -1165,14 +946,6 @@
     "/assets/optimized/19da3c6628c1ceee.png": {
       "file": "assets/photography/office-studio.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/863-d328e739c8027f5a.js": {
-      "file": "_next/static/chunks/863-d328e739c8027f5a.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/8493-66a07c4710fdc05f.js": {
-      "file": "_next/static/chunks/8493-66a07c4710fdc05f.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/assets/optimized/597599cba6145004.jpg": {
       "file": "assets/photography/office-daylight.jpg",
@@ -1190,29 +963,13 @@
       "file": "assets/photography/city-buildings.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/4202-26a7c67022329201.js": {
-      "file": "_next/static/chunks/4202-26a7c67022329201.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/media/2131327856.6a1ef17c.jpg": {
       "file": "assets/photography/front-porch.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/media/0086f8992871c45b-s.woff2": {
-      "file": "_next/static/media/0086f8992871c45b-s.woff2",
-      "type": "font/woff2"
-    },
-    "/_next/static/media/08aedeceaf1dcd57-s.woff2": {
-      "file": "_next/static/media/08aedeceaf1dcd57-s.woff2",
-      "type": "font/woff2"
-    },
     "/_next/static/css/2d10d01edd764d13.css": {
       "file": "_next/static/css/2d10d01edd764d13.css",
       "type": "text/css; charset=utf-8"
-    },
-    "/_next/static/media/36008747766f78c6-s.woff2": {
-      "file": "_next/static/media/36008747766f78c6-s.woff2",
-      "type": "font/woff2"
     },
     "/_next/static/media/9cafe3a89bb38a5bf8e9cdb8d76ddf8467a336da.c3a03819.png": {
       "file": "assets/photography/living-dining.jpg",
@@ -1234,17 +991,9 @@
       "file": "assets/photography/office-daylight.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/app/(light)/blog/page-290217d3dcc93c2c.js": {
-      "file": "_next/static/chunks/app/(light)/blog/page-290217d3dcc93c2c.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/e2849a801d3c9046.jpg": {
       "file": "assets/photography/office-studio.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/5319-67bedbe0676a3c6b.js": {
-      "file": "_next/static/chunks/5319-67bedbe0676a3c6b.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/videos/find-about-2.mp4": {
       "file": "assets/demo/darna-property-film.webm",
@@ -1265,10 +1014,6 @@
     "/_next/static/media/explore.36196445.jpg": {
       "file": "assets/photography/office-workspace.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/7520-28853df8147ac496.js": {
-      "file": "_next/static/chunks/7520-28853df8147ac496.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/favicon.ico": {
       "file": "assets/demo/mark.svg",
@@ -1298,14 +1043,6 @@
       "file": "assets/photography/office-daylight.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/1157-c66a98789b076854.js": {
-      "file": "_next/static/chunks/1157-c66a98789b076854.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/chunks/app/(landing)/layout-fcb5249c4331334e.js": {
-      "file": "_next/static/chunks/app/(landing)/layout-fcb5249c4331334e.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/assets/optimized/441485852d165657.jpg": {
       "file": "assets/photography/suburban-home.jpg",
       "type": "image/jpeg"
@@ -1329,10 +1066,6 @@
     "/assets/optimized/0257b9d835cabb99.jpg": {
       "file": "assets/photography/office-studio.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/media/03b436aa846269de-s.woff2": {
-      "file": "_next/static/media/03b436aa846269de-s.woff2",
-      "type": "font/woff2"
     },
     "/_next/static/media/empowering-sm.89ede0da.jpg": {
       "file": "assets/photography/office-studio.jpg",
@@ -1386,10 +1119,6 @@
       "file": "assets/photography/office-daylight.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/media/adb45196eddef626-s.woff2": {
-      "file": "_next/static/media/adb45196eddef626-s.woff2",
-      "type": "font/woff2"
-    },
     "/neighborhoods/hoboken-north-jersey-hoboken.jpg": {
       "file": "assets/photography/city-river.jpg",
       "type": "image/jpeg"
@@ -1397,10 +1126,6 @@
     "/_next/static/media/office-5.61144515.jpg": {
       "file": "assets/photography/office-studio.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/app/(home)/layout-fc9a41686fe42503.js": {
-      "file": "_next/static/chunks/app/(home)/layout-fc9a41686fe42503.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/assets/optimized/c30a457f3f74f289.jpg": {
       "file": "assets/photography/garden-home.jpg",
@@ -1421,10 +1146,6 @@
     "/_next/static/media/development.0de63e1b.jpg": {
       "file": "assets/photography/hero-home.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/app/(light)/search/page-d910c90550831844.js": {
-      "file": "_next/static/chunks/app/(light)/search/page-d910c90550831844.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/neighborhoods/hoboken-north-jersey-downtown-jersey-city.jpg": {
       "file": "assets/photography/city-river.jpg",
@@ -1450,10 +1171,6 @@
       "file": "_next/static/css/c7661fc68b4af3d0.css",
       "type": "text/css; charset=utf-8"
     },
-    "/_next/static/chunks/app/(light)/services/page-f8a4e9cb42adf2ce.js": {
-      "file": "_next/static/chunks/app/(light)/services/page-f8a4e9cb42adf2ce.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/media/edon-mustafa.cb85cc04.png": {
       "file": "assets/demo/advisor-31.svg",
       "type": "image/svg+xml"
@@ -1465,10 +1182,6 @@
     "/assets/optimized/ebc76d924f7e6ff4.jpg": {
       "file": "assets/photography/office-workspace.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/9427-0d09f1fa44c37111.js": {
-      "file": "_next/static/chunks/9427-0d09f1fa44c37111.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/assets/optimized/cf905bc6a95688d7.jpg": {
       "file": "assets/photography/office-studio.jpg",
@@ -1485,14 +1198,6 @@
     "/neighborhoods/staten-island.jpg": {
       "file": "assets/photography/city-buildings.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/media/26d0ba92e140f0dc-s.p.woff2": {
-      "file": "_next/static/media/26d0ba92e140f0dc-s.p.woff2",
-      "type": "font/woff2"
-    },
-    "/_next/static/media/6d38f9d4e0f4772b-s.woff2": {
-      "file": "_next/static/media/6d38f9d4e0f4772b-s.woff2",
-      "type": "font/woff2"
     },
     "/_next/static/css/c3065cf64caf423d.css": {
       "file": "_next/static/css/c3065cf64caf423d.css",
@@ -1522,14 +1227,6 @@
       "file": "assets/demo/advisor-35.svg",
       "type": "image/svg+xml"
     },
-    "/_next/static/chunks/3467-1044b3b5b4855125.js": {
-      "file": "_next/static/chunks/3467-1044b3b5b4855125.js",
-      "type": "application/javascript; charset=utf-8"
-    },
-    "/_next/static/media/ab00a911ac2adf48-s.woff2": {
-      "file": "_next/static/media/ab00a911ac2adf48-s.woff2",
-      "type": "font/woff2"
-    },
     "/_next/static/css/f846deaf96001422.css": {
       "file": "_next/static/css/f846deaf96001422.css",
       "type": "text/css; charset=utf-8"
@@ -1545,10 +1242,6 @@
     "/assets/optimized/fe10ec68e2e047b3.png": {
       "file": "assets/demo/advisor-34.svg",
       "type": "image/svg+xml"
-    },
-    "/_next/static/chunks/919-e10159f386982e08.js": {
-      "file": "_next/static/chunks/919-e10159f386982e08.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/media/2.58bf2fb8.jpg": {
       "file": "assets/photography/bedroom-daylight.jpg",
@@ -1573,10 +1266,6 @@
     "/neighborhoods/philadelphia-old-city.jpg": {
       "file": "assets/photography/city-aerial.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/5269-0267f34b5b036541.js": {
-      "file": "_next/static/chunks/5269-0267f34b5b036541.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/assets/optimized/febaa2374c0adb0f.png": {
       "file": "assets/photography/living-sofa.jpg",
@@ -1610,10 +1299,6 @@
       "file": "assets/photography/white-home.jpg",
       "type": "image/jpeg"
     },
-    "/_next/static/chunks/300-c63b09fd0b1258de.js": {
-      "file": "_next/static/chunks/300-c63b09fd0b1258de.js",
-      "type": "application/javascript; charset=utf-8"
-    },
     "/_next/static/css/39d98e4a30f21ed6.css": {
       "file": "_next/static/css/39d98e4a30f21ed6.css",
       "type": "text/css; charset=utf-8"
@@ -1637,10 +1322,6 @@
     "/assets/optimized/d294645f69715f4f.jpg": {
       "file": "assets/photography/office-daylight.jpg",
       "type": "image/jpeg"
-    },
-    "/_next/static/chunks/3700-a36ac73a52520c48.js": {
-      "file": "_next/static/chunks/3700-a36ac73a52520c48.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/_next/static/media/9ecbd60fcea673377c761185aa2c9bbb0c9278f0.ab3f35d6.jpg": {
       "file": "assets/photography/city-aerial.jpg",
@@ -3638,356 +3319,176 @@
       "file": "index.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/8a5edab282632443.rsc": {
-      "file": "pages/8a5edab282632443.rsc",
-      "type": "text/x-component"
-    },
     "/pages/f8b43beeab1fd463.html": {
       "file": "pages/f8b43beeab1fd463.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/f8b43beeab1fd463.rsc": {
-      "file": "pages/f8b43beeab1fd463.rsc",
-      "type": "text/x-component"
     },
     "/pages/6fb5b7787ecacd91.html": {
       "file": "pages/6fb5b7787ecacd91.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/6fb5b7787ecacd91.rsc": {
-      "file": "pages/6fb5b7787ecacd91.rsc",
-      "type": "text/x-component"
-    },
     "/pages/48e47b4b0ab06a5e.html": {
       "file": "pages/48e47b4b0ab06a5e.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/48e47b4b0ab06a5e.rsc": {
-      "file": "pages/48e47b4b0ab06a5e.rsc",
-      "type": "text/x-component"
     },
     "/pages/e3afbf58f0d828c2.html": {
       "file": "pages/e3afbf58f0d828c2.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/e3afbf58f0d828c2.rsc": {
-      "file": "pages/e3afbf58f0d828c2.rsc",
-      "type": "text/x-component"
-    },
     "/pages/3b1aeccb742dd4e6.html": {
       "file": "pages/3b1aeccb742dd4e6.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/3b1aeccb742dd4e6.rsc": {
-      "file": "pages/3b1aeccb742dd4e6.rsc",
-      "type": "text/x-component"
     },
     "/pages/8caafe4386f95803.html": {
       "file": "pages/8caafe4386f95803.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/8caafe4386f95803.rsc": {
-      "file": "pages/8caafe4386f95803.rsc",
-      "type": "text/x-component"
-    },
     "/pages/b6eaf979c373a650.html": {
       "file": "pages/b6eaf979c373a650.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/b6eaf979c373a650.rsc": {
-      "file": "pages/b6eaf979c373a650.rsc",
-      "type": "text/x-component"
     },
     "/pages/65e720d381fb3f38.html": {
       "file": "pages/65e720d381fb3f38.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/65e720d381fb3f38.rsc": {
-      "file": "pages/65e720d381fb3f38.rsc",
-      "type": "text/x-component"
-    },
     "/pages/9b8460897a1fa083.html": {
       "file": "pages/9b8460897a1fa083.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/9b8460897a1fa083.rsc": {
-      "file": "pages/9b8460897a1fa083.rsc",
-      "type": "text/x-component"
     },
     "/pages/979bddc4a8caafdd.html": {
       "file": "pages/979bddc4a8caafdd.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/979bddc4a8caafdd.rsc": {
-      "file": "pages/979bddc4a8caafdd.rsc",
-      "type": "text/x-component"
-    },
     "/pages/6b889ba788ccfba1.html": {
       "file": "pages/6b889ba788ccfba1.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/6b889ba788ccfba1.rsc": {
-      "file": "pages/6b889ba788ccfba1.rsc",
-      "type": "text/x-component"
     },
     "/pages/81e51d8c796fc7fe.html": {
       "file": "pages/81e51d8c796fc7fe.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/81e51d8c796fc7fe.rsc": {
-      "file": "pages/81e51d8c796fc7fe.rsc",
-      "type": "text/x-component"
-    },
     "/pages/af8a781cd6b4f0bc.html": {
       "file": "pages/af8a781cd6b4f0bc.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/af8a781cd6b4f0bc.rsc": {
-      "file": "pages/af8a781cd6b4f0bc.rsc",
-      "type": "text/x-component"
     },
     "/pages/42543babd7a2f262.html": {
       "file": "pages/42543babd7a2f262.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/42543babd7a2f262.rsc": {
-      "file": "pages/42543babd7a2f262.rsc",
-      "type": "text/x-component"
-    },
     "/pages/be087f7381ce1394.html": {
       "file": "pages/be087f7381ce1394.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/be087f7381ce1394.rsc": {
-      "file": "pages/be087f7381ce1394.rsc",
-      "type": "text/x-component"
     },
     "/pages/5db1cbc87b8812b3.html": {
       "file": "pages/5db1cbc87b8812b3.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/5db1cbc87b8812b3.rsc": {
-      "file": "pages/5db1cbc87b8812b3.rsc",
-      "type": "text/x-component"
-    },
     "/pages/7aff3424e38c5dbf.html": {
       "file": "pages/7aff3424e38c5dbf.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/7aff3424e38c5dbf.rsc": {
-      "file": "pages/7aff3424e38c5dbf.rsc",
-      "type": "text/x-component"
     },
     "/pages/6442b46998349b9e.html": {
       "file": "pages/6442b46998349b9e.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/6442b46998349b9e.rsc": {
-      "file": "pages/6442b46998349b9e.rsc",
-      "type": "text/x-component"
-    },
     "/pages/0d538ec802f6b725.html": {
       "file": "pages/0d538ec802f6b725.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/0d538ec802f6b725.rsc": {
-      "file": "pages/0d538ec802f6b725.rsc",
-      "type": "text/x-component"
     },
     "/pages/a6a9aaf1f0c4ef35.html": {
       "file": "pages/a6a9aaf1f0c4ef35.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/a6a9aaf1f0c4ef35.rsc": {
-      "file": "pages/a6a9aaf1f0c4ef35.rsc",
-      "type": "text/x-component"
-    },
     "/pages/c4d16949dbfce15a.html": {
       "file": "pages/c4d16949dbfce15a.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/c4d16949dbfce15a.rsc": {
-      "file": "pages/c4d16949dbfce15a.rsc",
-      "type": "text/x-component"
     },
     "/pages/f452329cf8f1c9ed.html": {
       "file": "pages/f452329cf8f1c9ed.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/f452329cf8f1c9ed.rsc": {
-      "file": "pages/f452329cf8f1c9ed.rsc",
-      "type": "text/x-component"
-    },
     "/pages/5923a4bb404b98e1.html": {
       "file": "pages/5923a4bb404b98e1.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/5923a4bb404b98e1.rsc": {
-      "file": "pages/5923a4bb404b98e1.rsc",
-      "type": "text/x-component"
     },
     "/pages/6318a5b3de550134.html": {
       "file": "pages/6318a5b3de550134.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/6318a5b3de550134.rsc": {
-      "file": "pages/6318a5b3de550134.rsc",
-      "type": "text/x-component"
-    },
     "/pages/64dc7caeef97e9f0.html": {
       "file": "pages/64dc7caeef97e9f0.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/64dc7caeef97e9f0.rsc": {
-      "file": "pages/64dc7caeef97e9f0.rsc",
-      "type": "text/x-component"
     },
     "/pages/contact.html": {
       "file": "pages/contact.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/contact.rsc": {
-      "file": "pages/contact.rsc",
-      "type": "text/x-component"
-    },
     "/pages/blog-home-buying-checklist-before-you-start.html": {
       "file": "pages/blog-home-buying-checklist-before-you-start.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/blog-home-buying-checklist-before-you-start.rsc": {
-      "file": "pages/blog-home-buying-checklist-before-you-start.rsc",
-      "type": "text/x-component"
     },
     "/pages/blog-questions-to-ask-at-a-rental-viewing.html": {
       "file": "pages/blog-questions-to-ask-at-a-rental-viewing.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/blog-questions-to-ask-at-a-rental-viewing.rsc": {
-      "file": "pages/blog-questions-to-ask-at-a-rental-viewing.rsc",
-      "type": "text/x-component"
-    },
     "/pages/blog-prepare-your-home-for-property-photography.html": {
       "file": "pages/blog-prepare-your-home-for-property-photography.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/blog-prepare-your-home-for-property-photography.rsc": {
-      "file": "pages/blog-prepare-your-home-for-property-photography.rsc",
-      "type": "text/x-component"
     },
     "/pages/blog-compare-neighbourhoods-for-your-daily-life.html": {
       "file": "pages/blog-compare-neighbourhoods-for-your-daily-life.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/blog-compare-neighbourhoods-for-your-daily-life.rsc": {
-      "file": "pages/blog-compare-neighbourhoods-for-your-daily-life.rsc",
-      "type": "text/x-component"
-    },
     "/pages/blog-make-the-most-of-a-property-viewing.html": {
       "file": "pages/blog-make-the-most-of-a-property-viewing.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/blog-make-the-most-of-a-property-viewing.rsc": {
-      "file": "pages/blog-make-the-most-of-a-property-viewing.rsc",
-      "type": "text/x-component"
     },
     "/pages/blog-moving-day-plan-for-a-smoother-start.html": {
       "file": "pages/blog-moving-day-plan-for-a-smoother-start.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/blog-moving-day-plan-for-a-smoother-start.rsc": {
-      "file": "pages/blog-moving-day-plan-for-a-smoother-start.rsc",
-      "type": "text/x-component"
-    },
     "/pages/blog-best-nyc-neighborhoods-for-trick-or-treating.html": {
       "file": "pages/blog-best-nyc-neighborhoods-for-trick-or-treating.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/blog-best-nyc-neighborhoods-for-trick-or-treating.rsc": {
-      "file": "pages/blog-best-nyc-neighborhoods-for-trick-or-treating.rsc",
-      "type": "text/x-component"
     },
     "/pages/blog-the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted.html": {
       "file": "pages/blog-the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/blog-the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted.rsc": {
-      "file": "pages/blog-the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted.rsc",
-      "type": "text/x-component"
-    },
     "/pages/blog-nyc-summer-events-2026.html": {
       "file": "pages/blog-nyc-summer-events-2026.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/blog-nyc-summer-events-2026.rsc": {
-      "file": "pages/blog-nyc-summer-events-2026.rsc",
-      "type": "text/x-component"
     },
     "/pages/blog-best-low-density-nyc-neighborhoods-families-luxury.html": {
       "file": "pages/blog-best-low-density-nyc-neighborhoods-families-luxury.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/blog-best-low-density-nyc-neighborhoods-families-luxury.rsc": {
-      "file": "pages/blog-best-low-density-nyc-neighborhoods-families-luxury.rsc",
-      "type": "text/x-component"
-    },
     "/pages/blog-5-cozy-ways-to-spend-a-snow-day-at-home.html": {
       "file": "pages/blog-5-cozy-ways-to-spend-a-snow-day-at-home.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/blog-5-cozy-ways-to-spend-a-snow-day-at-home.rsc": {
-      "file": "pages/blog-5-cozy-ways-to-spend-a-snow-day-at-home.rsc",
-      "type": "text/x-component"
     },
     "/pages/blog-8-ways-agents-held-back-their-business-2025.html": {
       "file": "pages/blog-8-ways-agents-held-back-their-business-2025.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/blog-8-ways-agents-held-back-their-business-2025.rsc": {
-      "file": "pages/blog-8-ways-agents-held-back-their-business-2025.rsc",
-      "type": "text/x-component"
-    },
     "/pages/blog-market-update-jan-2026.html": {
       "file": "pages/blog-market-update-jan-2026.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/blog-market-update-jan-2026.rsc": {
-      "file": "pages/blog-market-update-jan-2026.rsc",
-      "type": "text/x-component"
     },
     "/pages/blog-wrapping-up-a-sale-before-the-ball-drops.html": {
       "file": "pages/blog-wrapping-up-a-sale-before-the-ball-drops.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/blog-wrapping-up-a-sale-before-the-ball-drops.rsc": {
-      "file": "pages/blog-wrapping-up-a-sale-before-the-ball-drops.rsc",
-      "type": "text/x-component"
-    },
     "/pages/blog-year-in-review-2025.html": {
       "file": "pages/blog-year-in-review-2025.html",
       "type": "text/html; charset=utf-8"
-    },
-    "/pages/blog-year-in-review-2025.rsc": {
-      "file": "pages/blog-year-in-review-2025.rsc",
-      "type": "text/x-component"
     },
     "/pages/blog-finding-your-hearth-the-perfect-home-for-holiday-gatherings.html": {
       "file": "pages/blog-finding-your-hearth-the-perfect-home-for-holiday-gatherings.html",
       "type": "text/html; charset=utf-8"
     },
-    "/pages/blog-finding-your-hearth-the-perfect-home-for-holiday-gatherings.rsc": {
-      "file": "pages/blog-finding-your-hearth-the-perfect-home-for-holiday-gatherings.rsc",
-      "type": "text/x-component"
-    },
     "/assets/brand/darna-logo.svg": {
       "file": "assets/brand/darna-logo.svg",
-      "type": "image/svg+xml"
-    },
-    "/assets/brand/darna-hero-mask.svg": {
-      "file": "assets/brand/darna-hero-mask.svg",
-      "type": "image/svg+xml"
-    },
-    "/assets/brand/darna-hero-mask-bold.svg": {
-      "file": "assets/brand/darna-hero-mask-bold.svg",
       "type": "image/svg+xml"
     },
     "/data/saved-listings.json": {
@@ -3997,10 +3498,6 @@
     "/assets/brand/darna-symbol.svg": {
       "file": "assets/brand/darna-symbol.svg",
       "type": "image/svg+xml"
-    },
-    "/local-boot.js": {
-      "file": "local-boot.js",
-      "type": "application/javascript; charset=utf-8"
     },
     "/local.css": {
       "file": "local.css",

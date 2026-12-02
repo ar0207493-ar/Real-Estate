@@ -60,4 +60,17 @@ const performance=JSON.parse(await fs.readFile('reports/performance-build.json',
 performance.outputNamespace='drn-';
 for(const page of performance.home)if(page.entry)page.entry=outputs.get(page.entry)||page.entry;
 await fs.writeFile('reports/performance-build.json',JSON.stringify(performance,null,2)+'\n');
+const liveFiles=new Set(outputs.values()),pruned=[];
+async function prune(directory){
+ for(const entry of await fs.readdir(directory,{withFileTypes:true})){
+  const file=path.join(directory,entry.name);
+  if(entry.isDirectory())await prune(file);
+  else if(/\.(?:js|css)$/.test(file)){
+   const url='/'+path.relative(root,file).replaceAll('\\','/');
+   if(!liveFiles.has(url)){pruned.push({file:url,bytes:(await fs.stat(file)).size});await fs.unlink(file)}
+  }
+ }
+}
+await prune(path.join(root,'perf'));
+await fs.writeFile('reports/build-cleanup.json',JSON.stringify({intermediateFilesRemoved:pruned.length,bytesRemoved:pruned.reduce((n,e)=>n+e.bytes,0)},null,2)+'\n');
 console.log('Renamed',classes.size,'rendered classes with matching CSS/JavaScript; rehashed',outputs.size,'runtime files.');

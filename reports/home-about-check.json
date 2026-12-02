@@ -1,0 +1,28 @@
+{
+  "origin": "https://darna-real-estate-amber.vercel.app",
+  "checks": [
+    {
+      "width": 390,
+      "playing": true,
+      "manualPauseResume": true,
+      "stableFrameHeight": 257
+    },
+    {
+      "width": 768,
+      "playing": true,
+      "manualPauseResume": true,
+      "stableFrameHeight": 353
+    },
+    {
+      "width": 1440,
+      "playing": true,
+      "manualPauseResume": true,
+      "stableFrameHeight": 662
+    },
+    {
+      "reducedMotionWaitsForManualPlay": true
+    }
+  ],
+  "errors": [],
+  "external": []
+}

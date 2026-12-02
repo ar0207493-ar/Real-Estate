@@ -1,0 +1,10 @@
+{
+  "origin": "https://darna-real-estate-amber.vercel.app",
+  "viewport": 390,
+  "normalMotion": true,
+  "documentStatus": 200,
+  "domContentLoadedMs": 17623,
+  "gsapSteps": true,
+  "browserErrors": [],
+  "note": "Focused fresh-session verification after two navigation timeouts in the full live matrix. This is functional verification, not a performance pass."
+}

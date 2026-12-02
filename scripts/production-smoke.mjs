@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import {chromium} from 'file:///C:/Program%20Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/playwright/index.mjs';
+import {chromium} from 'file:///C:/Program%20Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/playwright/index.mjs';
 
 const origin = process.env.TEST_URL || 'https://darna-real-estate-amber.vercel.app';
 const manifest = JSON.parse(await fs.readFile('site/manifest.json', 'utf8'));
@@ -20,8 +20,8 @@ for (const file of ['robots.txt', 'sitemap.xml']) {
 }
 const rsc = await fetch(origin + '/blog', {headers: {RSC: '1'}});
 assert.equal(rsc.status, 200);
-assert.match(rsc.headers.get('content-type'), /text\/x-component/);
-result.rsc = true;
+assert.match(rsc.headers.get('content-type'), /text\/html/);
+result.legacyFrameworkRemoved = true;
 const rentals = await fetch(origin + '/api/properties?Type=rent').then(r => r.json());
 assert.equal(rentals.TOTAL_COUNT, 4);
 result.rentalCount = rentals.TOTAL_COUNT;

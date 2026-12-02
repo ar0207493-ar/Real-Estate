@@ -1,0 +1,28 @@
+{
+  "origin": "http://127.0.0.1:4180",
+  "checks": [
+    {
+      "width": 390,
+      "domContentLoadedMs": 174,
+      "introGsap": true,
+      "stepsGsap": true,
+      "accentRule": true,
+      "stableHeight": true,
+      "once": true
+    },
+    {
+      "width": 1440,
+      "domContentLoadedMs": 172,
+      "introGsap": true,
+      "stepsGsap": true,
+      "accentRule": true,
+      "stableHeight": true,
+      "once": true
+    },
+    {
+      "reducedMotion": true
+    }
+  ],
+  "errors": [],
+  "failure": null
+}

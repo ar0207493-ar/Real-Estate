@@ -9,7 +9,25 @@
 
 Production was deployed using the authenticated Vercel CLI. The public production domain loads without a Vercel sign-in. Direct HTTP checks passed for all 43 routes, RSC, saved property search and video byte ranges. Contact passed browser checks at five responsive sizes, including required fields, local receipt storage, menu/footer links and direct refresh. It does not send email; the form states this explicitly.
 
-## Current local-assets delivery — 1 December 2026
+## Current Home About delivery — 2 December 2026
+
+Deployment: `dpl_CWFuAjbYcR1v2KNTyJH3JGa8eryf` (`darna-real-estate-9vre9um07-addiztech.vercel.app`), aliased to the public website. Home's About section now has a readable two-column introduction, an About link and a prominent local property film with a caption and Play/Pause control. The film frame is 2:1 on desktop and 4:3 on mobile. It uses the existing downloaded film and a local poster, starts muted on viewport entry and pauses offscreen. Manual pause persists when scrolling away/back; reduced motion waits for manual playback. The Home global button handler excludes this player control.
+
+Local and live video checks passed at 390/768/1440px: decoded frames and advancing playback time, pause/resume, persistent manual pause, About link, stable frame sizes, reduced-motion manual play, no horizontal overflow, zero external-origin requests and zero browser errors. See `reports/home-about-check.json`. Existing interior-page and section-motion regression checks passed locally. The all-page resource scan still resolves 168 local display resources across 43 pages. The active local server remains at http://127.0.0.1:4180/ for user review.
+
+Updated ready-built offline ZIP: `deliverables/DARNA-Offline-2026-12-02.zip` (32,385,232 bytes). It includes the new compiled section and local film. Node.js 24 is required to run its local server; no npm installation or internet is required for the prepared build. Earlier measured live latency limitations are not claimed resolved by this UI change.
+
+## GSAP and cleanup delivery — 1 December 2026 (superseded)
+
+Deployment: `dpl_9TNz3XMR25Vp6SdsMkyE6QN2Biaz` (`darna-real-estate-2du79dd9k-addiztech.vercel.app`), aliased to the public website. The below-banner introduction, section headings and Property, Refined steps now have short GSAP word entrances. Step borders draw in blue and indices gain the accent color. Text remains readable before scripting, is split only on entry and restored after completion/resize; reduced motion skips the effect. Existing banner geometry, character motion and photo clipping are preserved.
+
+Removed 115 unused source assets (61 compiled Next scripts, 43 RSC payloads, nine old fonts, two unused logo masks), totaling 5,523,404 bytes, as well as the unused motion bootstrap/persona file. Removed 1,421 embedded legacy scripts and 43 obsolete framework routes. All 29 used raster source images remain. Builds reset only the verified project output and remove 22 intermediate modules/styles (about 2.1MB). The linked project's CDN and Data caches were successfully purged using the Vercel CLI; personal browser data was not touched.
+
+Local verification passed text/step motion at 390/1440px, stable height, single playback, reduced motion, the existing image/banner motion matrix, five Home widths and eight interior-page functional checks. Live 43-route, Contact storage/refresh, rental and ordinary HTML checks passed. Normal-motion live tests verified the intro/steps at 390/1440px; intermittent delivery delays remain (mobile DOMContentLoaded 19.524s in one sample, desktop 3.859s). Two earlier normal-navigation attempts timed out, and a later reduced-motion full-load wait also timed out. Reduced-motion behavior passed locally; the specific live reduced-motion full-load check remained incomplete. This is functional verification, not a claim that live latency is resolved. See `reports/section-motion-check.json`, `reports/live-section-motion-check.json`, `reports/source-cleanup.json`, `reports/build-cleanup.json` and `reports/cache-refresh.json`.
+
+Updated offline ZIP: `deliverables/DARNA-Offline-2026-12-01-motion.zip` (32,386,136 bytes). Its local server passed all 43 routes, ten page types and new GSAP steps with external-origin requests blocked. Node.js 24 is required; the prepared build requires no internet or npm installation to run.
+
+## Local-assets delivery — 1 December 2026 (superseded)
 
 Deployment: `dpl_5mRWjM54PeqW3mw7Ph6egxjAGqAP` (`darna-real-estate-65xnw00dr-addiztech.vercel.app`), aliased to the public website above. All 460 rendered class names now use `drn-`, with matching runtime selectors, React output, styles and fresh hashed URLs. Asset paths and branding are preserved. The three Home article photos now receive their downloaded local sources before responsive variants are generated.
 

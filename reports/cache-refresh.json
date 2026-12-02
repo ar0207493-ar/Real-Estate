@@ -1,0 +1,26 @@
+{
+  "deployment": "dpl_9TNz3XMR25Vp6SdsMkyE6QN2Biaz",
+  "project": "darna-real-estate",
+  "scope": "addiztech",
+  "projectId": "prj_toB4e3cua8AAvJTJ5IfkHFdStCfu",
+  "cdnCache": "purged",
+  "dataCache": "purged",
+  "projectOutput": "cleared and rebuilt",
+  "personalBrowserData": "untouched",
+  "liveVerification": {
+    "initialDomNavigationTimeouts": 2,
+    "focusedNormalMobileStepsPassed": true,
+    "normalMotionMatrixPassedWidths": [
+      390,
+      1440
+    ],
+    "observedDomMs": [
+      19524,
+      3859
+    ],
+    "reducedMotionFullLoadWait": "timed out",
+    "reducedMotionLocal": "passed",
+    "liveRouteAndContactChecks": "43 routes passed",
+    "loadingLatencyResolved": false
+  }
+}

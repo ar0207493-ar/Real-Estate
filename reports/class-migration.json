@@ -1,6 +1,6 @@
 {
   "namespace": "drn-",
-  "classes": 460,
+  "classes": 467,
   "mapping": {
     "darna-about-hero": "drn-about-hero",
     "darna-about-page-banner": "drn-about-page-banner",
@@ -227,6 +227,13 @@
     "darna-hero-subtitle": "drn-hero-subtitle",
     "darna-hero-title-3": "drn-hero-title-3",
     "darna-hero-wrapper-2": "drn-hero-wrapper-2",
+    "darna-home-about-container": "drn-home-about-container",
+    "darna-home-about-copy": "drn-home-about-copy",
+    "darna-home-about-eyebrow": "drn-home-about-eyebrow",
+    "darna-home-about-film": "drn-home-about-film",
+    "darna-home-about-film-caption": "drn-home-about-film-caption",
+    "darna-home-about-link": "drn-home-about-link",
+    "darna-home-about-notes": "drn-home-about-notes",
     "darna-image-container": "drn-image-container",
     "darna-image-image": "drn-image-image",
     "darna-image-lazy": "drn-image-lazy",

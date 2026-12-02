@@ -1,0 +1,25 @@
+{
+  "origin": "https://darna-real-estate-amber.vercel.app",
+  "checks": [
+    {
+      "width": 390,
+      "domContentLoadedMs": 19524,
+      "introGsap": true,
+      "stepsGsap": true,
+      "accentRule": true,
+      "stableHeight": true,
+      "once": true
+    },
+    {
+      "width": 1440,
+      "domContentLoadedMs": 3859,
+      "introGsap": true,
+      "stepsGsap": true,
+      "accentRule": true,
+      "stableHeight": true,
+      "once": true
+    }
+  ],
+  "errors": [],
+  "failure": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://darna-real-estate-amber.vercel.app/\", waiting until \"load\"\u001b[22m\n"
+}

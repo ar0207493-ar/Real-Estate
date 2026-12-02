@@ -1,10 +1,9 @@
 {
   "origin": "http://127.0.0.1:4182",
-  "packagePages": 43,
+  "pages": 43,
   "browserPageTypes": 10,
-  "externalNetworkBlocked": true,
+  "gsapSteps": true,
+  "externalBlocked": true,
   "externalRequests": [],
-  "browserErrors": [],
-  "homeArticleImages": 3,
-  "namespace": "drn-"
+  "errors": []
 }

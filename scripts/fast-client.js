@@ -5,6 +5,7 @@ import {ScrollTrigger} from 'gsap/ScrollTrigger';
 import {createDarnaTop} from 'darna:factory/brand-top';
 import {initImageMotion} from './image-motion.js';
 import {initMedia} from './media.js';
+import {initSectionMotion} from './section-motion.js';
 gsap.registerPlugin(ScrollTrigger);
 export const runtime=id=>id===12115?React:id===47605?{Ay:gsap}:id===55580?{u:ScrollTrigger}:{};
 const {Header}=createDarnaTop(runtime);
@@ -16,7 +17,7 @@ export function boot(components){
       // Remove the obsolete photo entrances before the replacement is armed.
       const images=[...document.querySelectorAll('main img')].filter(e=>!e.classList.contains('darna-blog-photo-layer'));
       gsap.killTweensOf(images);
-      initImageMotion({keepVisibleImages:true});ScrollTrigger.refresh();
+      initImageMotion({keepVisibleImages:true});initSectionMotion();ScrollTrigger.refresh();
     })},[]);
     return children;
   }

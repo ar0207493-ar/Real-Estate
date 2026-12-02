@@ -3,18 +3,18 @@
   "home": [
     {
       "route": "/",
-      "scriptsBefore": 33,
+      "scriptsBefore": 0,
       "scriptsAfter": 1,
       "cssBefore": 525389,
-      "cssAfter": 61698,
-      "jsBytes": 139333
+      "cssAfter": 64599,
+      "jsBytes": 140692
     },
     {
       "route": "/neighborhoods",
       "scriptsAfter": 1,
       "cssBefore": 271960,
       "cssAfter": 89348,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -22,7 +22,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/demo-ceb1fd1ea5e4.js",
+      "entry": "/perf/site/demo-90d5d8491138.js",
       "modules": 2
     },
     {
@@ -30,7 +30,7 @@
       "scriptsAfter": 1,
       "cssBefore": 597677,
       "cssAfter": 94531,
-      "entry": "/perf/site/agents-ba94ab6bac71.js",
+      "entry": "/perf/site/agents-0926e17f4955.js",
       "modules": 2
     },
     {
@@ -38,7 +38,7 @@
       "scriptsAfter": 1,
       "cssBefore": 531373,
       "cssAfter": 89813,
-      "entry": "/perf/site/demo-ceb1fd1ea5e4.js",
+      "entry": "/perf/site/demo-90d5d8491138.js",
       "modules": 2
     },
     {
@@ -46,7 +46,7 @@
       "scriptsAfter": 1,
       "cssBefore": 493947,
       "cssAfter": 118184,
-      "entry": "/perf/site/static-3f0b2b9c700b.js",
+      "entry": "/perf/site/static-0913a01a31eb.js",
       "modules": 2
     },
     {
@@ -54,7 +54,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -62,7 +62,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -70,7 +70,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -78,7 +78,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -86,7 +86,7 @@
       "scriptsAfter": 1,
       "cssBefore": 505879,
       "cssAfter": 113106,
-      "entry": "/perf/site/static-3f0b2b9c700b.js",
+      "entry": "/perf/site/static-0913a01a31eb.js",
       "modules": 2
     },
     {
@@ -94,7 +94,7 @@
       "scriptsAfter": 1,
       "cssBefore": 275242,
       "cssAfter": 91265,
-      "entry": "/perf/site/static-3f0b2b9c700b.js",
+      "entry": "/perf/site/static-0913a01a31eb.js",
       "modules": 2
     },
     {
@@ -102,7 +102,7 @@
       "scriptsAfter": 1,
       "cssBefore": 280385,
       "cssAfter": 91238,
-      "entry": "/perf/site/static-3f0b2b9c700b.js",
+      "entry": "/perf/site/static-0913a01a31eb.js",
       "modules": 2
     },
     {
@@ -110,7 +110,7 @@
       "scriptsAfter": 1,
       "cssBefore": 277507,
       "cssAfter": 91730,
-      "entry": "/perf/site/static-3f0b2b9c700b.js",
+      "entry": "/perf/site/static-0913a01a31eb.js",
       "modules": 2
     },
     {
@@ -118,7 +118,7 @@
       "scriptsAfter": 1,
       "cssBefore": 274993,
       "cssAfter": 90959,
-      "entry": "/perf/site/static-3f0b2b9c700b.js",
+      "entry": "/perf/site/static-0913a01a31eb.js",
       "modules": 2
     },
     {
@@ -126,7 +126,7 @@
       "scriptsAfter": 1,
       "cssBefore": 277163,
       "cssAfter": 89348,
-      "entry": "/perf/site/press-24ae3dd08091.js",
+      "entry": "/perf/site/press-d3393810f666.js",
       "modules": 2
     },
     {
@@ -134,7 +134,7 @@
       "scriptsAfter": 1,
       "cssBefore": 300527,
       "cssAfter": 92144,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -142,7 +142,7 @@
       "scriptsAfter": 1,
       "cssBefore": 300527,
       "cssAfter": 92259,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -150,7 +150,7 @@
       "scriptsAfter": 1,
       "cssBefore": 300527,
       "cssAfter": 92144,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -158,7 +158,7 @@
       "scriptsAfter": 1,
       "cssBefore": 300527,
       "cssAfter": 92144,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -166,7 +166,7 @@
       "scriptsAfter": 1,
       "cssBefore": 300527,
       "cssAfter": 89348,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -174,7 +174,7 @@
       "scriptsAfter": 1,
       "cssBefore": 300527,
       "cssAfter": 91688,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -182,7 +182,7 @@
       "scriptsAfter": 1,
       "cssBefore": 300527,
       "cssAfter": 89348,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -190,7 +190,7 @@
       "scriptsAfter": 1,
       "cssBefore": 300527,
       "cssAfter": 89348,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -198,7 +198,7 @@
       "scriptsAfter": 1,
       "cssBefore": 300527,
       "cssAfter": 89348,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -206,7 +206,7 @@
       "scriptsAfter": 1,
       "cssBefore": 300527,
       "cssAfter": 89348,
-      "entry": "/perf/site/places-34135471bde8.js",
+      "entry": "/perf/site/places-e04cf1e4e44b.js",
       "modules": 2
     },
     {
@@ -214,7 +214,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/demo-ceb1fd1ea5e4.js",
+      "entry": "/perf/site/demo-90d5d8491138.js",
       "modules": 2
     },
     {
@@ -222,7 +222,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -230,7 +230,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -238,7 +238,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -246,7 +246,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -254,7 +254,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -262,7 +262,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -270,7 +270,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -278,7 +278,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -286,7 +286,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -294,7 +294,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -302,7 +302,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -310,7 +310,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -318,7 +318,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -326,7 +326,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -334,7 +334,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     },
     {
@@ -342,7 +342,7 @@
       "scriptsAfter": 1,
       "cssBefore": 382325,
       "cssAfter": 89550,
-      "entry": "/perf/site/blog-2c27ee7e95a7.js",
+      "entry": "/perf/site/blog-4da2d5203bc2.js",
       "modules": 2
     }
   ],

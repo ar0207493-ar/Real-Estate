@@ -1,10 +1,10 @@
 {
   "origin": "https://darna-real-estate-amber.vercel.app",
-  "checkedAt": "2026-12-01T05:02:19.145Z",
+  "checkedAt": "2026-12-02T05:10:15.132Z",
   "pages": 43,
   "robots.txt": true,
   "sitemap.xml": true,
-  "rsc": true,
+  "legacyFrameworkRemoved": true,
   "rentalCount": 4,
   "reducedMotionAndStableStoryHeight": true,
   "contactValidationStorageAndRefresh": true,

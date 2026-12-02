@@ -1,0 +1,583 @@
+{
+  "files": [
+    {
+      "file": "_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+      "bytes": 173033,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/2619-04bc32f026a0d946.js",
+      "bytes": 8565,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/3766-abe3607bcdd4d322.js",
+      "bytes": 22525,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/1356-9e25549703452ca9.js",
+      "bytes": 13698,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/4434-5de62e67c0ab22d9.js",
+      "bytes": 24351,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/5697-0a3cbad00af0547a.js",
+      "bytes": 7285,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/8276-6483413b5a32d4ba.js",
+      "bytes": 58042,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/8040-2874e646edbe86d3.js",
+      "bytes": 57702,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/2546-8bf0b6c7efa5d405.js",
+      "bytes": 40634,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/5422-654c611aa238296c.js",
+      "bytes": 20496,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(light)/about/page-b8d111b21be89d45.js",
+      "bytes": 26150,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(dark)/not-found-f6e58f2cda2e752c.js",
+      "bytes": 8750,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/main-app-47886290e7f91c6b.js",
+      "bytes": 596,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/4774-131d1e516d7c662c.js",
+      "bytes": 30062,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/6348-a2c6fa25ddba3f7a.js",
+      "bytes": 28978,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/7671-3e02124c82d8f9d2.js",
+      "bytes": 6582,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/6629-2c1aac245d499628.js",
+      "bytes": 24876,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(light)/blog/[slug]/page-8dc9f1b24ecb6577.js",
+      "bytes": 8738,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/layout-f6938c6ba8833595.js",
+      "bytes": 6123,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/7631-d12f6b2c20c15e11.js",
+      "bytes": 181143,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/1940-9e86e3c8d61705ca.js",
+      "bytes": 10589,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/6835-500b5fca52bfe322.js",
+      "bytes": 22539,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/4524-6c62287bcb59d70b.js",
+      "bytes": 23234,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "bytes": 112594,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/6125-06056994137ffdb7.js",
+      "bytes": 13043,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/webpack-d62806d0916ad9c9.js",
+      "bytes": 4325,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/c15bf2b0-1894ff94ed039d0f.js",
+      "bytes": 51343,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/9235-db945c2af3e8b7c1.js",
+      "bytes": 36695,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(light)/neighborhoods/page-91a7a64c5035f0f2.js",
+      "bytes": 5466,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/2706-202f6d6692e05cbd.js",
+      "bytes": 25932,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(light)/operating-procedure/page-6eb8eada0b386084.js",
+      "bytes": 10659,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/5799-345734cf80c70ced.js",
+      "bytes": 108488,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/4674-12756222b4fec7aa.js",
+      "bytes": 61647,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/4045-21be5030d12f5c80.js",
+      "bytes": 10182,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/7831-f8a3b687ef8c2a00.js",
+      "bytes": 33640,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(light)/agents/page-44028863335bb69c.js",
+      "bytes": 116678,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(light)/neighborhoods/[market]/[area]/page-dc13c3934ac63dd4.js",
+      "bytes": 8000,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/8314-56ec78345d2117bc.js",
+      "bytes": 133596,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(light)/press-and-media/page-3fb7a5d563dfa937.js",
+      "bytes": 11553,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(dark)/join/page-9fb0206ab3651a4f.js",
+      "bytes": 2463,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(home)/page-c17d39f583b8686c.js",
+      "bytes": 88132,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/2952-4aca8fc6f8237609.js",
+      "bytes": 12901,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/error-18a9325a05f691e2.js",
+      "bytes": 4947,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/863-d328e739c8027f5a.js",
+      "bytes": 9106,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/8493-66a07c4710fdc05f.js",
+      "bytes": 11718,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/4202-26a7c67022329201.js",
+      "bytes": 83558,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(light)/blog/page-290217d3dcc93c2c.js",
+      "bytes": 69721,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/5319-67bedbe0676a3c6b.js",
+      "bytes": 107291,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/7520-28853df8147ac496.js",
+      "bytes": 33811,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/1157-c66a98789b076854.js",
+      "bytes": 23506,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(landing)/layout-fcb5249c4331334e.js",
+      "bytes": 12119,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(home)/layout-fc9a41686fe42503.js",
+      "bytes": 2550,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(light)/search/page-d910c90550831844.js",
+      "bytes": 80964,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/app/(light)/services/page-f8a4e9cb42adf2ce.js",
+      "bytes": 53984,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/9427-0d09f1fa44c37111.js",
+      "bytes": 20542,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/3467-1044b3b5b4855125.js",
+      "bytes": 10508,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/919-e10159f386982e08.js",
+      "bytes": 57424,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/5269-0267f34b5b036541.js",
+      "bytes": 16518,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/300-c63b09fd0b1258de.js",
+      "bytes": 69761,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/chunks/3700-a36ac73a52520c48.js",
+      "bytes": 83315,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "pages/8a5edab282632443.rsc",
+      "bytes": 28437,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/f8b43beeab1fd463.rsc",
+      "bytes": 43526,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/6fb5b7787ecacd91.rsc",
+      "bytes": 84415,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/48e47b4b0ab06a5e.rsc",
+      "bytes": 77943,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/e3afbf58f0d828c2.rsc",
+      "bytes": 50422,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/3b1aeccb742dd4e6.rsc",
+      "bytes": 31159,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/8caafe4386f95803.rsc",
+      "bytes": 83517,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/b6eaf979c373a650.rsc",
+      "bytes": 83620,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/65e720d381fb3f38.rsc",
+      "bytes": 83591,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/9b8460897a1fa083.rsc",
+      "bytes": 83401,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/979bddc4a8caafdd.rsc",
+      "bytes": 17988,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/6b889ba788ccfba1.rsc",
+      "bytes": 81445,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/81e51d8c796fc7fe.rsc",
+      "bytes": 24249,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/af8a781cd6b4f0bc.rsc",
+      "bytes": 22317,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/42543babd7a2f262.rsc",
+      "bytes": 20130,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/be087f7381ce1394.rsc",
+      "bytes": 20421,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/5db1cbc87b8812b3.rsc",
+      "bytes": 66143,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/7aff3424e38c5dbf.rsc",
+      "bytes": 69279,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/6442b46998349b9e.rsc",
+      "bytes": 108645,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/0d538ec802f6b725.rsc",
+      "bytes": 267453,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/a6a9aaf1f0c4ef35.rsc",
+      "bytes": 24133,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/c4d16949dbfce15a.rsc",
+      "bytes": 32670,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/f452329cf8f1c9ed.rsc",
+      "bytes": 23960,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/5923a4bb404b98e1.rsc",
+      "bytes": 20130,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/6318a5b3de550134.rsc",
+      "bytes": 20343,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/64dc7caeef97e9f0.rsc",
+      "bytes": 19912,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/contact.rsc",
+      "bytes": 84326,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-home-buying-checklist-before-you-start.rsc",
+      "bytes": 83584,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-questions-to-ask-at-a-rental-viewing.rsc",
+      "bytes": 83536,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-prepare-your-home-for-property-photography.rsc",
+      "bytes": 83596,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-compare-neighbourhoods-for-your-daily-life.rsc",
+      "bytes": 83587,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-make-the-most-of-a-property-viewing.rsc",
+      "bytes": 83550,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-moving-day-plan-for-a-smoother-start.rsc",
+      "bytes": 83538,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-best-nyc-neighborhoods-for-trick-or-treating.rsc",
+      "bytes": 83541,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-the-spookiest-thing-in-nyc-real-estate-hint-its-not-haunted.rsc",
+      "bytes": 83674,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-nyc-summer-events-2026.rsc",
+      "bytes": 83466,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-best-low-density-nyc-neighborhoods-families-luxury.rsc",
+      "bytes": 83628,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-5-cozy-ways-to-spend-a-snow-day-at-home.rsc",
+      "bytes": 83541,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-8-ways-agents-held-back-their-business-2025.rsc",
+      "bytes": 83601,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-market-update-jan-2026.rsc",
+      "bytes": 83474,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-wrapping-up-a-sale-before-the-ball-drops.rsc",
+      "bytes": 83556,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-year-in-review-2025.rsc",
+      "bytes": 83460,
+      "type": "text/x-component"
+    },
+    {
+      "file": "pages/blog-finding-your-hearth-the-perfect-home-for-holiday-gatherings.rsc",
+      "bytes": 83640,
+      "type": "text/x-component"
+    },
+    {
+      "file": "assets/brand/darna-hero-mask.svg",
+      "bytes": 3680,
+      "type": "image/svg+xml"
+    },
+    {
+      "file": "assets/brand/darna-hero-mask-bold.svg",
+      "bytes": 3680,
+      "type": "image/svg+xml"
+    },
+    {
+      "file": "local-boot.js",
+      "bytes": 2898,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "file": "_next/static/media/5c0c2bcbaa4149ca-s.p.woff2",
+      "bytes": 37792,
+      "type": "font/woff2"
+    },
+    {
+      "file": "_next/static/media/0086f8992871c45b-s.woff2",
+      "bytes": 21252,
+      "type": "font/woff2"
+    },
+    {
+      "file": "_next/static/media/08aedeceaf1dcd57-s.woff2",
+      "bytes": 20176,
+      "type": "font/woff2"
+    },
+    {
+      "file": "_next/static/media/36008747766f78c6-s.woff2",
+      "bytes": 17280,
+      "type": "font/woff2"
+    },
+    {
+      "file": "_next/static/media/03b436aa846269de-s.woff2",
+      "bytes": 23588,
+      "type": "font/woff2"
+    },
+    {
+      "file": "_next/static/media/adb45196eddef626-s.woff2",
+      "bytes": 11092,
+      "type": "font/woff2"
+    },
+    {
+      "file": "_next/static/media/26d0ba92e140f0dc-s.p.woff2",
+      "bytes": 29904,
+      "type": "font/woff2"
+    },
+    {
+      "file": "_next/static/media/6d38f9d4e0f4772b-s.woff2",
+      "bytes": 8908,
+      "type": "font/woff2"
+    },
+    {
+      "file": "_next/static/media/ab00a911ac2adf48-s.woff2",
+      "bytes": 29236,
+      "type": "font/woff2"
+    }
+  ],
+  "sourceFilesRemoved": 115,
+  "bytesRemoved": 5523404,
+  "legacyInlineScriptsRemoved": 1421,
+  "legacyRoutesRemoved": 43
+}
