@@ -1,22 +1,25 @@
 {
-  "origin": "https://darna-real-estate-amber.vercel.app",
+  "origin": "http://127.0.0.1:4180",
   "checks": [
     {
       "width": 390,
       "playing": true,
-      "manualPauseResume": true,
+      "noOverlayButton": true,
+      "viewportPauseResume": true,
       "stableFrameHeight": 214
     },
     {
       "width": 768,
       "playing": true,
-      "manualPauseResume": true,
+      "noOverlayButton": true,
+      "viewportPauseResume": true,
       "stableFrameHeight": 442
     },
     {
       "width": 1440,
       "playing": true,
-      "manualPauseResume": true,
+      "noOverlayButton": true,
+      "viewportPauseResume": true,
       "stableFrameHeight": 540
     },
     {

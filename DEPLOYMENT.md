@@ -9,7 +9,13 @@
 
 Production was deployed using the authenticated Vercel CLI. The public production domain loads without a Vercel sign-in. Direct HTTP checks passed for all 43 routes, RSC, saved property search and video byte ranges. Contact passed browser checks at five responsive sizes, including required fields, local receipt storage, menu/footer links and direct refresh. It does not send email; the form states this explicitly.
 
-## Current Home refinement — 3 December 2026
+## Current film presentation — 3 December 2026
+
+Deployment: `dpl_QbVbBdSmewaoUf5KW8RyadjHJm1m` (`darna-real-estate-adgxfmgv9-addiztech.vercel.app`). Removed the custom Pause/Play film overlay button, its styles and its unused JavaScript toggle handlers. The film keeps muted viewport autoplay/offscreen pause; reduced-motion users retain native manual video controls. No section layout or copy was changed.
+
+Local browser checks at 390/768/1440px pass decoded playback, no custom overlay button, viewport pause/resume, stable dimensions, reduced-motion manual playback, no overflow and zero browser/external-request errors. Offline ZIP is refreshed for the same date. See `reports/home-about-check.json`.
+
+## Home refinement — 3 December 2026 (superseded)
 
 Deployment: `dpl_2CVEzsciT1ZewoyARBfwTgAheQ7W` (`darna-real-estate-3dtknxlcb-addiztech.vercel.app`). Removed the rejected house particle effect and its module/test; the foreground house is static and the supplied heading entrance remains. Testimonial text now fades out before its replacement fades/slides in, retaining the directional image transition, stable reserved height, last-click queue and reduced-motion immediate change. CSS opacity/transform overrides that defeated the text transition were removed.
 

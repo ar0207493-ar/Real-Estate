@@ -119,3 +119,7 @@ Rebuilt the Home About section as a simple two-column local video and property-a
 Local tests pass at 390/1440px for real intermediate outgoing/incoming opacity, reverse/rapid clicks, stable height, and no particle canvas. Video/playback/manual pause/reduced motion pass at 390/768/1440px. Resource checks pass all 43 pages and 168 local display resources with no missing dependencies.
 
 Published `dpl_2CVEzsciT1ZewoyARBfwTgAheQ7W`. The same quote-fade/removal tests passed live at 390/1440px and video controls passed live at 390/768/1440px, including reduced motion. All 43 URLs, rentals, Contact validation/storage/refresh and stable reduced-motion quote height pass. Browser errors and remote-origin requests: zero. Local preview remains running at port 4180; the offline ZIP is refreshed for 3 December.
+
+## 3 December 2026 — remove film overlay button
+
+Confirmed request: remove the pictured Pause film button. Removed the Home film overlay markup, its CSS and the unused custom toggle event handlers. Normal-motion video retains muted viewport autoplay, loop and offscreen pause. Reduced motion retains the native video controls for optional manual playback; the custom overlay button is gone. The section layout and content remain as approved.

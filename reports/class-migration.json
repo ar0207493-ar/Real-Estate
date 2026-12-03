@@ -1,6 +1,6 @@
 {
   "namespace": "drn-",
-  "classes": 466,
+  "classes": 465,
   "mapping": {
     "darna-about-hero": "drn-about-hero",
     "darna-about-page-banner": "drn-about-page-banner",
@@ -231,7 +231,6 @@
     "darna-home-about-copy": "drn-home-about-copy",
     "darna-home-about-eyebrow": "drn-home-about-eyebrow",
     "darna-home-about-film": "drn-home-about-film",
-    "darna-home-about-film-caption": "drn-home-about-film-caption",
     "darna-home-about-layout": "drn-home-about-layout",
     "darna-home-about-link": "drn-home-about-link",
     "darna-home-about-services": "drn-home-about-services",
