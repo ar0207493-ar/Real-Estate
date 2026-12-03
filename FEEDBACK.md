@@ -107,3 +107,15 @@ The banner already uses those exact GSAP values; preserve measured glyph placeme
 Local browser checks at 1024/1440px verify sampled pixels, visible scatter, return to origin, idle loop stop, resize reset and no overflow/errors. Touch/reduced-motion skips pass. Existing banner character, resize, image-entry, slider and principal-page motion tests also pass. The visual screenshot shows the small pixel-scatter area on the villa's upper windows while preserving the full heading and original house.
 
 Published `dpl_AykZT9eBm67e9GUANm8yboqAXQaf`. Public browser tests passed the same 1024/1440px scatter/return/resize matrix, touch/reduced-motion skips and zero errors. Published Home HTML matches the local build. The offline ZIP is refreshed, and the requested local server remains running on 4180. No new loading-speed score is claimed.
+
+## 3 December 2026 — remove particles, smooth testimonial content, simplify About
+
+Confirmed user feedback: remove the pictured house pixel effect; the pictured testimonial content should change smoothly; revise the pictured Home About/video section because it feels artificial. The screenshot of a testimonial establishes that “contact” refers here to that content transition, not a request to redesign the Contact page.
+
+Removed the particle module, its initialization and its active regression script. The supplied banner character animation remains. Extracted testimonial behavior into scripts/testimonials.js: preload/decode the next photograph, fade outgoing text over 220ms, then fade/slide incoming text over 420ms while the photo completes its existing 650ms directional slide. Removed CSS !important opacity/transform overrides that prevented the text tween from rendering. Largest-slide grid height remains reserved; reduced motion switches directly; rapid clicks queue the last target.
+
+Rebuilt the Home About section as a simple two-column local video and property-advice layout. Removed the generic “next chapter” heading, overlaid slogan and three disconnected taglines. Added concise Buying/Selling/Renting information, an About link and a quiet Play/Pause control. On mobile, text precedes the film. Existing downloaded footage is retained without adding external imagery or invented business claims.
+
+Local tests pass at 390/1440px for real intermediate outgoing/incoming opacity, reverse/rapid clicks, stable height, and no particle canvas. Video/playback/manual pause/reduced motion pass at 390/768/1440px. Resource checks pass all 43 pages and 168 local display resources with no missing dependencies.
+
+Published `dpl_2CVEzsciT1ZewoyARBfwTgAheQ7W`. The same quote-fade/removal tests passed live at 390/1440px and video controls passed live at 390/768/1440px, including reduced motion. All 43 URLs, rentals, Contact validation/storage/refresh and stable reduced-motion quote height pass. Browser errors and remote-origin requests: zero. Local preview remains running at port 4180; the offline ZIP is refreshed for 3 December.

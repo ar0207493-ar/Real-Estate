@@ -4,7 +4,7 @@ import {resetProjectDirectory} from './clean-directory.mjs';
 
 // Allowlisted project files only. Never package credentials, browser profiles,
 // deployment identity, Git history, reports or installed build dependencies.
-const destination=path.resolve('deliverables/DARNA-Offline-2026-12-02');
+const destination=path.resolve('deliverables/DARNA-Offline-2026-12-03');
 await resetProjectDirectory(path.relative(process.cwd(),destination));
 for(const file of ['api','authoring','scripts','site','dev.mjs','package.json','package-lock.json','README.md']){
  await fs.cp(path.resolve(file),path.join(destination,file),{recursive:true});

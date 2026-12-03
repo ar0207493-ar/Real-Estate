@@ -1,6 +1,6 @@
 {
   "namespace": "drn-",
-  "classes": 467,
+  "classes": 466,
   "mapping": {
     "darna-about-hero": "drn-about-hero",
     "darna-about-page-banner": "drn-about-page-banner",
@@ -232,8 +232,9 @@
     "darna-home-about-eyebrow": "drn-home-about-eyebrow",
     "darna-home-about-film": "drn-home-about-film",
     "darna-home-about-film-caption": "drn-home-about-film-caption",
+    "darna-home-about-layout": "drn-home-about-layout",
     "darna-home-about-link": "drn-home-about-link",
-    "darna-home-about-notes": "drn-home-about-notes",
+    "darna-home-about-services": "drn-home-about-services",
     "darna-image-container": "drn-image-container",
     "darna-image-image": "drn-image-image",
     "darna-image-lazy": "drn-image-lazy",
@@ -458,7 +459,6 @@
     "darna-why-label": "drn-why-label",
     "darna-why-title": "drn-why-title",
     "darna-why-us-col": "drn-why-us-col",
-    "darna-why-us-grid": "drn-why-us-grid",
     "darna-why-us-image": "drn-why-us-image",
     "darna-why-us-label": "drn-why-us-label",
     "darna-why-us-particle-image": "drn-why-us-particle-image",
@@ -467,7 +467,6 @@
     "darna-why-us-row": "drn-why-us-row",
     "darna-why-us-text": "drn-why-us-text",
     "darna-why-us-title": "drn-why-us-title",
-    "darna-why-us-title-2": "drn-why-us-title-2",
     "darna-why-us-wrapper": "drn-why-us-wrapper"
   },
   "runtimeFiles": 21

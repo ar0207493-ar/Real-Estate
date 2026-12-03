@@ -1,17 +1,18 @@
-.darna-fast-home .darna-why-us-root{padding:clamp(64px,7vw,112px) 0;background:#fff}
+.darna-fast-home .darna-why-us-root{padding:clamp(56px,6vw,96px) 0;background:#fff}
 .darna-fast-home .darna-home-about-container{width:100%;max-width:1440px;margin-inline:auto;padding-inline:clamp(24px,4vw,64px);box-sizing:border-box}
-.darna-fast-home .darna-why-us-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,6vw,96px);align-items:end;margin:0 0 48px;padding:0}
-.darna-fast-home .darna-home-about-eyebrow{font:500 13px/1.5 'Darna Top Jost',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#3a506b;margin:0 0 22px}
-.darna-fast-home .darna-why-us-title-2 h2{font:400 clamp(38px,4.4vw,66px)/1.08 'Darna Top Nanum',Georgia,serif;letter-spacing:-.035em;margin:0;color:#0b132b}
-.darna-fast-home .darna-home-about-copy{max-width:520px;padding-bottom:4px}
-.darna-fast-home .darna-why-us-text{font:400 clamp(18px,1.6vw,23px)/1.5 'Darna Top Jost',sans-serif;letter-spacing:0;color:#0b132b;margin:0}
-.darna-fast-home .darna-home-about-link{display:inline-block;margin-top:24px;padding-bottom:5px;border-bottom:1px solid #0b132b;font:500 16px/1.5 'Darna Top Jost',sans-serif;color:#0b132b;text-decoration:none;transition:color .2s,border-color .2s}
-.darna-fast-home .darna-home-about-link:hover{color:#217ab2;border-color:#33a1e0}
-.darna-fast-home .darna-home-about-film{position:relative;width:100%;height:auto;min-height:0;aspect-ratio:16/8;max-height:680px;margin:0;overflow:hidden;background:#17232b}
+.darna-home-about-layout{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.darna-fast-home .darna-home-about-copy{max-width:520px}
+.darna-fast-home .darna-home-about-eyebrow{font:500 13px/1.5 'Darna Top Jost',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#3a506b;margin:0 0 20px}
+.darna-fast-home .darna-home-about-copy h2{font:400 clamp(36px,3.4vw,52px)/1.12 'Darna Top Nanum',Georgia,serif;letter-spacing:-.025em;margin:0 0 24px;color:#0b132b}
+.darna-fast-home .darna-why-us-text{font:400 18px/1.6 'Darna Top Jost',sans-serif;letter-spacing:0;color:#3a506b;margin:0}
+.darna-home-about-services{margin:28px 0 0;font:400 16px/1.5 'Darna Top Jost',sans-serif}
+.darna-home-about-services>div{display:grid;grid-template-columns:78px 1fr;gap:16px;padding:14px 0;border-top:1px solid #dfe4e5}
+.darna-home-about-services dt{font-weight:500;color:#0b132b}.darna-home-about-services dd{margin:0;color:#586571}
+.darna-fast-home .darna-home-about-link{display:inline-block;margin-top:24px;padding-bottom:5px;border-bottom:1px solid #0b132b;font:500 16px/1.5 'Darna Top Jost',sans-serif;color:#0b132b;text-decoration:none;transition:color .2s}
+.darna-fast-home .darna-home-about-link:hover{color:#217ab2}
+.darna-fast-home .darna-home-about-film{position:relative;width:100%;height:100%;min-height:540px;max-height:660px;margin:0;overflow:hidden;background:#17232b}
 .darna-fast-home .darna-home-about-film video{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
-.darna-home-about-film-caption{position:absolute;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:56px 28px 24px;background:linear-gradient(transparent,#07121bbb);color:#fff;pointer-events:none;font:400 19px/1.4 'Darna Top Jost',sans-serif}
-.darna-home-about-film-caption button{pointer-events:auto;display:inline-flex;align-items:center;gap:12px;flex-shrink:0;border:1px solid #ffffff88;border-radius:40px;background:#ffffff18;color:#fff;padding:12px 20px;font:500 15px/1.3 'Darna Top Jost',sans-serif;cursor:pointer;transition:background .2s}
-.darna-home-about-film-caption button:hover{background:#ffffff30}
-.darna-fast-home .darna-home-about-notes{display:flex;justify-content:space-between;gap:20px;margin-top:24px;color:#3a506b;font:400 15px/1.5 'Darna Top Jost',sans-serif}
-@media(max-width:700px){.darna-fast-home .darna-why-us-grid{grid-template-columns:1fr;gap:26px;margin-bottom:32px}.darna-fast-home .darna-home-about-film{aspect-ratio:4/3}.darna-home-about-film-caption{padding:48px 16px 16px;font-size:15px}.darna-home-about-film-caption button{padding:10px 14px;font-size:14px}.darna-fast-home .darna-home-about-notes{flex-wrap:wrap;column-gap:24px;row-gap:8px;margin-top:18px;font-size:14px}}
-@media(prefers-reduced-motion:reduce){.darna-home-about-link,.darna-home-about-film-caption button{transition:none}}
+.darna-home-about-film-caption{position:absolute;bottom:20px;right:20px}
+.darna-home-about-film-caption button{display:inline-flex;align-items:center;gap:10px;border:1px solid #ffffff88;border-radius:40px;background:#0b132b99;color:#fff;padding:12px 18px;font:500 14px/1.3 'Darna Top Jost',sans-serif;cursor:pointer}
+@media(max-width:900px){.darna-home-about-layout{grid-template-columns:1fr;gap:32px}.darna-fast-home .darna-home-about-copy{max-width:none}.darna-fast-home .darna-home-about-film{height:auto;min-height:0;aspect-ratio:16/10;max-height:none}.darna-fast-home .darna-home-about-copy{grid-row:1}.darna-home-about-film-caption{bottom:16px;right:16px}}
+@media(prefers-reduced-motion:reduce){.darna-home-about-link{transition:none}}

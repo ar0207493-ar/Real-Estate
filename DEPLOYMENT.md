@@ -9,7 +9,15 @@
 
 Production was deployed using the authenticated Vercel CLI. The public production domain loads without a Vercel sign-in. Direct HTTP checks passed for all 43 routes, RSC, saved property search and video byte ranges. Contact passed browser checks at five responsive sizes, including required fields, local receipt storage, menu/footer links and direct refresh. It does not send email; the form states this explicitly.
 
-## Current banner interaction — 2 December 2026
+## Current Home refinement — 3 December 2026
+
+Deployment: `dpl_2CVEzsciT1ZewoyARBfwTgAheQ7W` (`darna-real-estate-3dtknxlcb-addiztech.vercel.app`). Removed the rejected house particle effect and its module/test; the foreground house is static and the supplied heading entrance remains. Testimonial text now fades out before its replacement fades/slides in, retaining the directional image transition, stable reserved height, last-click queue and reduced-motion immediate change. CSS opacity/transform overrides that defeated the text transition were removed.
+
+The Home About section now places a local film beside plain property-advice copy and Buying/Selling/Renting rows. Generic taglines, the media slogan and the old oversized film layout are removed. Mobile stacks copy before the video; controls and local/offline delivery remain. Local verification passes actual intermediate quote opacity, reverse/rapid changes, no particle canvas, fixed quote height, five Home widths, interior-page checks, three media-control viewport sizes and the 43-page local resource audit. Updated offline ZIP: `deliverables/DARNA-Offline-2026-12-03.zip`. These UI changes make no new speed-score claim.
+
+Public browser checks also passed quote fading, rapid/reverse switches, stable height and absence of the particle effect at 390/1440px. Film playback, manual pause/resume and reduced-motion manual start pass at 390/768/1440px. All 43 direct routes, rental data and Contact validation/storage/refresh pass with zero browser errors or remote requests. See `reports/live-review-transition-check.json`, `reports/home-about-check.json` and `reports/final-route-check.json`.
+
+## Banner interaction — 2 December 2026 (superseded)
 
 Deployment: `dpl_AykZT9eBm67e9GUANm8yboqAXQaf` (`darna-real-estate-jw8g9hcqe-addiztech.vercel.app`), aliased to the public website. Banner heading retains the exact supplied SplitText chars: opacity 0, y 30, duration 0.5, stagger 0.03, back.out(1.7). The foreground house now has an on-demand canvas effect using pixels sampled from its local photo: nearby particles scatter on fine-pointer movement and interpolate back to origin with a frame-normalized 0.1 factor. The static house remains intact, and the animation loop stops when settled. Sampling/particle count are bounded; resize, offscreen and hidden-tab states reset it. Touch and reduced motion use the static image.
 

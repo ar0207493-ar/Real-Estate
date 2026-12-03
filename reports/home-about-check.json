@@ -5,19 +5,19 @@
       "width": 390,
       "playing": true,
       "manualPauseResume": true,
-      "stableFrameHeight": 257
+      "stableFrameHeight": 214
     },
     {
       "width": 768,
       "playing": true,
       "manualPauseResume": true,
-      "stableFrameHeight": 353
+      "stableFrameHeight": 442
     },
     {
       "width": 1440,
       "playing": true,
       "manualPauseResume": true,
-      "stableFrameHeight": 662
+      "stableFrameHeight": 540
     },
     {
       "reducedMotionWaitsForManualPlay": true
